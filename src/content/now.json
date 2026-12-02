@@ -19,10 +19,10 @@
           "status": "In Active Development"
         },
         {
-          "title": "Satvora AI Closed Testing & Regional Nutrition Models",
-          "description": "Iterating on multimodal food scanning accuracy, ingredient OCR, and local Room database caching during the Google Play closed testing phase.",
+          "title": "Satvora AI — Live on Google Play & satvora.me",
+          "description": "Published AI nutrition companion and multimodal food photo scanner supporting 14 Indian languages with offline-first Room storage.",
           "link": "/apps/satvora-ai/",
-          "status": "Beta Testing Track"
+          "status": "Live on Google Play"
         }
       ]
     },

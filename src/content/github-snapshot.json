@@ -1,24 +1,45 @@
 {
   "lastUpdated": "2026-12-02",
   "username": "Tcode-Motion",
-  "publicRepoCount": 49,
-  "totalStars": 56,
+  "publicRepoCount": 92,
+  "totalStars": 102,
   "totalForks": 4,
   "topLanguages": [
-    ["Kotlin", 17],
-    ["Rust", 7],
-    ["TypeScript", 6],
-    ["Python", 6],
-    ["HTML", 5],
-    ["JavaScript", 3]
+    ["Kotlin", 22],
+    ["TypeScript", 19],
+    ["HTML", 14],
+    ["Python", 13],
+    ["JavaScript", 10],
+    ["Rust", 7]
   ],
   "featuredRepos": [
+    {
+      "name": "Vortyx",
+      "description": "Modern Android media downloader and download manager built with Kotlin and Jetpack Compose.",
+      "stars": 10,
+      "language": "Kotlin / Compose",
+      "url": "https://github.com/Tcode-Motion/Vortyx"
+    },
+    {
+      "name": "os-wallpapers",
+      "description": "Curated collection of high-quality minimalist wallpapers tailored for operating systems.",
+      "stars": 9,
+      "language": "Design / Web",
+      "url": "https://github.com/Tcode-Motion/os-wallpapers"
+    },
     {
       "name": "techscript",
       "description": "Open-source programming language built with Rust, featuring a native compiler, virtual machine, package manager, and modern tooling.",
       "stars": 8,
       "language": "Rust / Systems",
       "url": "https://github.com/Tcode-Motion/techscript"
+    },
+    {
+      "name": "NovOS",
+      "description": "Web-based desktop operating system with reactive window management and POSIX VFS over IndexedDB.",
+      "stars": 8,
+      "language": "TypeScript / React",
+      "url": "https://github.com/Tcode-Motion/NovOS"
     },
     {
       "name": "DeskMac",
@@ -28,18 +49,18 @@
       "url": "https://github.com/Tcode-Motion/DeskMac"
     },
     {
-      "name": "Vortyx",
-      "description": "Modern Android media downloader and download manager built with Kotlin and Jetpack Compose.",
-      "stars": 10,
-      "language": "Kotlin / Compose",
-      "url": "https://github.com/Tcode-Motion/Vortyx"
+      "name": "kinotix",
+      "description": "Android 4K Live & 3D Wallpaper engine with gyro parallax depth and fluid physics.",
+      "stars": 4,
+      "language": "Android / OpenGL",
+      "url": "https://github.com/Tcode-Motion/kinotix"
     },
     {
-      "name": "NovOS",
-      "description": "Web-based desktop operating system with reactive window management and POSIX VFS over IndexedDB.",
-      "stars": 7,
-      "language": "TypeScript / React",
-      "url": "https://github.com/Tcode-Motion/NovOS"
+      "name": "satvora",
+      "description": "AI food scanner, barcode scanner, and nutrition tracker for Android — live on Google Play and satvora.me.",
+      "stars": 1,
+      "language": "Android / AI",
+      "url": "https://github.com/Tcode-Motion/satvora"
     },
     {
       "name": "lynqdrop",
@@ -47,27 +68,6 @@
       "stars": 1,
       "language": "JavaScript / Dart",
       "url": "https://github.com/Tcode-Motion/lynqdrop"
-    },
-    {
-      "name": "velomap",
-      "description": "Zero-API multi-language project knowledge graph, plain-English file explainer, and workflow generator.",
-      "stars": 1,
-      "language": "JavaScript / AST",
-      "url": "https://github.com/Tcode-Motion/velomap"
-    },
-    {
-      "name": "TinyForge-3D",
-      "description": "Lightweight Rust 3D game editor built on the Fyrox engine.",
-      "stars": 0,
-      "language": "Rust / Fyrox",
-      "url": "https://github.com/Tcode-Motion/TinyForge-3D"
-    },
-    {
-      "name": "kinotix",
-      "description": "Android 4K Live & 3D Wallpaper engine with gyro parallax depth and fluid physics.",
-      "stars": 3,
-      "language": "Android / OpenGL",
-      "url": "https://github.com/Tcode-Motion/kinotix"
     }
   ]
 }

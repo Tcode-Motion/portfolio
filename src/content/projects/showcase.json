@@ -65,7 +65,7 @@
       "Evidence-informed dietary feedback with zero unsupported medical claims"
     ],
     "architecture": "Camera Scanner → Multimodal Vision Parser → Food Taxonomy Mapper → Local Room Database → Reactive Compose UI",
-    "timeline": "2025 — Active Closed Testing",
+    "timeline": "2025 — Live on Google Play",
     "challenges": [
       "Distinguishing complex multi-ingredient regional Indian dishes with diverse gravies",
       "Guaranteeing zero latency on low-end Android hardware via asynchronous background processing",
@@ -79,8 +79,8 @@
     "roadmap": [
       { "phase": "Phase 1", "title": "Multimodal Food Scanner & Core Macro Calculation", "status": "completed" },
       { "phase": "Phase 2", "title": "Regional Indian Dietary Database & Multi-Language Support", "status": "completed" },
-      { "phase": "Phase 3", "title": "Closed Testing Track on Google Play with Active Tester Feedback", "status": "in-progress" },
-      { "phase": "Phase 4", "title": "Public Google Play Production Release", "status": "planned" }
+      { "phase": "Phase 3", "title": "Closed Testing & Regional Nutrition Accuracy Tuning", "status": "completed" },
+      { "phase": "Phase 4", "title": "Public Google Play Production Release & satvora.me", "status": "completed" }
     ],
     "interactiveType": "case-study"
   },
@@ -212,7 +212,7 @@
     "techStack": ["Kotlin", "Jetpack Compose", "Android SDK", "Material 3", "Coroutines", "WorkManager"],
     "githubUrl": "https://github.com/Tcode-Motion/Vortyx",
     "githubRepo": "Tcode-Motion/Vortyx",
-    "liveUrl": "https://github.com/Tcode-Motion/Vortyx",
+    "liveUrl": "https://techscript.is-a.dev/Vortyx/",
     "features": [
       "Material 3 dynamic theming interface with smooth Compose animations",
       "Resumable multi-threaded chunked file downloads",

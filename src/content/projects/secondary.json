@@ -1,5 +1,59 @@
 [
   {
+    "id": "weather-dashboard",
+    "title": "Weather Dashboard",
+    "tagline": "Clean meteorological dashboard with real-time API telemetry and dynamic forecasts.",
+    "category": "Web Application",
+    "techStack": ["TypeScript", "Tailwind CSS", "REST APIs"],
+    "githubUrl": "https://github.com/Tcode-Motion/weather-dashboard",
+    "liveUrl": "https://techscript.is-a.dev/weather-dashboard/"
+  },
+  {
+    "id": "computer-part-map",
+    "title": "Computer Part Map",
+    "tagline": "Interactive visual map and architectural guide exploring computer hardware components.",
+    "category": "Educational / Web",
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "githubUrl": "https://github.com/Tcode-Motion/computer-part-map",
+    "liveUrl": "https://techscript.is-a.dev/computer-part-map/"
+  },
+  {
+    "id": "solar-system",
+    "title": "Solar System",
+    "tagline": "Interactive 3D astronomical simulation with orbital dynamics and celestial body textures.",
+    "category": "3D Graphics / WebGL",
+    "techStack": ["JavaScript", "Three.js", "WebGL"],
+    "githubUrl": "https://github.com/Tcode-Motion/solar-system",
+    "liveUrl": "https://techscript.is-a.dev/solar-system/"
+  },
+  {
+    "id": "minivibe-offline-music-player",
+    "title": "MiniVibe Player",
+    "tagline": "Lightweight, zero-overhead offline audio player for minimal distraction listening.",
+    "category": "Audio Utility",
+    "techStack": ["HTML5 Audio", "JavaScript", "CSS"],
+    "githubUrl": "https://github.com/Tcode-Motion/minivibe-offline-music-player",
+    "liveUrl": "https://techscript.is-a.dev/minivibe-offline-music-player/"
+  },
+  {
+    "id": "lusion-clone",
+    "title": "Lusion WebGL Showcase",
+    "tagline": "High-craft interactive WebGL & shader motion study inspired by Lusion.",
+    "category": "3D Graphics / WebGL",
+    "techStack": ["HTML", "WebGL", "GLSL", "JavaScript"],
+    "githubUrl": "https://github.com/Tcode-Motion/lusion-clone",
+    "liveUrl": "https://tcode-motion.github.io/lusion-clone/"
+  },
+  {
+    "id": "animejs-clone",
+    "title": "AnimeJS Motion Lab",
+    "tagline": "Interactive choreography and timeline animation study built with SVG and JS.",
+    "category": "Web / Animation",
+    "techStack": ["HTML", "JavaScript", "SVG", "Animation"],
+    "githubUrl": "https://github.com/Tcode-Motion/animejs-clone",
+    "liveUrl": "https://tcode-motion.github.io/animejs-clone/"
+  },
+  {
     "id": "zephpull",
     "title": "ZephPull",
     "tagline": "High-speed Rust synchronization and pull utility for fast local and remote workflows.",
@@ -16,6 +70,14 @@
     "githubUrl": "https://github.com/Tcode-Motion/kinotix-for-windows"
   },
   {
+    "id": "aegis",
+    "title": "A.E.G.I.S.",
+    "tagline": "Adaptive Executive General Intelligence System — autonomous multi-agent Python architecture.",
+    "category": "AI / Systems",
+    "techStack": ["Python", "AI Agents", "Automation"],
+    "githubUrl": "https://github.com/Tcode-Motion/A.E.G.I.S"
+  },
+  {
     "id": "trivenios",
     "title": "TriveniOS",
     "tagline": "Experimental modular operating environment and automation system built in Python.",
@@ -30,6 +92,30 @@
     "category": "AI / Audio",
     "techStack": ["Python", "TTS", "Audio DSP"],
     "githubUrl": "https://github.com/Tcode-Motion/VoiceForge"
+  },
+  {
+    "id": "ghostnet",
+    "title": "GhostNet",
+    "tagline": "Android Kotlin network diagnostics and privacy-oriented connectivity utility.",
+    "category": "Mobile / Android",
+    "techStack": ["Kotlin", "Android", "Networking"],
+    "githubUrl": "https://github.com/Tcode-Motion/GhostNet"
+  },
+  {
+    "id": "qrnexus",
+    "title": "QRNexus",
+    "tagline": "Fast offline QR code scanner and generator for Android built with Kotlin.",
+    "category": "Mobile / Android",
+    "techStack": ["Kotlin", "Android", "CameraX"],
+    "githubUrl": "https://github.com/Tcode-Motion/QRNexus"
+  },
+  {
+    "id": "synthzero-ai",
+    "title": "SynthZero AI",
+    "tagline": "Browser-based AI watermark removal and image restoration utility.",
+    "category": "AI / Web",
+    "techStack": ["JavaScript", "Canvas API", "Image Processing"],
+    "githubUrl": "https://github.com/Tcode-Motion/SynthZero-AI"
   },
   {
     "id": "readmerocket",
@@ -70,29 +156,5 @@
     "category": "Computer Vision / AR",
     "techStack": ["Python", "OpenCV", "MediaPipe"],
     "githubUrl": "https://github.com/Tcode-Motion/AR-Keyboard"
-  },
-  {
-    "id": "solar-system",
-    "title": "Solar System",
-    "tagline": "Interactive 3D astronomical simulation with orbital dynamics and celestial body textures.",
-    "category": "3D Graphics / WebGL",
-    "techStack": ["JavaScript", "Three.js", "WebGL"],
-    "githubUrl": "https://github.com/Tcode-Motion/solar-system"
-  },
-  {
-    "id": "computer-part-map",
-    "title": "Computer Part Map",
-    "tagline": "Interactive visual map and architectural guide exploring computer hardware components.",
-    "category": "Educational / Web",
-    "techStack": ["HTML", "CSS", "JavaScript"],
-    "githubUrl": "https://github.com/Tcode-Motion/computer-part-map"
-  },
-  {
-    "id": "minivibe-offline-music-player",
-    "title": "MiniVibe Player",
-    "tagline": "Lightweight, zero-overhead offline audio player for minimal distraction listening.",
-    "category": "Audio Utility",
-    "techStack": ["HTML5 Audio", "JavaScript", "CSS"],
-    "githubUrl": "https://github.com/Tcode-Motion/minivibe-offline-music-player"
   }
 ]

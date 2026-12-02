@@ -104,49 +104,51 @@ export const ProjectsPage: React.FC = () => {
         ]}
       />
 
-      <div className="min-h-screen bg-[#090a0f] text-white">
+      <div className="min-h-screen text-white">
         {/* Header */}
         <header className="pt-28 pb-12 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 space-y-6">
           {/* Navigation Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2.5 font-code text-xs text-[#94a3b8]">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2.5 font-code text-xs text-slate-400">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-[#c4ff36]/15 hover:text-[#c4ff36] transition-colors border border-white/10"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] hover:text-white transition-colors border border-white/10"
             >
-              <Home className="w-3.5 h-3.5 text-[#c4ff36]" />
+              <Home className="w-3.5 h-3.5 text-sky-400" />
               <span>Home</span>
             </Link>
-            <span className="text-white/30">/</span>
-            <span className="text-[#c4ff36]">Projects &amp; Engineering Works</span>
+            <span className="text-white/25">/</span>
+            <span className="text-slate-200">Projects</span>
           </nav>
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-indigo/10 border border-accent-indigo/20 font-code text-xs text-accent-indigo"
+            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 font-code text-xs text-slate-300"
           >
-            <Terminal className="w-3.5 h-3.5" />
-            <span>Verified Knowledge Base // All Works</span>
+            <Terminal className="w-3.5 h-3.5 text-sky-400" />
+            <span>Engineering Catalog</span>
           </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6"
+            className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6 tracking-tight"
           >
             Engineering Projects &amp; <br />
-            <span className="text-gradient-indigo">Architectural Case Studies</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-100 via-slate-300 to-sky-300">
+              Architectural Case Studies
+            </span>
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.15 }}
-            className="font-body text-content-secondary max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
+            className="font-body text-slate-400 max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
           >
-            Every project listed here is authentic, built from scratch by Tanmoy Majumder (Tcode-Motion), and documented with real technical architectures, source repositories, and deployment links.
+            Every project listed here is built from scratch by Tanmoy Majumder (@Tcode-Motion), documented with system architectures, source repositories, and live deployments.
           </motion.p>
 
           {/* Factual stats banner */}
@@ -154,25 +156,25 @@ export const ProjectsPage: React.FC = () => {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.25 }}
-            className="flex flex-wrap items-center gap-4 sm:gap-8 py-3 px-5 rounded-2xl bg-[#121520]/80 border border-white/8 text-xs font-code text-content-secondary max-w-3xl"
+            className="flex flex-wrap items-center gap-4 sm:gap-8 py-3 px-5 rounded-2xl bg-[#0e1017]/90 border border-white/[0.08] text-xs font-code text-slate-400 max-w-3xl"
           >
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-accent-emerald animate-pulse" />
-              <span>Verified Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+              <span>Public Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
             </div>
             <div className="flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-accent-purple" />
+              <Sparkles className="w-3.5 h-3.5 text-sky-400" />
               <span>GitHub Stars: <strong className="text-white">{gh.totalStars}+</strong></span>
             </div>
             <div className="flex items-center gap-2">
-              <Code2 className="w-3.5 h-3.5 text-accent-cyan" />
-              <span>Primary Tech: <strong className="text-white">Rust, Kotlin, TS, Flutter</strong></span>
+              <Code2 className="w-3.5 h-3.5 text-emerald-400" />
+              <span>Primary Stack: <strong className="text-white">Rust, Kotlin, TS, Python</strong></span>
             </div>
           </motion.div>
         </header>
 
         {/* Search & Filter Bar */}
-        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#090a0f]/90 backdrop-blur-xl border-y border-white/5 py-4">
+        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#08090d]/90 backdrop-blur-xl border-y border-white/[0.06] py-4">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row gap-4 items-center justify-between">
             {/* Search Input */}
             <div className="relative w-full md:w-80">
@@ -369,18 +371,32 @@ export const ProjectsPage: React.FC = () => {
                   >
                     <div>
                       <div className="flex items-center justify-between mb-2">
-                        <span className="font-code text-[10px] text-content-tertiary uppercase tracking-wider">
+                        <span className="font-code text-[10px] text-slate-400">
                           {proj.category}
                         </span>
-                        <a
-                          href={proj.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-content-tertiary hover:text-white"
-                          aria-label={`${proj.title} on GitHub`}
-                        >
-                          <Github className="w-4 h-4" />
-                        </a>
+                        <div className="flex items-center gap-2.5">
+                          {(proj as { liveUrl?: string }).liveUrl && (
+                            <a
+                              href={(proj as { liveUrl?: string }).liveUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 text-[10px] font-code text-emerald-400 hover:text-emerald-300"
+                              aria-label={`${proj.title} live site`}
+                            >
+                              <span>Live</span>
+                              <ExternalLink className="w-3 h-3" />
+                            </a>
+                          )}
+                          <a
+                            href={proj.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-slate-400 hover:text-white"
+                            aria-label={`${proj.title} on GitHub`}
+                          >
+                            <Github className="w-4 h-4" />
+                          </a>
+                        </div>
                       </div>
                       <h4 className="font-display font-bold text-base text-white mb-1">
                         {proj.title}

@@ -105,19 +105,16 @@ export const HomePage: React.FC = () => {
         <section className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-4 border-b border-white/10">
             <div>
-              <div className="flex items-center gap-2 mb-2">
-                <span className="w-2 h-2 rounded-full bg-[#c4ff36]" />
-                <span className="font-code text-xs text-[#c4ff36] uppercase tracking-wider font-semibold">
-                  Engineering Catalog
-                </span>
-              </div>
+              <span className="font-code text-xs text-sky-400 font-medium block mb-2">
+                Selected Works
+              </span>
               <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
                 Featured Flagship Works
               </h2>
             </div>
             <Link
               to="/projects"
-              className="inline-flex items-center gap-1.5 font-code text-xs text-[#94a3b8] hover:text-[#c4ff36] transition-colors"
+              className="inline-flex items-center gap-1.5 font-code text-xs text-slate-400 hover:text-white transition-colors"
             >
               <span>View All Projects ({getAllProjects().length})</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -128,21 +125,21 @@ export const HomePage: React.FC = () => {
             {featuredProjects.map((p) => (
               <div
                 key={p.id}
-                className="group p-6 sm:p-8 rounded-2xl border border-white/10 bg-[#0d1627]/60 hover:bg-[#121c33]/80 hover:border-[#c4ff36]/60 backdrop-blur-md transition-all duration-300 shadow-md flex flex-col justify-between"
+                className="group p-6 sm:p-8 rounded-2xl border border-white/[0.08] bg-[#0e1017]/80 hover:bg-[#131620] hover:border-white/20 backdrop-blur-md transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-code bg-white/5 border border-white/10 text-[#c4ff36]">
+                    <span className="px-3 py-1 rounded-full text-[11px] font-code bg-white/[0.04] border border-white/10 text-slate-200">
                       {p.category}
                     </span>
-                    <span className="font-code text-xs text-[#64748b]">{p.timeline}</span>
+                    <span className="font-code text-xs text-slate-500">{p.timeline}</span>
                   </div>
 
-                  <h3 className="font-display font-bold text-2xl text-white group-hover:text-[#c4ff36] transition-colors mb-2">
+                  <h3 className="font-display font-bold text-2xl text-white group-hover:text-sky-300 transition-colors mb-2">
                     {p.title}
                   </h3>
 
-                  <p className="text-sm text-[#94a3b8] leading-relaxed mb-6">
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
                     {p.tagline}
                   </p>
 
@@ -150,7 +147,7 @@ export const HomePage: React.FC = () => {
                     {p.techStack.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
-                        className="px-2 py-0.5 rounded text-[10px] font-code bg-[#07090e] border border-white/10 text-[#94a3b8]"
+                        className="px-2 py-0.5 rounded text-[10px] font-code bg-white/[0.03] border border-white/[0.07] text-slate-400"
                       >
                         {tech}
                       </span>
@@ -158,26 +155,39 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-white/10 flex items-center justify-between">
+                <div className="pt-4 border-t border-white/[0.07] flex items-center justify-between">
                   <Link
                     to={p.id === 'techscript' ? '/techscript' : `/projects/${p.id}`}
-                    className="inline-flex items-center gap-2 text-xs font-code font-bold text-white hover:text-[#c4ff36] transition-colors"
+                    className="inline-flex items-center gap-2 text-xs font-code font-semibold text-white hover:text-sky-300 transition-colors"
                   >
-                    <span>Read Architecture Case Study</span>
+                    <span>Read Case Study</span>
                     <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </Link>
 
-                  {p.githubUrl && (
-                    <a
-                      href={p.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs font-code text-[#64748b] hover:text-white transition-colors"
-                      aria-label={`${p.title} source on GitHub`}
-                    >
-                      Source Code
-                    </a>
-                  )}
+                  <div className="flex items-center gap-4">
+                    {p.liveUrl && (
+                      <a
+                        href={p.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-xs font-code text-emerald-400 hover:text-emerald-300 transition-colors"
+                      >
+                        <span>Live</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                    {p.githubUrl && (
+                      <a
+                        href={p.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs font-code text-slate-500 hover:text-white transition-colors"
+                        aria-label={`${p.title} source on GitHub`}
+                      >
+                        Source
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             ))}
@@ -186,26 +196,26 @@ export const HomePage: React.FC = () => {
 
         {/* ── 3. ANDROID APPLICATION DIRECTORY SPOTLIGHT ── */}
         <section className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16">
-          <div className="p-6 sm:p-10 rounded-3xl border border-white/15 bg-gradient-to-br from-[#0c1626]/80 via-[#0a0f1d]/60 to-[#07090e] backdrop-blur-xl relative overflow-hidden">
+          <div className="p-6 sm:p-10 rounded-3xl border border-white/10 bg-gradient-to-br from-[#0e1017] via-[#0b0d13] to-[#08090d] backdrop-blur-xl relative overflow-hidden">
             <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 mb-8">
               <div>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10b981]/10 border border-[#10b981]/30 mb-3">
-                  <Smartphone className="w-3.5 h-3.5 text-[#10b981]" />
-                  <span className="font-code text-xs text-[#10b981] font-semibold uppercase tracking-wider">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 mb-3">
+                  <Smartphone className="w-3.5 h-3.5 text-emerald-400" />
+                  <span className="font-code text-xs text-emerald-400 font-medium">
                     Google Play &amp; Android Ecosystem
                   </span>
                 </div>
                 <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
                   Native Android Applications
                 </h2>
-                <p className="text-sm text-[#94a3b8] max-w-xl mt-2 leading-relaxed">
-                  Real mobile products built with modern Kotlin, Jetpack Compose, OpenGL shaders, and on-device machine vision.
+                <p className="text-sm text-slate-400 max-w-xl mt-2 leading-relaxed">
+                  Production mobile apps built with Kotlin, Jetpack Compose, OpenGL shaders, and on-device machine vision.
                 </p>
               </div>
 
               <Link
                 to="/apps"
-                className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-all shrink-0"
+                className="px-5 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/10 border border-white/10 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-all shrink-0"
               >
                 <span>Explore All Apps ({apps.length})</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -216,18 +226,18 @@ export const HomePage: React.FC = () => {
               {apps.slice(0, 3).map((app) => (
                 <div
                   key={app.id}
-                  className="p-5 rounded-2xl border border-white/10 bg-[#080d1a]/80 hover:border-[#10b981]/60 transition-all flex flex-col justify-between"
+                  className="p-5 rounded-2xl border border-white/[0.08] bg-white/[0.025] hover:border-white/20 transition-all flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <span className="text-[10px] font-code px-2 py-0.5 rounded bg-white/5 border border-white/10 text-white/80">
+                      <span className="text-[10px] font-code px-2 py-0.5 rounded bg-white/5 border border-white/10 text-slate-300">
                         {app.platform}
                       </span>
                       <span
                         className={`text-[10px] font-code px-2 py-0.5 rounded font-semibold ${
                           app.isReleased
-                            ? 'bg-[#10b981]/20 text-[#10b981] border border-[#10b981]/40'
-                            : 'bg-[#f59e0b]/20 text-[#f59e0b] border border-[#f59e0b]/40'
+                            ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30'
+                            : 'bg-sky-500/15 text-sky-400 border border-sky-500/30'
                         }`}
                       >
                         {app.status}
