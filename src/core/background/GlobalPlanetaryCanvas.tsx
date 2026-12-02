@@ -19,7 +19,7 @@ export const GlobalPlanetaryCanvas: React.FC = () => {
   return (
     <div
       className="fixed inset-0 pointer-events-none z-[1] overflow-hidden select-none"
-      style={{ opacity: 0.35 }}
+      style={{ opacity: 0.85 }}
       aria-hidden="true"
     >
       <Canvas

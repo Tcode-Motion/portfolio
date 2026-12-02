@@ -30,14 +30,16 @@ export const PlanetaryGlobe: React.FC = () => {
     const pos = new Float32Array(count * 3);
     const col = new Float32Array(count * 3);
 
-    const cCobalt = new THREE.Color('#455ce9');
-    const cSlate = new THREE.Color('#64748b');
-    const cIce = new THREE.Color('#e2e8f0');
-    const cMuted = new THREE.Color('#334155');
-    const cWhite = new THREE.Color('#f5f5f7');
-    const cSky = new THREE.Color('#60a5fa');
+    const cAmber = new THREE.Color('#f59e0b');
+    const cLime = new THREE.Color('#c4ff36');
+    const cGreen = new THREE.Color('#10b981');
+    const cCyan = new THREE.Color('#06b6d4');
+    const cPink = new THREE.Color('#ec4899');
+    const cPurple = new THREE.Color('#8b5cf6');
+    const cWhite = new THREE.Color('#f8fafc');
+    const cSky = new THREE.Color('#38bdf8');
 
-    const palette = [cCobalt, cSlate, cIce, cMuted];
+    const palette = [cAmber, cLime, cGreen, cCyan, cPink, cPurple];
 
     for (let i = 0; i < count; i++) {
       const phi = Math.acos(-1 + (2 * i) / count);
@@ -84,8 +86,8 @@ export const PlanetaryGlobe: React.FC = () => {
     const count = 120;
     const pos = new Float32Array(count * 3);
     const col = new Float32Array(count * 3);
-    const colorLime = new THREE.Color('#455ce9');
-    const colorCyan = new THREE.Color('#94a3b8');
+    const colorLime = new THREE.Color('#c4ff36');
+    const colorCyan = new THREE.Color('#22d3ee');
 
     for (let i = 0; i < count; i++) {
       const angle = (i / count) * Math.PI * 2;

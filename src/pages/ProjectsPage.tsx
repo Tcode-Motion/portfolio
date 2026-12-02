@@ -1,8 +1,21 @@
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 import { SeoHead } from '@/core/seo/SeoHead';
 import { getAllProjects, getSecondaryProjects, getGithubSnapshot } from '@/core/content/contentLoader';
-import { ArrowUpRight, Search, ExternalLink, ChevronDown, ChevronUp } from 'lucide-react';
+import { Github, ArrowUpRight, Search, ExternalLink, Code2, Terminal, Sparkles, HelpCircle, Home } from 'lucide-react';
+
+const CATEGORY_COLORS: Record<string, string> = {
+  'techscript': '#c4ff36',
+  'satvora-ai': '#10b981',
+  'kinotix': '#f43f5e',
+  'novos': '#38bdf8',
+  'neosketch': '#00b4ab',
+  'vortyx': '#f59e0b',
+  'arc-reactor-3d': '#00f2fe',
+  'aurora-os': '#a855f7',
+  'os-wallpapers': '#ec4899',
+};
 
 export const ProjectsPage: React.FC = () => {
   const showcaseProjects = getAllProjects();
@@ -11,11 +24,10 @@ export const ProjectsPage: React.FC = () => {
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [expandedId, setExpandedId] = useState<string | null>(showcaseProjects[0]?.id ?? null);
 
   const categories = [
     { id: 'all', label: 'All Works' },
-    { id: 'compiler', label: 'Compiler & Rust' },
+    { id: 'compiler', label: 'Compiler & Languages' },
     { id: 'mobile', label: 'Mobile & Android' },
     { id: 'web', label: 'Web & Systems' },
     { id: '3d', label: '3D & Graphics' },
@@ -33,12 +45,11 @@ export const ProjectsPage: React.FC = () => {
 
       if (!matchesSearch) return false;
 
-      const cat = p.category.toLowerCase();
       if (selectedCategory === 'all') return true;
-      if (selectedCategory === 'compiler') return cat.includes('compiler') || cat.includes('rust') || cat.includes('desktop');
-      if (selectedCategory === 'mobile') return cat.includes('mobile') || cat.includes('android');
-      if (selectedCategory === 'web') return cat.includes('web') || cat.includes('os') || cat.includes('networking') || cat.includes('tool');
-      if (selectedCategory === '3d') return cat.includes('3d') || cat.includes('graphics') || cat.includes('design');
+      if (selectedCategory === 'compiler') return p.category.toLowerCase().includes('compiler') || p.category.toLowerCase().includes('language');
+      if (selectedCategory === 'mobile') return p.category.toLowerCase().includes('mobile') || p.category.toLowerCase().includes('android');
+      if (selectedCategory === 'web') return p.category.toLowerCase().includes('web') || p.category.toLowerCase().includes('os');
+      if (selectedCategory === '3d') return p.category.toLowerCase().includes('3d') || p.category.toLowerCase().includes('graphics');
       return true;
     });
   }, [showcaseProjects, searchQuery, selectedCategory]);
@@ -54,12 +65,12 @@ export const ProjectsPage: React.FC = () => {
         p.techStack.some((t) => t.toLowerCase().includes(q));
 
       if (!matchesSearch) return false;
-      const cat = p.category.toLowerCase();
+
       if (selectedCategory === 'all') return true;
-      if (selectedCategory === 'compiler') return cat.includes('rust') || cat.includes('systems');
-      if (selectedCategory === 'mobile') return cat.includes('mobile') || cat.includes('android');
-      if (selectedCategory === 'web') return cat.includes('web') || cat.includes('ai') || cat.includes('tool');
-      if (selectedCategory === '3d') return cat.includes('3d') || cat.includes('ar');
+      if (selectedCategory === 'compiler') return false;
+      if (selectedCategory === 'mobile') return p.category.toLowerCase().includes('mobile');
+      if (selectedCategory === 'web') return p.category.toLowerCase().includes('web');
+      if (selectedCategory === '3d') return p.category.toLowerCase().includes('3d') || p.category.toLowerCase().includes('ar');
       return true;
     });
   }, [secondaryProjects, searchQuery, selectedCategory]);
@@ -67,55 +78,133 @@ export const ProjectsPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Projects & Case Studies | Tanmoy Majumder"
-        description="Engineering case studies and open-source repositories by Tanmoy Majumder: TechScript, DeskMac Pro, Satvora AI, KinotiX, LynqDrop, and NovOS."
+        title="Open Source Projects & Case Studies by Tanmoy Majumder (Tcode-Motion)"
+        description="Comprehensive project knowledge base and case studies by Tanmoy Majumder. Featuring TechScript (Rust compiler), Satvora AI, KinotiX 4K live wallpaper on Google Play, NovOS web operating system, and open source repositories."
         slug="projects"
-        breadcrumbs={[{ name: 'Projects', item: 'https://tanmoy.is-a.dev/projects/' }]}
+        breadcrumbs={[{ name: 'Projects', item: 'https://tanmoy.is-a.dev/projects' }]}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            '@id': 'https://tanmoy.is-a.dev/projects#collection',
+            name: 'Open Source Projects by Tanmoy Majumder',
+            description: 'Engineering case studies and repositories built by Tanmoy Majumder (Tcode-Motion).',
+            url: 'https://tanmoy.is-a.dev/projects',
+            author: { '@id': 'https://tanmoy.is-a.dev/#person' },
+            hasPart: showcaseProjects.map((p) => ({
+              '@type': 'SoftwareSourceCode',
+              name: p.title,
+              description: p.tagline,
+              url: `https://tanmoy.is-a.dev/projects/${p.id}`,
+              codeRepository: p.githubUrl || undefined,
+              programmingLanguage: p.techStack.join(', '),
+              author: { '@id': 'https://tanmoy.is-a.dev/#person' },
+            })),
+          },
+        ]}
       />
 
-      <div className="min-h-screen bg-[#0b0b0d] text-[#f4f3ef]">
+      <div className="min-h-screen bg-[#090a0f] text-white">
         {/* Header */}
-        <header className="pt-28 pb-10 max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 space-y-5">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 font-body text-xs text-[#9ca3af]">
-            <Link to="/" className="hover:text-[#f4f3ef] transition-colors">Home</Link>
-            <span className="text-white/25">/</span>
-            <span className="text-[#f4f3ef]">Projects</span>
+        <header className="pt-28 pb-12 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 space-y-6">
+          {/* Navigation Breadcrumb */}
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2.5 font-code text-xs text-[#94a3b8]">
+            <Link
+              to="/"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-[#c4ff36]/15 hover:text-[#c4ff36] transition-colors border border-white/10"
+            >
+              <Home className="w-3.5 h-3.5 text-[#c4ff36]" />
+              <span>Home</span>
+            </Link>
+            <span className="text-white/30">/</span>
+            <span className="text-[#c4ff36]">Projects &amp; Engineering Works</span>
           </nav>
 
-          <h1 className="font-bold text-4xl sm:text-6xl lg:text-7xl leading-[1.04] tracking-[-0.035em] text-[#f4f3ef]">
-            Engineering Index
-          </h1>
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-indigo/10 border border-accent-indigo/20 font-code text-xs text-accent-indigo"
+          >
+            <Terminal className="w-3.5 h-3.5" />
+            <span>Verified Knowledge Base // All Works</span>
+          </motion.div>
 
-          <p className="font-body text-[#9ca3af] max-w-2xl text-base sm:text-lg leading-relaxed">
-            {gh.publicRepoCount} public repositories across Rust compilers, Windows desktop environments, native Android apps, and WebGL systems.
-          </p>
+          <motion.h1
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+            className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6"
+          >
+            Engineering Projects &amp; <br />
+            <span className="text-gradient-indigo">Architectural Case Studies</span>
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.15 }}
+            className="font-body text-content-secondary max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
+          >
+            Every project listed here is authentic, built from scratch by Tanmoy Majumder (Tcode-Motion), and documented with real technical architectures, source repositories, and deployment links.
+          </motion.p>
+
+          {/* Factual stats banner */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.25 }}
+            className="flex flex-wrap items-center gap-4 sm:gap-8 py-3 px-5 rounded-2xl bg-[#121520]/80 border border-white/8 text-xs font-code text-content-secondary max-w-3xl"
+          >
+            <div className="flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-accent-emerald animate-pulse" />
+              <span>Verified Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Sparkles className="w-3.5 h-3.5 text-accent-purple" />
+              <span>GitHub Stars: <strong className="text-white">{gh.totalStars}+</strong></span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Code2 className="w-3.5 h-3.5 text-accent-cyan" />
+              <span>Primary Tech: <strong className="text-white">Rust, Kotlin, TS, Flutter</strong></span>
+            </div>
+          </motion.div>
         </header>
 
         {/* Search & Filter Bar */}
-        <section aria-label="Project filters" className="sticky top-16 z-20 bg-[#0b0b0d]/95 backdrop-blur-md border-y border-white/[0.08] py-3.5">
-          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 flex flex-col md:flex-row gap-4 items-center justify-between">
+        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#090a0f]/90 backdrop-blur-xl border-y border-white/5 py-4">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row gap-4 items-center justify-between">
+            {/* Search Input */}
             <div className="relative w-full md:w-80">
-              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#6b7280]" />
+              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-content-tertiary" />
               <input
                 type="text"
-                placeholder="Filter by name, language, or stack..."
+                placeholder="Search by title, tech, or concept..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2 rounded-full bg-[#121317] border border-white/10 text-[#f4f3ef] font-body text-xs placeholder:text-[#6b7280] focus:outline-none focus:border-[#455ce9] transition-colors"
-                aria-label="Filter projects"
+                className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#121520] border border-white/10 text-white font-body text-xs placeholder:text-content-tertiary focus:outline-none focus:border-accent-indigo transition-colors"
+                aria-label="Filter projects by keyword"
               />
+              {searchQuery && (
+                <button
+                  onClick={() => setSearchQuery('')}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-content-tertiary hover:text-white text-xs font-code"
+                >
+                  ✕
+                </button>
+              )}
             </div>
 
+            {/* Category Pills */}
             <div className="flex flex-wrap items-center gap-2 w-full md:w-auto">
               {categories.map((cat) => (
                 <button
                   key={cat.id}
-                  type="button"
                   onClick={() => setSelectedCategory(cat.id)}
-                  className={`px-4 py-1.5 rounded-full font-body text-xs transition-colors ${
+                  className={`px-3.5 py-1.5 rounded-full font-code text-xs transition-all ${
                     selectedCategory === cat.id
-                      ? 'bg-[#455ce9] text-white font-medium'
-                      : 'border border-white/10 text-[#9ca3af] hover:text-[#f4f3ef] bg-[#121317]'
+                      ? 'bg-white text-black font-semibold shadow-md'
+                      : 'border border-white/10 text-content-secondary hover:text-white hover:border-white/20 bg-white/[0.02]'
                   }`}
                 >
                   {cat.label}
@@ -125,180 +214,250 @@ export const ProjectsPage: React.FC = () => {
           </div>
         </section>
 
-        {/* Architectural Index Rows */}
-        <main className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 py-12 space-y-20">
-          <section>
-            <div className="flex items-baseline justify-between pb-4 border-b border-white/[0.09]">
-              <h2 className="font-bold text-xl sm:text-2xl text-[#f4f3ef]">
-                Architectural Case Studies
-              </h2>
-              <span className="font-code text-xs text-[#6b7280]">
-                {filteredShowcase.length} / {showcaseProjects.length}
+        {/* Main Content Area */}
+        <main className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-12 space-y-16">
+          {/* Flagship & Architectural Case Studies */}
+          <div>
+            <div className="flex items-center justify-between mb-8">
+              <div>
+                <h2 className="font-display font-bold text-2xl sm:text-3xl text-white">
+                  Architectural Case Studies
+                </h2>
+                <p className="font-body text-xs text-content-secondary mt-1">
+                  In-depth architectural breakdowns with verified repositories, design decisions, and live runtimes.
+                </p>
+              </div>
+              <span className="font-code text-xs text-content-tertiary">
+                Showing {filteredShowcase.length} of {showcaseProjects.length}
               </span>
             </div>
 
             {filteredShowcase.length === 0 ? (
-              <p className="py-12 text-sm text-[#9ca3af]">
-                No projects match &ldquo;{searchQuery}&rdquo;.
-              </p>
+              <div className="text-center py-16 rounded-2xl border border-dashed border-white/10 bg-[#121520]/40">
+                <p className="font-body text-content-secondary text-sm">
+                  No showcase projects match "{searchQuery}" in this category.
+                </p>
+              </div>
             ) : (
-              <div className="divide-y divide-white/[0.08] border-b border-white/[0.08]">
-                {filteredShowcase.map((p, idx) => {
-                  const isOpen = expandedId === p.id;
-                  return (
-                    <article key={p.id} className="py-5 sm:py-6 transition-colors">
-                      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                        <div className="flex items-baseline gap-4 sm:gap-6 min-w-0">
-                          <span className="font-code text-xs text-[#6b7280] tabular-nums shrink-0">
-                            {String(idx + 1).padStart(2, '0')}
-                          </span>
-                          <div className="min-w-0 space-y-1">
-                            <div className="flex flex-wrap items-center gap-3">
-                              <h3 className="font-body font-semibold text-lg sm:text-xl text-[#f4f3ef]">
-                                <Link to={`/projects/${p.id}`} className="hover:text-[#455ce9] transition-colors">
-                                  {p.title}
-                                </Link>
-                              </h3>
-                              <span className="text-xs text-[#9ca3af]">{p.category}</span>
-                              {p.liveUrl && (
-                                <span className="inline-flex items-center gap-1 text-[11px] text-[#10b981] font-medium">
-                                  <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
-                                  Live
-                                </span>
-                              )}
-                            </div>
-                            <p className="text-sm text-[#9ca3af] max-w-2xl">
-                              {p.tagline}
-                            </p>
-                          </div>
-                        </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <AnimatePresence mode="popLayout">
+                  {filteredShowcase.map((p, idx) => {
+                    const accent = CATEGORY_COLORS[p.id] || '#6366f1';
+                    return (
+                      <motion.article
+                        key={p.id}
+                        layout
+                        initial={{ opacity: 0, y: 24 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, scale: 0.96 }}
+                        transition={{ duration: 0.4, delay: idx * 0.04 }}
+                        className="group relative rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 p-6 flex flex-col justify-between transition-all hover:shadow-xl hover:shadow-black/40"
+                      >
+                        {/* Top decorative glow */}
+                        <div
+                          className="absolute -top-px left-8 right-8 h-px opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                          style={{ background: `linear-gradient(90deg, transparent, ${accent}, transparent)` }}
+                        />
 
-                        <div className="flex flex-wrap items-center gap-3 pl-8 lg:pl-0 shrink-0">
-                          {p.liveUrl && (
-                            <a
-                              href={p.liveUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 text-xs font-body text-[#10b981] hover:underline"
+                        <div>
+                          {/* Category & Badge */}
+                          <div className="flex items-center justify-between gap-2 mb-4">
+                            <span
+                              className="font-code text-[11px] px-2.5 py-0.5 rounded-full border"
+                              style={{ color: accent, borderColor: `${accent}40`, backgroundColor: `${accent}12` }}
                             >
-                              <span>Live</span>
-                              <ExternalLink className="w-3 h-3" />
-                            </a>
-                          )}
-                          {p.githubUrl && (
-                            <a
-                              href={p.githubUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-xs font-body text-[#9ca3af] hover:text-[#f4f3ef]"
-                            >
-                              GitHub ↗
-                            </a>
-                          )}
-                          <Link
-                            to={`/projects/${p.id}`}
-                            className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full border border-white/10 hover:border-[#455ce9] text-xs font-body text-[#f4f3ef] transition-colors"
-                          >
-                            <span>Case Study</span>
-                            <ArrowUpRight className="w-3.5 h-3.5" />
-                          </Link>
-                          <button
-                            type="button"
-                            onClick={() => setExpandedId(isOpen ? null : p.id)}
-                            className="p-1.5 text-[#6b7280] hover:text-[#f4f3ef] transition-colors"
-                            aria-label={`Toggle details for ${p.title}`}
-                          >
-                            {isOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-                          </button>
-                        </div>
-                      </div>
-
-                      {isOpen && (
-                        <div className="mt-5 pl-8 sm:pl-10 grid grid-cols-1 lg:grid-cols-3 gap-6 pt-5 border-t border-white/[0.06] text-xs text-[#9ca3af]">
-                          <div className="lg:col-span-2 space-y-2">
-                            <p className="text-[#f4f3ef]/90 leading-relaxed">{p.description}</p>
-                            {p.architecture && (
-                              <p className="font-code text-[11px] text-[#e4ded3] pt-1">
-                                Architecture: {p.architecture}
-                              </p>
+                              {p.category}
+                            </span>
+                            {p.featured && (
+                              <span className="font-code text-[10px] text-accent-purple px-2 py-0.5 rounded bg-accent-purple/10 border border-accent-purple/20">
+                                Flagship
+                              </span>
                             )}
                           </div>
-                          <div className="space-y-2">
-                            <div className="text-[#6b7280] font-medium">Stack</div>
-                            <div className="flex flex-wrap gap-1.5">
-                              {p.techStack.map((tech) => (
-                                <span
-                                  key={tech}
-                                  className="px-2.5 py-0.5 rounded-full bg-[#121317] border border-white/[0.08] text-[11px] text-[#9ca3af]"
-                                >
-                                  {tech}
-                                </span>
-                              ))}
-                            </div>
+
+                          {/* Title & Tagline */}
+                          <h3 className="font-display font-extrabold text-xl text-white group-hover:text-accent-cyan transition-colors mb-2">
+                            <Link to={`/projects/${p.id}`} className="hover:underline">
+                              {p.title}
+                            </Link>
+                          </h3>
+
+                          <p className="font-body text-content-secondary text-xs sm:text-sm leading-relaxed mb-4 line-clamp-3">
+                            {p.description || p.tagline}
+                          </p>
+
+                          {/* Tech stack badges */}
+                          <div className="flex flex-wrap gap-1.5 mb-6">
+                            {p.techStack.slice(0, 4).map((tech) => (
+                              <span
+                                key={tech}
+                                className="px-2 py-0.5 rounded font-code text-[10px] text-content-tertiary bg-white/[0.03] border border-white/5"
+                              >
+                                {tech}
+                              </span>
+                            ))}
+                            {p.techStack.length > 4 && (
+                              <span className="px-1.5 py-0.5 rounded font-code text-[10px] text-content-tertiary">
+                                +{p.techStack.length - 4}
+                              </span>
+                            )}
                           </div>
                         </div>
-                      )}
-                    </article>
-                  );
-                })}
+
+                        {/* Card Footer Actions */}
+                        <div className="pt-4 border-t border-white/5 flex items-center justify-between gap-2">
+                          <Link
+                            to={`/projects/${p.id}`}
+                            className="inline-flex items-center gap-1.5 font-body font-semibold text-xs text-white hover:text-accent-cyan transition-colors"
+                          >
+                            <span>Read Case Study</span>
+                            <ArrowUpRight className="w-3.5 h-3.5" />
+                          </Link>
+
+                          <div className="flex items-center gap-2">
+                            {p.liveUrl && (
+                              <a
+                                href={p.liveUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-content-secondary hover:text-white transition-colors"
+                                title="Open Live Site / Demo"
+                                aria-label={`${p.title} live link`}
+                              >
+                                <ExternalLink className="w-3.5 h-3.5" />
+                              </a>
+                            )}
+                            {p.githubUrl && (
+                              <a
+                                href={p.githubUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-content-secondary hover:text-white transition-colors"
+                                title="View GitHub Repository"
+                                aria-label={`${p.title} GitHub repository`}
+                              >
+                                <Github className="w-3.5 h-3.5" />
+                              </a>
+                            )}
+                          </div>
+                        </div>
+                      </motion.article>
+                    );
+                  })}
+                </AnimatePresence>
               </div>
             )}
-          </section>
+          </div>
 
-          {/* Secondary Open Source Repositories (Clean 2-Col Ledger) */}
+          {/* Secondary Open Source Repositories */}
           {filteredSecondary.length > 0 && (
-            <section className="space-y-6">
-              <div className="pb-4 border-b border-white/[0.09]">
-                <h2 className="font-bold text-xl sm:text-2xl text-[#f4f3ef]">
-                  Additional Repositories &amp; Live Tools
+            <section className="pt-8 border-t border-white/5">
+              <div className="mb-6">
+                <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
+                  Additional Open Source Repositories &amp; Experiments
                 </h2>
+                <p className="font-body text-xs text-content-secondary mt-1">
+                  Public experiments, graphics shaders, computer vision prototypes, and utility tools on GitHub.
+                </p>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 divide-y md:divide-y-0 border-b border-white/[0.08]">
-                {filteredSecondary.map((proj) => {
-                  const liveUrl = (proj as { liveUrl?: string }).liveUrl;
-                  return (
-                    <div
-                      key={proj.id}
-                      className="py-5 border-b border-white/[0.08] flex items-start justify-between gap-4"
-                    >
-                      <div className="space-y-1 min-w-0">
-                        <div className="flex items-center gap-2.5">
-                          <h3 className="font-body font-semibold text-base text-[#f4f3ef]">
-                            {proj.title}
-                          </h3>
-                          <span className="text-xs text-[#6b7280]">{proj.category}</span>
-                        </div>
-                        <p className="text-xs text-[#9ca3af] leading-relaxed">
-                          {proj.tagline}
-                        </p>
-                      </div>
-                      <div className="flex items-center gap-3 shrink-0 pt-0.5 text-xs">
-                        {liveUrl && (
-                          <a
-                            href={liveUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-[#10b981] hover:underline font-medium"
-                          >
-                            Live ↗
-                          </a>
-                        )}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {filteredSecondary.map((proj) => (
+                  <div
+                    key={proj.id}
+                    className="p-5 rounded-xl bg-[#0c0d12] border border-white/6 hover:border-white/15 transition-all flex flex-col justify-between"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="font-code text-[10px] text-content-tertiary uppercase tracking-wider">
+                          {proj.category}
+                        </span>
                         <a
                           href={proj.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-[#9ca3af] hover:text-[#f4f3ef]"
+                          className="text-content-tertiary hover:text-white"
+                          aria-label={`${proj.title} on GitHub`}
                         >
-                          Source ↗
+                          <Github className="w-4 h-4" />
                         </a>
                       </div>
+                      <h4 className="font-display font-bold text-base text-white mb-1">
+                        {proj.title}
+                      </h4>
+                      <p className="font-body text-xs text-content-secondary leading-relaxed mb-3">
+                        {proj.tagline}
+                      </p>
                     </div>
-                  );
-                })}
+
+                    <div className="flex flex-wrap gap-1 pt-3 border-t border-white/5">
+                      {proj.techStack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="px-2 py-0.5 rounded font-code text-[9px] text-content-tertiary bg-white/[0.02]"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
               </div>
             </section>
           )}
+
+          {/* AEO / Generative Search Knowledge Hub Section */}
+          <section className="p-8 sm:p-10 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-6">
+            <div className="flex items-center gap-2 font-code text-xs text-accent-indigo">
+              <HelpCircle className="w-4 h-4" />
+              <span>Factual FAQ // Generative Search Knowledge Reference</span>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+              <div className="space-y-2">
+                <h4 className="font-display font-bold text-sm text-white">
+                  What open source projects does Tanmoy Majumder maintain?
+                </h4>
+                <p className="font-body text-xs text-content-secondary leading-relaxed">
+                  Tanmoy Majumder (Tcode-Motion) maintains TechScript (a compiled programming language toolchain in Rust), NovOS (a browser-based desktop operating system), KinotiX (live wallpaper engine), and various systems/audio utilities hosted publicly on GitHub.
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <h4 className="font-display font-bold text-sm text-white">
+                  What is TechScript?
+                </h4>
+                <p className="font-body text-xs text-content-secondary leading-relaxed">
+                  TechScript is an open-source programming language engineered in Rust by Tanmoy Majumder. It features a custom lexer, recursive-descent parser, Abstract Syntax Tree representation, and stack-based bytecode virtual machine. Read the full documentation at{' '}
+                  <Link to="/techscript" className="text-accent-cyan hover:underline">
+                    /techscript
+                  </Link>.
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <h4 className="font-display font-bold text-sm text-white">
+                  Are these projects open to contributions?
+                </h4>
+                <p className="font-body text-xs text-content-secondary leading-relaxed">
+                  Yes, public repositories on GitHub (<a href="https://github.com/Tcode-Motion" target="_blank" rel="noopener noreferrer" className="text-accent-indigo hover:underline">@Tcode-Motion</a>) are licensed under open-source licenses (primarily Apache 2.0 and MIT) and welcome pull requests and issue discussions.
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <h4 className="font-display font-bold text-sm text-white">
+                  Where can I find Android apps built by Tanmoy?
+                </h4>
+                <p className="font-body text-xs text-content-secondary leading-relaxed">
+                  All Android projects including KinotiX and Satvora AI are indexed on the dedicated{' '}
+                  <Link to="/apps" className="text-accent-cyan hover:underline">
+                    /apps
+                  </Link>{' '}
+                  hub, as well as on the official Google Play Developer profile (ID: 8946471561851740040).
+                </p>
+              </div>
+            </div>
+          </section>
         </main>
       </div>
     </>
