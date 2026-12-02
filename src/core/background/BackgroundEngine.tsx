@@ -2,28 +2,15 @@ import React from 'react';
 
 export const BackgroundEngine: React.FC = () => {
   return (
-    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none bg-[#08090d]">
-      {/* Refined editorial atmospheric gradients */}
+    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none bg-[#0a0a0c]">
+      {/* Cobalt & warm-bone split-complementary ambient wash */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           backgroundImage: `
-            radial-gradient(ellipse 70% 50% at 80% 10%, rgba(56, 189, 248, 0.08) 0%, rgba(99, 102, 241, 0.03) 45%, transparent 75%),
-            radial-gradient(ellipse 60% 50% at 15% 85%, rgba(16, 185, 129, 0.06) 0%, rgba(56, 189, 248, 0.02) 45%, transparent 70%),
-            radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.025) 0%, transparent 55%)
+            radial-gradient(ellipse 75% 45% at 75% 0%, rgba(69, 92, 233, 0.085) 0%, rgba(69, 92, 233, 0.02) 45%, transparent 75%),
+            radial-gradient(ellipse 55% 40% at 15% 95%, rgba(228, 222, 211, 0.035) 0%, transparent 65%)
           `,
-        }}
-      />
-
-      {/* Fine architectural grid */}
-      <div
-        className="absolute inset-0 opacity-[0.025]"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.14) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.14) 1px, transparent 1px)
-          `,
-          backgroundSize: '64px 64px',
         }}
       />
 
@@ -31,7 +18,7 @@ export const BackgroundEngine: React.FC = () => {
       <div
         className="absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(8,9,13,0.75) 100%)',
+          background: 'radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(10,10,12,0.75) 100%)',
         }}
       />
     </div>

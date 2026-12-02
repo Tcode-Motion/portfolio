@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SeoHead } from '@/core/seo/SeoHead';
 import { getAllApps } from '@/core/content/contentLoader';
-import { Smartphone, ExternalLink, ArrowUpRight, CheckCircle2, Play, Search, Home } from 'lucide-react';
+import { ExternalLink, ArrowUpRight, CheckCircle2, Play, Search, Home } from 'lucide-react';
 
 export const AppsPage: React.FC = () => {
   const apps = getAllApps();
@@ -48,32 +48,29 @@ export const AppsPage: React.FC = () => {
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16 pt-28 pb-20 space-y-8">
         {/* Navigation Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2.5 font-code text-xs text-slate-400">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 font-body text-xs text-[#9ca3af]">
           <Link
             to="/"
-            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] hover:text-white transition-colors border border-white/10"
+            className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
           >
-            <Home className="w-3.5 h-3.5 text-sky-400" />
+            <Home className="w-3.5 h-3.5 text-[#455ce9]" />
             <span>Home</span>
           </Link>
           <span className="text-white/25">/</span>
-          <span className="text-slate-200">Applications</span>
+          <span className="text-[#f5f5f7]">Applications</span>
         </nav>
 
         {/* Header */}
-        <header className="space-y-4 pb-8 border-b border-white/10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400">
-            <Smartphone className="w-3.5 h-3.5" />
-            <span className="font-code text-xs font-medium">
-              Android &amp; Native Applications
-            </span>
-          </div>
+        <header className="space-y-4 pb-8 border-b border-white/[0.09]">
+          <span className="font-body text-xs text-[#10b981] font-medium block">
+            Android &amp; Native Applications
+          </span>
 
-          <h1 className="font-display font-extrabold text-4xl sm:text-6xl text-white tracking-tight">
+          <h1 className="font-bold text-4xl sm:text-6xl text-[#f5f5f7] tracking-[-0.03em]">
             Applications &amp; Mobile Software
           </h1>
 
-          <p className="font-body text-base sm:text-xl text-slate-400 max-w-3xl leading-relaxed">
+          <p className="font-body text-base sm:text-lg text-[#9ca3af] max-w-3xl leading-relaxed">
             Production mobile products and native applications built by Tanmoy Majumder — live on Google Play and open source on GitHub.
           </p>
 
@@ -82,33 +79,33 @@ export const AppsPage: React.FC = () => {
               href="https://play.google.com/store/apps/dev?id=8946471561851740040"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-code text-slate-200 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#121317] hover:bg-[#191b22] border border-white/10 text-xs font-body text-[#f5f5f7] transition-all"
             >
-              <Play className="w-3.5 h-3.5 text-emerald-400 fill-emerald-400" />
-              <span>Google Play Developer Console (ID: 8946471561851740040)</span>
-              <ExternalLink className="w-3 h-3 text-slate-500" />
+              <Play className="w-3.5 h-3.5 text-[#10b981] fill-[#10b981]" />
+              <span>Google Play Developer Console (8946471561851740040)</span>
+              <ExternalLink className="w-3 h-3 text-[#6b7280]" />
             </a>
           </div>
         </header>
 
         {/* Search & Filter Bar */}
-        <div className="flex items-center gap-3 p-3 rounded-2xl border border-white/10 bg-[#0e1017] max-w-md">
-          <Search className="w-4 h-4 text-slate-500 shrink-0 ml-1" />
+        <div className="flex items-center gap-3 px-4 py-2.5 rounded-full border border-white/10 bg-[#121317] max-w-md">
+          <Search className="w-4 h-4 text-[#6b7280] shrink-0" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search applications by name, tech or feature..."
-            className="w-full bg-transparent text-sm text-white placeholder-slate-500 focus:outline-none font-sans"
+            className="w-full bg-transparent text-sm text-white placeholder-[#6b7280] focus:outline-none font-body"
           />
         </div>
 
         {/* Apps Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {filteredApps.map((app) => (
             <article
               key={app.id}
-              className="p-6 sm:p-8 rounded-2xl border border-white/[0.08] bg-[#0e1017]/90 hover:bg-[#131620] hover:border-white/20 transition-all duration-300 backdrop-blur-md flex flex-col justify-between space-y-6"
+              className="p-6 sm:p-8 rounded-2xl border border-white/[0.08] bg-[#121317] hover:border-[#455ce9]/60 transition-all duration-300 flex flex-col justify-between space-y-6"
             >
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">

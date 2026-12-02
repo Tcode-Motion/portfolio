@@ -54,11 +54,11 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
       <header
         className="fixed top-3 left-1/2 -translate-x-1/2 z-50 hidden md:flex items-center gap-1 lg:gap-1.5 px-3 py-1.5 rounded-full max-w-[95vw] shadow-2xl transition-all select-none"
         style={{
-          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(10, 15, 29, 0.82) 30%, rgba(6, 9, 18, 0.92) 100%)',
-          backdropFilter: 'blur(32px) saturate(190%)',
-          WebkitBackdropFilter: 'blur(32px) saturate(190%)',
-          border: '1px solid rgba(255, 255, 255, 0.14)',
-          boxShadow: 'inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.35), inset 0 -1px 1px 0 rgba(0, 0, 0, 0.4), 0 20px 50px -10px rgba(0, 0, 0, 0.75), 0 0 25px -5px rgba(196, 255, 54, 0.08)',
+          background: 'rgba(18, 19, 23, 0.85)',
+          backdropFilter: 'blur(24px) saturate(160%)',
+          WebkitBackdropFilter: 'blur(24px) saturate(160%)',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          boxShadow: '0 16px 40px -12px rgba(0, 0, 0, 0.7)',
         }}
       >
         {/* Brand Anchor Capsule */}
@@ -66,9 +66,9 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           to="/"
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
-          className="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-white/[0.08] transition-all group shrink-0"
+          className="flex items-center gap-2.5 pl-1 pr-2.5 py-1 rounded-full hover:bg-white/[0.06] transition-all group shrink-0"
         >
-          <div className="relative w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_12px_rgba(196,255,54,0.35)] group-hover:scale-105 transition-transform shrink-0">
+          <div className="relative w-7 h-7 rounded-full overflow-hidden border border-white/20 group-hover:scale-105 transition-transform shrink-0">
             <img
               src="/avatar.png"
               alt="Tanmoy Majumder"
@@ -78,10 +78,10 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             />
           </div>
           <div className="flex flex-col">
-            <span className="font-display font-semibold text-[13px] tracking-tight text-white group-hover:text-[#c4ff36] transition-colors leading-none">
+            <span className="font-body font-semibold text-[13px] text-[#f5f5f7] group-hover:text-white transition-colors leading-none">
               {profile.name}
             </span>
-            <span className="font-code text-[9px] text-[#c4ff36] tracking-wider leading-none mt-0.5">
+            <span className="font-code text-[9px] text-[#9ca3af] tracking-wider leading-none mt-0.5">
               @{profile.handle}
             </span>
           </div>
@@ -130,11 +130,11 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
               playClick();
               onOpenCli();
             }}
-            className="p-1.5 rounded-full text-white/70 hover:text-[#c4ff36] hover:bg-white/[0.08] hover:scale-105 transition-all active:scale-95 shrink-0"
+            className="p-1.5 rounded-full text-white/70 hover:text-white hover:bg-white/[0.08] transition-all active:scale-95 shrink-0"
             title="Open Developer Terminal (Ctrl+K or `)"
             aria-label="Developer Terminal"
           >
-            <Terminal className="w-3.5 h-3.5 text-[#c4ff36]" />
+            <Terminal className="w-3.5 h-3.5 text-[#9ca3af]" />
           </button>
         )}
 
@@ -143,10 +143,10 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           to="/connect"
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
-          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#a3e020] text-[#07090e] font-display text-xs font-bold shadow-[0_0_15px_rgba(196,255,54,0.35)] hover:shadow-[0_0_25px_rgba(196,255,54,0.55)] hover:scale-105 active:scale-95 transition-all shrink-0 ml-0.5"
+          className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#455ce9] hover:bg-[#3b50d4] text-white font-body text-xs font-semibold active:scale-95 transition-all shrink-0 ml-0.5"
         >
           <span>Contact</span>
-          <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5]" />
+          <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.2]" />
         </Link>
       </header>
 
@@ -157,7 +157,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
       <header
         className="fixed top-0 left-0 right-0 z-40 px-4 py-2.5 flex md:hidden items-center justify-between border-b border-white/10"
         style={{
-          background: 'rgba(7, 9, 14, 0.92)',
+          background: 'rgba(10, 10, 12, 0.92)',
           backdropFilter: 'blur(24px)',
           WebkitBackdropFilter: 'blur(24px)',
         }}
@@ -168,7 +168,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           onClick={() => playClick()}
           className="flex items-center gap-2.5 active:scale-95 transition-transform"
         >
-          <div className="w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_10px_rgba(196,255,54,0.3)] shrink-0">
+          <div className="w-7 h-7 rounded-full overflow-hidden border border-white/20 shrink-0">
             <img
               src="/avatar.png"
               alt="Tanmoy Majumder"
@@ -178,10 +178,10 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             />
           </div>
           <div className="flex flex-col">
-            <span className="font-display font-semibold text-xs tracking-tight text-white leading-none">
+            <span className="font-body font-semibold text-xs text-white leading-none">
               {profile.name}
             </span>
-            <span className="font-code text-[9px] text-[#c4ff36] leading-none mt-0.5">
+            <span className="font-code text-[9px] text-[#9ca3af] leading-none mt-0.5">
               @{profile.handle}
             </span>
           </div>
@@ -194,7 +194,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             <Link
               to="/"
               onClick={() => playClick()}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] font-display font-bold text-xs shadow-[0_0_14px_rgba(196,255,54,0.4)] active:scale-95 transition-transform"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#455ce9] text-white font-body font-semibold text-xs active:scale-95 transition-transform"
             >
               <Home className="w-3.5 h-3.5" />
               <span>Home</span>

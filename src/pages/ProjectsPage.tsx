@@ -3,19 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { SeoHead } from '@/core/seo/SeoHead';
 import { getAllProjects, getSecondaryProjects, getGithubSnapshot } from '@/core/content/contentLoader';
-import { Github, ArrowUpRight, Search, ExternalLink, Code2, Terminal, Sparkles, HelpCircle, Home } from 'lucide-react';
-
-const CATEGORY_COLORS: Record<string, string> = {
-  'techscript': '#c4ff36',
-  'satvora-ai': '#10b981',
-  'kinotix': '#f43f5e',
-  'novos': '#38bdf8',
-  'neosketch': '#00b4ab',
-  'vortyx': '#f59e0b',
-  'arc-reactor-3d': '#00f2fe',
-  'aurora-os': '#a855f7',
-  'os-wallpapers': '#ec4899',
-};
+import { Github, ArrowUpRight, Search, ExternalLink, Home } from 'lucide-react';
 
 export const ProjectsPage: React.FC = () => {
   const showcaseProjects = getAllProjects();
@@ -104,93 +92,69 @@ export const ProjectsPage: React.FC = () => {
         ]}
       />
 
-      <div className="min-h-screen text-white">
+      <div className="min-h-screen text-[#f5f5f7]">
         {/* Header */}
-        <header className="pt-28 pb-12 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 space-y-6">
+        <header className="pt-28 pb-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 space-y-5">
           {/* Navigation Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2.5 font-code text-xs text-slate-400">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 font-body text-xs text-[#9ca3af]">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] hover:text-white transition-colors border border-white/10"
+              className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
             >
-              <Home className="w-3.5 h-3.5 text-sky-400" />
+              <Home className="w-3.5 h-3.5 text-[#455ce9]" />
               <span>Home</span>
             </Link>
             <span className="text-white/25">/</span>
-            <span className="text-slate-200">Projects</span>
+            <span className="text-[#f5f5f7]">Projects</span>
           </nav>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 font-code text-xs text-slate-300"
-          >
-            <Terminal className="w-3.5 h-3.5 text-sky-400" />
-            <span>Engineering Catalog</span>
-          </motion.div>
-
           <motion.h1
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-            className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6 tracking-tight"
+            transition={{ duration: 0.6 }}
+            className="font-bold text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-[-0.03em] text-[#f5f5f7]"
           >
             Engineering Projects &amp; <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-100 via-slate-300 to-sky-300">
-              Architectural Case Studies
-            </span>
+            <span className="text-[#e4ded3]">Architectural Case Studies</span>
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.15 }}
-            className="font-body text-slate-400 max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="font-body text-[#9ca3af] max-w-2xl text-base sm:text-lg leading-relaxed"
           >
             Every project listed here is built from scratch by Tanmoy Majumder (@Tcode-Motion), documented with system architectures, source repositories, and live deployments.
           </motion.p>
 
-          {/* Factual stats banner */}
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.25 }}
-            className="flex flex-wrap items-center gap-4 sm:gap-8 py-3 px-5 rounded-2xl bg-[#0e1017]/90 border border-white/[0.08] text-xs font-code text-slate-400 max-w-3xl"
-          >
-            <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <span>Public Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-sky-400" />
-              <span>GitHub Stars: <strong className="text-white">{gh.totalStars}+</strong></span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Code2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Primary Stack: <strong className="text-white">Rust, Kotlin, TS, Python</strong></span>
-            </div>
-          </motion.div>
+          {/* Clean inline stats */}
+          <div className="flex flex-wrap items-center gap-6 pt-2 text-xs font-body text-[#9ca3af]">
+            <span><strong className="text-[#f5f5f7] font-semibold">{gh.publicRepoCount}</strong> Public Repositories</span>
+            <span className="text-white/20">·</span>
+            <span><strong className="text-[#f5f5f7] font-semibold">{gh.totalStars}+</strong> GitHub Stars</span>
+            <span className="text-white/20">·</span>
+            <span>Stack: <strong className="text-[#f5f5f7] font-medium">Rust, Kotlin, TypeScript, Python</strong></span>
+          </div>
         </header>
 
         {/* Search & Filter Bar */}
-        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#08090d]/90 backdrop-blur-xl border-y border-white/[0.06] py-4">
+        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#0a0a0c]/90 backdrop-blur-xl border-y border-white/[0.08] py-4">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row gap-4 items-center justify-between">
             {/* Search Input */}
             <div className="relative w-full md:w-80">
-              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-content-tertiary" />
+              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#6b7280]" />
               <input
                 type="text"
                 placeholder="Search by title, tech, or concept..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#121520] border border-white/10 text-white font-body text-xs placeholder:text-content-tertiary focus:outline-none focus:border-accent-indigo transition-colors"
+                className="w-full pl-10 pr-4 py-2 rounded-full bg-[#121317] border border-white/10 text-white font-body text-xs placeholder:text-[#6b7280] focus:outline-none focus:border-[#455ce9] transition-colors"
                 aria-label="Filter projects by keyword"
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-content-tertiary hover:text-white text-xs font-code"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#6b7280] hover:text-white text-xs font-code"
                 >
                   ✕
                 </button>
@@ -203,10 +167,10 @@ export const ProjectsPage: React.FC = () => {
                 <button
                   key={cat.id}
                   onClick={() => setSelectedCategory(cat.id)}
-                  className={`px-3.5 py-1.5 rounded-full font-code text-xs transition-all ${
+                  className={`px-4 py-1.5 rounded-full font-body text-xs transition-all ${
                     selectedCategory === cat.id
-                      ? 'bg-white text-black font-semibold shadow-md'
-                      : 'border border-white/10 text-content-secondary hover:text-white hover:border-white/20 bg-white/[0.02]'
+                      ? 'bg-[#455ce9] text-white font-medium'
+                      : 'border border-white/10 text-[#9ca3af] hover:text-white hover:border-white/25 bg-[#121317]'
                   }`}
                 >
                   {cat.label}
@@ -243,43 +207,40 @@ export const ProjectsPage: React.FC = () => {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <AnimatePresence mode="popLayout">
-                  {filteredShowcase.map((p, idx) => {
-                    const accent = CATEGORY_COLORS[p.id] || '#6366f1';
-                    return (
+                  {filteredShowcase.map((p, idx) => (
                       <motion.article
                         key={p.id}
                         layout
-                        initial={{ opacity: 0, y: 24 }}
+                        initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, scale: 0.96 }}
-                        transition={{ duration: 0.4, delay: idx * 0.04 }}
-                        className="group relative rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 p-6 flex flex-col justify-between transition-all hover:shadow-xl hover:shadow-black/40"
+                        transition={{ duration: 0.35, delay: idx * 0.03 }}
+                        className="group relative rounded-2xl bg-[#121317] border border-white/[0.08] hover:border-[#455ce9]/60 p-6 flex flex-col justify-between transition-all"
                       >
-                        {/* Top decorative glow */}
-                        <div
-                          className="absolute -top-px left-8 right-8 h-px opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                          style={{ background: `linear-gradient(90deg, transparent, ${accent}, transparent)` }}
-                        />
-
                         <div>
                           {/* Category & Badge */}
                           <div className="flex items-center justify-between gap-2 mb-4">
-                            <span
-                              className="font-code text-[11px] px-2.5 py-0.5 rounded-full border"
-                              style={{ color: accent, borderColor: `${accent}40`, backgroundColor: `${accent}12` }}
-                            >
+                            <span className="font-body text-xs text-[#9ca3af]">
                               {p.category}
                             </span>
-                            {p.featured && (
-                              <span className="font-code text-[10px] text-accent-purple px-2 py-0.5 rounded bg-accent-purple/10 border border-accent-purple/20">
-                                Flagship
-                              </span>
-                            )}
+                            <div className="flex items-center gap-2">
+                              {p.liveUrl && (
+                                <span className="inline-flex items-center gap-1.5 text-[11px] font-body text-[#10b981] font-medium">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
+                                  Live
+                                </span>
+                              )}
+                              {p.featured && (
+                                <span className="font-body text-[11px] text-[#e4ded3] px-2.5 py-0.5 rounded-full bg-white/[0.05] border border-white/10">
+                                  Flagship
+                                </span>
+                              )}
+                            </div>
                           </div>
 
                           {/* Title & Tagline */}
-                          <h3 className="font-display font-extrabold text-xl text-white group-hover:text-accent-cyan transition-colors mb-2">
-                            <Link to={`/projects/${p.id}`} className="hover:underline">
+                          <h3 className="font-body font-semibold text-xl text-[#f5f5f7] group-hover:text-[#455ce9] transition-colors mb-2">
+                            <Link to={`/projects/${p.id}`}>
                               {p.title}
                             </Link>
                           </h3>
@@ -344,8 +305,7 @@ export const ProjectsPage: React.FC = () => {
                           </div>
                         </div>
                       </motion.article>
-                    );
-                  })}
+                  ))}
                 </AnimatePresence>
               </div>
             )}
@@ -422,12 +382,11 @@ export const ProjectsPage: React.FC = () => {
             </section>
           )}
 
-          {/* AEO / Generative Search Knowledge Hub Section */}
-          <section className="p-8 sm:p-10 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-6">
-            <div className="flex items-center gap-2 font-code text-xs text-accent-indigo">
-              <HelpCircle className="w-4 h-4" />
-              <span>Factual FAQ // Generative Search Knowledge Reference</span>
-            </div>
+          {/* Engineering Reference */}
+          <section className="p-8 sm:p-10 rounded-2xl bg-[#121317] border border-white/[0.08] space-y-6">
+            <h2 className="font-bold text-lg text-[#e4ded3]">
+              Architecture &amp; Open Source Notes
+            </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
               <div className="space-y-2">
