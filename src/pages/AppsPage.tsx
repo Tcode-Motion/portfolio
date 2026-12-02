@@ -105,7 +105,7 @@ export const AppsPage: React.FC = () => {
           {filteredApps.map((app) => (
             <article
               key={app.id}
-              className="p-6 sm:p-8 rounded-2xl border border-white/[0.08] bg-[#121317] hover:border-[#455ce9]/60 transition-all duration-300 flex flex-col justify-between space-y-6"
+              className="p-6 sm:p-8 rounded-xl border border-white/[0.08] bg-[#121317] hover:border-[#455ce9]/60 transition-colors flex flex-col justify-between space-y-6"
             >
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">

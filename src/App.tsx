@@ -6,7 +6,6 @@ import { ScrollProvider } from '@/core/scroll/ScrollContext';
 import { SoundProvider } from '@/core/audio/SoundManager';
 // Background & Utilities
 import { BackgroundEngine } from '@/core/background/BackgroundEngine';
-import { GlobalPlanetaryCanvas } from '@/core/background/GlobalPlanetaryCanvas';
 import { Navbar } from '@/modules/navigation/Navbar';
 import { Footer } from '@/modules/navigation/Footer';
 import { NoiseTexture } from '@/primitives/NoiseTexture';
@@ -58,7 +57,6 @@ const AppContent: React.FC = () => {
       )}
       <ScrollToTop />
       <BackgroundEngine />
-      <GlobalPlanetaryCanvas />
       <ScrollProgress />
       <NoiseTexture />
 

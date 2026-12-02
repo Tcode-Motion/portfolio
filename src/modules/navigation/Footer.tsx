@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="w-full relative z-10 border-t border-white/10 bg-[#0a0a0c]/95 backdrop-blur-2xl pt-14 pb-28 sm:pb-12 px-4 sm:px-6 md:px-10 lg:px-16 mt-20">
+    <footer className="w-full relative z-10 border-t border-white/[0.08] bg-[#0b0b0d] pt-14 pb-20 sm:pb-12 px-5 sm:px-8 md:px-12 lg:px-16 mt-24">
       <div className="max-w-[1400px] mx-auto">
         {/* Top 4-Column Layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 border-b border-white/10">
