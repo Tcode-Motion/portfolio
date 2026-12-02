@@ -31,60 +31,99 @@ const technologies = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/content/
 
 const BASE_URL = 'https://tanmoy.is-a.dev';
 
+const clampText = (text, max) => {
+  if (!text) return '';
+  const clean = String(text).replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  return `${clean.slice(0, max - 1).trimEnd()}…`;
+};
+
+const STATIC_NAV = `
+  <header class="border-b border-white/10 bg-[#08090d] px-6 py-4">
+    <nav aria-label="Primary Navigation" class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4 text-sm">
+      <a href="/" class="font-bold text-white">Tanmoy Majumder (@Tcode-Motion)</a>
+      <ul class="flex flex-wrap gap-4 text-gray-300">
+        <li><a href="/">Home</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/apps/">Apps</a></li>
+        <li><a href="/techscript/">TechScript</a></li>
+        <li><a href="/technologies/">Technologies</a></li>
+        <li><a href="/workflow/">Workflow</a></li>
+        <li><a href="/journey/">Journey</a></li>
+        <li><a href="/now/">Now</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/connect/">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+`;
+
+const STATIC_FOOTER = `
+  <footer class="border-t border-white/10 bg-[#08090d] px-6 py-8 mt-12 text-xs text-gray-400">
+    <div class="max-w-5xl mx-auto flex flex-wrap justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold">Tanmoy Majumder — Software Engineer &amp; Systems Creator</p>
+        <p>West Bengal, India · <a href="mailto:tcodemotion@gmail.com">tcodemotion@gmail.com</a></p>
+      </div>
+      <nav aria-label="Footer Navigation" class="flex flex-wrap gap-4">
+        <a href="/projects/">All Projects</a>
+        <a href="/apps/">Android &amp; Desktop Apps</a>
+        <a href="/techscript/">TechScript Compiler</a>
+        <a href="/resume/">Resume</a>
+        <a href="/blog/">Engineering Blog</a>
+        <a href="/about/">About</a>
+        <a href="/connect/">Contact</a>
+      </nav>
+    </div>
+  </footer>
+`;
+
 // Define static routes to prerender
 const routes = [
   {
     path: '',
-    title: 'Tanmoy Majumder | Coder, AI App Builder & Open Source',
-    description: 'Official portfolio and technical knowledge hub for Tanmoy Majumder (Tcode-Motion). Creator of TechScript (Rust language & compiler) and Android developer of KinotiX on Google Play and Satvora AI.',
+    title: 'Tanmoy Majumder | Software Engineer & Creator',
+    description: 'Tanmoy Majumder (Tcode-Motion) — software engineer building Rust compilers (TechScript), desktop tools (DeskMac), and Android apps.',
     bodyHtml: `
-      <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-5xl mx-auto space-y-12">
+      ${STATIC_NAV}
+      <main class="min-h-screen bg-[#08090d] text-white p-8 max-w-5xl mx-auto space-y-12">
         <header class="space-y-4">
-          <p class="text-xs font-mono text-[#c4ff36] uppercase tracking-wider">// Verified Knowledge Base &amp; Developer Hub</p>
+          <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Developer Portfolio &amp; Knowledge Base</p>
           <h1 class="text-5xl font-extrabold">Tanmoy Majumder</h1>
-          <p class="text-xl text-gray-300">Coder, AI App Builder &amp; Open Source Contributor (online alias Tcode-Motion)</p>
+          <p class="text-xl text-gray-300">Software Engineer, AI App Builder &amp; Open Source Creator (@Tcode-Motion)</p>
           <p class="text-sm text-gray-400 max-w-2xl leading-relaxed">
-            Building programming languages in Rust, native Android applications on Google Play, and modern web architectures.
+            Engineering programming languages in Rust, high-performance Windows desktop environments, native Android applications on Google Play, and modern web architectures.
           </p>
         </header>
 
         <section class="space-y-4">
-          <h2 class="text-2xl font-bold">Featured Projects &amp; Software Systems</h2>
+          <h2 class="text-2xl font-bold">Featured Flagship Works</h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <article class="p-4 rounded-xl border border-white/10 bg-[#121520]">
-              <h3 class="text-lg font-bold"><a href="/techscript" class="hover:underline">TechScript 2.0</a></h3>
-              <p class="text-xs text-gray-400">A compiled, human-readable programming language toolchain written in Rust with custom lexer, parser, AST, bytecode VM, and CLI driver.</p>
-            </article>
-            <article class="p-4 rounded-xl border border-white/10 bg-[#121520]">
-              <h3 class="text-lg font-bold"><a href="/apps/kinotix" class="hover:underline">KinotiX Wallpaper Engine</a></h3>
-              <p class="text-xs text-gray-400">Interactive 4K live &amp; 3D parallax wallpaper engine published on Google Play (com.kinotix.app) with OpenGL ES and hardware gyro sensors.</p>
-            </article>
-            <article class="p-4 rounded-xl border border-white/10 bg-[#121520]">
-              <h3 class="text-lg font-bold"><a href="/apps/satvora-ai" class="hover:underline">Satvora AI</a></h3>
-              <p class="text-xs text-gray-400">Multimodal food scanning and nutrition tracking application for Android in active closed testing.</p>
-            </article>
-            <article class="p-4 rounded-xl border border-white/10 bg-[#121520]">
-              <h3 class="text-lg font-bold"><a href="/projects/novos" class="hover:underline">NovOS</a></h3>
-              <p class="text-xs text-gray-400">Web-based desktop operating system with reactive window management and virtual file system.</p>
-            </article>
+            ${showcase.slice(0, 6).map(p => `
+              <article class="p-4 rounded-xl border border-white/10 bg-[#0e1017]">
+                <h3 class="text-lg font-bold"><a href="/projects/${p.id}/" class="hover:underline">${p.title}</a></h3>
+                <p class="text-xs text-gray-400">${p.tagline}</p>
+              </article>
+            `).join('')}
           </div>
         </section>
 
         <section class="space-y-4">
-          <h2 class="text-2xl font-bold">Core Navigation</h2>
-          <ul class="flex flex-wrap gap-4 text-sm font-mono text-[#c4ff36]">
-            <li><a href="/projects" class="hover:underline">/projects</a></li>
-            <li><a href="/apps" class="hover:underline">/apps</a></li>
-            <li><a href="/techscript" class="hover:underline">/techscript</a></li>
-            <li><a href="/technologies" class="hover:underline">/technologies</a></li>
-            <li><a href="/now" class="hover:underline">/now</a></li>
-            <li><a href="/workflow" class="hover:underline">/workflow</a></li>
-            <li><a href="/journey" class="hover:underline">/journey</a></li>
-            <li><a href="/about" class="hover:underline">/about</a></li>
-            <li><a href="/connect" class="hover:underline">/connect</a></li>
+          <h2 class="text-2xl font-bold">Explore Directory</h2>
+          <ul class="flex flex-wrap gap-4 text-sm font-mono text-emerald-400">
+            <li><a href="/projects/" class="hover:underline">/projects/</a></li>
+            <li><a href="/apps/" class="hover:underline">/apps/</a></li>
+            <li><a href="/techscript/" class="hover:underline">/techscript/</a></li>
+            <li><a href="/technologies/" class="hover:underline">/technologies/</a></li>
+            <li><a href="/now/" class="hover:underline">/now/</a></li>
+            <li><a href="/workflow/" class="hover:underline">/workflow/</a></li>
+            <li><a href="/journey/" class="hover:underline">/journey/</a></li>
+            <li><a href="/about/" class="hover:underline">/about/</a></li>
+            <li><a href="/connect/" class="hover:underline">/connect/</a></li>
           </ul>
         </section>
       </main>
+      ${STATIC_FOOTER}
     `,
   },
   {
@@ -155,7 +194,7 @@ const routes = [
           ${showcase.map(p => `
             <article class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-3">
               <span class="text-xs font-mono text-cyan-400">${p.category}</span>
-              <h2 class="text-xl font-bold text-white"><a href="/projects/${p.id}" class="hover:underline">${p.title}</a></h2>
+              <h2 class="text-xl font-bold text-white"><a href="/projects/${p.id}/" class="hover:underline">${p.title}</a></h2>
               <p class="text-xs text-gray-300">${p.description || p.tagline}</p>
               <div class="text-xs font-mono text-gray-500">${p.techStack.join(' • ')}</div>
             </article>
@@ -178,7 +217,7 @@ const routes = [
           ${apps.map(a => `
             <article class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-3">
               <span class="text-xs font-mono text-emerald-400">${a.category} • ${a.status}</span>
-              <h2 class="text-xl font-bold text-white"><a href="/apps/${a.id}" class="hover:underline">${a.name}</a></h2>
+              <h2 class="text-xl font-bold text-white"><a href="/apps/${a.id}/" class="hover:underline">${a.name}</a></h2>
               <p class="text-xs text-gray-300">${a.summary}</p>
               ${a.packageId ? `<p class="text-[11px] font-mono text-gray-400">Package: ${a.packageId}</p>` : ''}
               <div class="text-xs font-mono text-gray-500">${a.techStack.join(' • ')}</div>
@@ -396,24 +435,32 @@ console.log(`Prerendering ${routes.length} static routes for crawlable HTML outp
 
 routes.forEach(route => {
   const canonicalUrl = route.path ? `${BASE_URL}/${route.path}/` : `${BASE_URL}/`;
+  const safeTitle = clampText(route.title, 58).replace(/"/g, '&quot;');
+  const safeDesc = clampText(route.description, 152).replace(/"/g, '&quot;');
+  const wrappedBody = route.bodyHtml.includes('aria-label="Primary Navigation"')
+    ? route.bodyHtml
+    : `${STATIC_NAV}\n${route.bodyHtml}\n${STATIC_FOOTER}`;
+
   let html = templateHtml;
 
   // Replace Title
-  html = html.replace(/<title>.*?<\/title>/i, `<title>${route.title}</title>`);
+  html = html.replace(/<title>.*?<\/title>/i, `<title>${safeTitle}</title>`);
 
   // Replace Description
-  html = html.replace(/<meta\s+name=["']description["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="description" content="${route.description.replace(/"/g, '&quot;')}" />`);
+  html = html.replace(/<meta\s+name=["']description["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="description" content="${safeDesc}" />`);
 
   // Replace Canonical Link
   html = html.replace(/<link\s+rel=["']canonical["']\s+href=["'].*?["']\s*\/?>/i, `<link rel="canonical" href="${canonicalUrl}" />`);
 
-  // Replace OpenGraph Title & Description
-  html = html.replace(/<meta\s+property=["']og:title["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:title" content="${route.title.replace(/"/g, '&quot;')}" />`);
-  html = html.replace(/<meta\s+property=["']og:description["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:description" content="${route.description.replace(/"/g, '&quot;')}" />`);
+  // Replace OpenGraph & Twitter Title & Description
+  html = html.replace(/<meta\s+property=["']og:title["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:title" content="${safeTitle}" />`);
+  html = html.replace(/<meta\s+property=["']og:description["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:description" content="${safeDesc}" />`);
   html = html.replace(/<meta\s+property=["']og:url["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:url" content="${canonicalUrl}" />`);
+  html = html.replace(/<meta\s+name=["']twitter:title["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="twitter:title" content="${safeTitle}" />`);
+  html = html.replace(/<meta\s+name=["']twitter:description["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="twitter:description" content="${safeDesc}" />`);
 
   // Inject semantic HTML into <noscript> for crawlers while preserving the instant inline dark loader in #root
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/i, `<noscript>\n${route.bodyHtml}\n    </noscript>`);
+  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/i, `<noscript>\n${wrappedBody}\n    </noscript>`);
 
   // Target directory
   const targetDir = route.path ? path.join(distDir, route.path) : distDir;

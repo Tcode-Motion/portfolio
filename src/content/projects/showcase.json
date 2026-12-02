@@ -13,7 +13,7 @@
     "techStack": ["Rust", "Cargo Workspaces", "Compiler Design", "AST", "Bytecode VM", "CLI Tooling", "WebAssembly", "TypeScript"],
     "githubUrl": "https://github.com/Tcode-Motion/techscript",
     "githubRepo": "Tcode-Motion/techscript",
-    "liveUrl": "https://tanmoy.is-a.dev/techscript/",
+    "liveUrl": "https://techscript.is-a.dev/",
     "features": [
       "Custom Lexer & Tokenizer with zero-copy source slice spans",
       "Recursive descent parser generating validated Abstract Syntax Trees (AST)",
@@ -320,6 +320,128 @@
     "roadmap": [
       { "phase": "Phase 1", "title": "Minimalist OLED Dark Wallpaper Collection", "status": "completed" },
       { "phase": "Phase 2", "title": "Multi-Aspect Ratio Optimization Pipeline", "status": "completed" }
+    ],
+    "interactiveType": "case-study"
+  },
+  {
+    "id": "deskmac",
+    "featured": true,
+    "layout": "featured",
+    "title": "DeskMac Pro",
+    "tagline": "High-performance macOS Sequoia desktop environment and dock for Windows 11, written in Rust.",
+    "category": "Desktop App • Rust & Windows",
+    "color": "#38bdf8",
+    "description": "DeskMac Pro brings a fluid, native macOS Sequoia-inspired dock, menu bar, and window workflow to Windows 11. Engineered in Rust for minimal memory overhead, 120Hz animations, and native Win32 shell integration, currently submitted on Microsoft Partner Center.",
+    "problem": "Windows desktop customization tools often rely on heavy Electron shells or legacy scripting engines that consume excessive RAM and stutter under high-refresh displays.",
+    "solution": "Built a native Rust core interfacing directly with Windows DWM and Win32 APIs to render hardware-accelerated dock physics, app switching, and instant launcher overlays.",
+    "techStack": ["Rust", "Windows 11", "Win32 API", "DWM", "Microsoft Store", "GPU Rendering"],
+    "githubUrl": "https://github.com/Tcode-Motion/DeskMac",
+    "githubRepo": "Tcode-Motion/DeskMac",
+    "liveUrl": "https://github.com/Tcode-Motion/DeskMac",
+    "features": [
+      "Native Rust desktop dock with smooth magnification physics and 120Hz frame pacing",
+      "Top system menu bar with live tray, media, and workspace status",
+      "Ultra-low memory footprint compared to Electron/web-based desktop overlays",
+      "Packaged for Microsoft Store distribution on Windows 11"
+    ],
+    "architecture": "Win32 Shell Hook → Rust Event Loop → DWM Composition Layer → Hardware-Accelerated Dock & Menu Bar",
+    "timeline": "2026 — Microsoft Store Submission",
+    "challenges": ["Synchronizing Win32 window focus hooks without blocking foreground input"],
+    "optimizations": ["Zero-allocation message loop and GPU-composited dock surfaces"],
+    "roadmap": [
+      { "phase": "Phase 1", "title": "Rust Win32 Shell Hook & Dock Physics Core", "status": "completed" },
+      { "phase": "Phase 2", "title": "macOS Sequoia Visual System & Menu Bar", "status": "completed" },
+      { "phase": "Phase 3", "title": "Microsoft Partner Center Store Packaging", "status": "in-progress" }
+    ],
+    "interactiveType": "case-study"
+  },
+  {
+    "id": "lynqdrop",
+    "featured": true,
+    "layout": "featured",
+    "title": "LynqDrop",
+    "tagline": "Fast, secure cross-platform local & zero-install browser file sharing.",
+    "category": "Networking • Cross-Platform",
+    "color": "#10b981",
+    "description": "LynqDrop enables instant, zero-install file transfers between phones, laptops, and browsers over local networks and peer-to-peer channels. Combines a lightweight browser receiver with native Flutter/Dart clients for high-throughput encrypted sharing.",
+    "problem": "Transferring large files across Android, Windows, and macOS usually requires cloud uploads, account logins, or installing matching apps on every device.",
+    "solution": "Engineered a zero-install local discovery and streaming transfer protocol where any device can send or receive files directly via browser or native app.",
+    "techStack": ["JavaScript", "Dart", "Flutter", "WebSockets", "Local HTTP", "P2P"],
+    "githubUrl": "https://github.com/Tcode-Motion/lynqdrop",
+    "githubRepo": "Tcode-Motion/lynqdrop",
+    "liveUrl": "https://github.com/Tcode-Motion/lynqdrop",
+    "features": [
+      "Zero-install browser receiver — scan QR or open local link to transfer immediately",
+      "Cross-platform support across Android, Windows, and web browsers",
+      "Direct LAN streaming without third-party cloud storage or size caps"
+    ],
+    "architecture": "Local Discovery → Encrypted Chunk Stream → Browser WebSocket / Native Dart Client",
+    "timeline": "2026 — Open Source",
+    "challenges": ["Handling multi-gigabyte browser stream backpressure across mobile Safari and Chrome"],
+    "optimizations": ["Chunked binary WebSocket frames with adaptive buffer sizing"],
+    "roadmap": [
+      { "phase": "Phase 1", "title": "Zero-Install Browser Transfer Engine", "status": "completed" },
+      { "phase": "Phase 2", "title": "Cross-Platform Dart/Flutter Client Core", "status": "completed" }
+    ],
+    "interactiveType": "case-study"
+  },
+  {
+    "id": "velomap",
+    "featured": false,
+    "layout": "standard",
+    "title": "VeloMap",
+    "tagline": "Zero-API multi-language project knowledge graph, plain-English file explainer, and workflow generator.",
+    "category": "Developer Tool • AST & Graph",
+    "color": "#8b5cf6",
+    "description": "VeloMap statically parses multi-language repositories offline — with zero external LLM API calls — to generate interactive dependency knowledge graphs, plain-English file summaries, and automated workflow maps.",
+    "problem": "Onboarding onto unfamiliar multi-language codebases is slow, and AI code-mapping tools often require expensive API keys or upload proprietary source code.",
+    "solution": "Built a fast, deterministic local analyzer in JavaScript that extracts symbols, imports, and architectural layers into an explorable knowledge graph.",
+    "techStack": ["JavaScript", "Static Analysis", "AST", "Knowledge Graph", "CLI"],
+    "githubUrl": "https://github.com/Tcode-Motion/velomap",
+    "githubRepo": "Tcode-Motion/velomap",
+    "liveUrl": "https://github.com/Tcode-Motion/velomap",
+    "features": [
+      "100% offline zero-API static code analysis across multiple languages",
+      "Plain-English architectural explanations for files and modules",
+      "Automated dependency graph and workflow generation"
+    ],
+    "architecture": "Repo Scanner → Multi-Language Parser → Dependency Graph Builder → Interactive Visualizer",
+    "timeline": "2026 — Open Source",
+    "challenges": ["Supporting heterogeneous module resolution rules without language-server overhead"],
+    "optimizations": ["Incremental file hashing and parallel AST traversal"],
+    "roadmap": [
+      { "phase": "Phase 1", "title": "Multi-Language Scanner & Dependency Graph", "status": "completed" },
+      { "phase": "Phase 2", "title": "Plain-English Explainer & Workflow Export", "status": "completed" }
+    ],
+    "interactiveType": "case-study"
+  },
+  {
+    "id": "tinyforge-3d",
+    "featured": false,
+    "layout": "standard",
+    "title": "TinyForge 3D",
+    "tagline": "Lightweight Rust 3D game editor built on the Fyrox engine.",
+    "category": "3D Graphics • Rust Engine",
+    "color": "#f97316",
+    "description": "TinyForge 3D is a lightweight, fast-booting 3D scene and game editor built in Rust on top of the Fyrox engine, focused on responsive viewport manipulation and clean asset workflows.",
+    "problem": "Full-featured 3D game editors often take minutes to cold-start and consume gigabytes of memory for small prototypes.",
+    "solution": "Leveraged Rust and the Fyrox engine to create a lean, native 3D editor with instant startup and direct scene serialization.",
+    "techStack": ["Rust", "Fyrox", "3D Graphics", "Scene Graph", "Game Tooling"],
+    "githubUrl": "https://github.com/Tcode-Motion/TinyForge-3D",
+    "githubRepo": "Tcode-Motion/TinyForge-3D",
+    "liveUrl": "https://github.com/Tcode-Motion/TinyForge-3D",
+    "features": [
+      "Native Rust 3D viewport powered by Fyrox",
+      "Lightweight scene hierarchy and entity inspector",
+      "Fast cold-start and low memory footprint"
+    ],
+    "architecture": "Fyrox Engine Core → Scene Graph → Native Editor UI → Asset Pipeline",
+    "timeline": "2026 — Open Source",
+    "challenges": ["Keeping editor gizmo interactions responsive alongside real-time 3D rendering"],
+    "optimizations": ["Retained-mode scene state with selective viewport redraws"],
+    "roadmap": [
+      { "phase": "Phase 1", "title": "Fyrox Viewport & Scene Inspector", "status": "completed" },
+      { "phase": "Phase 2", "title": "Prefab & Material Workflow", "status": "in-progress" }
     ],
     "interactiveType": "case-study"
   }

@@ -2,36 +2,36 @@ import React from 'react';
 
 export const BackgroundEngine: React.FC = () => {
   return (
-    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none bg-[#07090e]">
-      {/* 100% Hardware-accelerated smooth background ambient glow gradients (0% CPU, 0% RAF, zero blur filters) */}
+    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none bg-[#08090d]">
+      {/* Refined editorial atmospheric gradients */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           backgroundImage: `
-            radial-gradient(circle at 85% 15%, rgba(99, 102, 241, 0.12) 0%, rgba(139, 92, 246, 0.05) 35%, transparent 65%),
-            radial-gradient(circle at 10% 80%, rgba(6, 182, 212, 0.09) 0%, rgba(56, 189, 248, 0.03) 35%, transparent 60%),
-            radial-gradient(circle at 50% 45%, rgba(196, 255, 54, 0.035) 0%, transparent 50%)
+            radial-gradient(ellipse 70% 50% at 80% 10%, rgba(56, 189, 248, 0.08) 0%, rgba(99, 102, 241, 0.03) 45%, transparent 75%),
+            radial-gradient(ellipse 60% 50% at 15% 85%, rgba(16, 185, 129, 0.06) 0%, rgba(56, 189, 248, 0.02) 45%, transparent 70%),
+            radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.025) 0%, transparent 55%)
           `,
         }}
       />
 
-      {/* Lightweight subtle grid texture */}
+      {/* Fine architectural grid */}
       <div
-        className="absolute inset-0 opacity-[0.02]"
+        className="absolute inset-0 opacity-[0.025]"
         style={{
           backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)
+            linear-gradient(rgba(255,255,255,0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255,255,255,0.14) 1px, transparent 1px)
           `,
-          backgroundSize: '80px 80px',
+          backgroundSize: '64px 64px',
         }}
       />
 
-      {/* Subtle vignette */}
+      {/* Soft edge vignette */}
       <div
         className="absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(7,9,14,0.7) 100%)',
+          background: 'radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(8,9,13,0.75) 100%)',
         }}
       />
     </div>

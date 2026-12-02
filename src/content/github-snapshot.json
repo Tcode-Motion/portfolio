@@ -1,40 +1,37 @@
 {
-  "lastUpdated": "2026-09-27",
+  "lastUpdated": "2026-12-02",
   "username": "Tcode-Motion",
-  "publicRepoCount": 19,
-  "totalStars": 83,
-  "totalForks": 2,
+  "publicRepoCount": 49,
+  "totalStars": 56,
+  "totalForks": 4,
   "topLanguages": [
-    [
-      "HTML",
-      10
-    ],
-    [
-      "TypeScript",
-      5
-    ],
-    [
-      "Python",
-      1
-    ],
-    [
-      "JavaScript",
-      1
-    ]
+    ["Kotlin", 17],
+    ["Rust", 7],
+    ["TypeScript", 6],
+    ["Python", 6],
+    ["HTML", 5],
+    ["JavaScript", 3]
   ],
   "featuredRepos": [
     {
       "name": "techscript",
-      "description": "Open-source programming language built with Rust, featuring native compiler, virtual machine, package manager, and modern tooling.",
-      "stars": 7,
+      "description": "Open-source programming language built with Rust, featuring a native compiler, virtual machine, package manager, and modern tooling.",
+      "stars": 8,
       "language": "Rust / Systems",
       "url": "https://github.com/Tcode-Motion/techscript"
     },
     {
+      "name": "DeskMac",
+      "description": "DeskMac Pro — High-performance macOS Sequoia Desktop Environment and Dock for Windows 11, written in Rust.",
+      "stars": 0,
+      "language": "Rust / Windows",
+      "url": "https://github.com/Tcode-Motion/DeskMac"
+    },
+    {
       "name": "Vortyx",
       "description": "Modern Android media downloader and download manager built with Kotlin and Jetpack Compose.",
-      "stars": 8,
-      "language": "Kotlin / Jetpack",
+      "stars": 10,
+      "language": "Kotlin / Compose",
       "url": "https://github.com/Tcode-Motion/Vortyx"
     },
     {
@@ -45,11 +42,25 @@
       "url": "https://github.com/Tcode-Motion/NovOS"
     },
     {
-      "name": "os-wallpapers",
-      "description": "Curated collection of high-quality minimalist wallpapers tailored for operating systems.",
-      "stars": 7,
-      "language": "Design / Web",
-      "url": "https://github.com/Tcode-Motion/os-wallpapers"
+      "name": "lynqdrop",
+      "description": "Fast, secure cross-platform local & zero-install browser file sharing.",
+      "stars": 1,
+      "language": "JavaScript / Dart",
+      "url": "https://github.com/Tcode-Motion/lynqdrop"
+    },
+    {
+      "name": "velomap",
+      "description": "Zero-API multi-language project knowledge graph, plain-English file explainer, and workflow generator.",
+      "stars": 1,
+      "language": "JavaScript / AST",
+      "url": "https://github.com/Tcode-Motion/velomap"
+    },
+    {
+      "name": "TinyForge-3D",
+      "description": "Lightweight Rust 3D game editor built on the Fyrox engine.",
+      "stars": 0,
+      "language": "Rust / Fyrox",
+      "url": "https://github.com/Tcode-Motion/TinyForge-3D"
     },
     {
       "name": "kinotix",
@@ -57,27 +68,6 @@
       "stars": 3,
       "language": "Android / OpenGL",
       "url": "https://github.com/Tcode-Motion/kinotix"
-    },
-    {
-      "name": "Neo-Sketch-AI",
-      "description": "Offline AI photo editor using Flutter, Rust FFI, and ONNX Runtime.",
-      "stars": 0,
-      "language": "Flutter / Rust",
-      "url": "https://github.com/Tcode-Motion/Neo-Sketch-AI"
-    },
-    {
-      "name": "AR-Keyboard",
-      "description": "Augmented reality virtual keyboard using computer vision hand landmark tracking.",
-      "stars": 5,
-      "language": "Python / OpenCV",
-      "url": "https://github.com/Tcode-Motion/AR-Keyboard"
-    },
-    {
-      "name": "arc-reactor-3d",
-      "description": "Interactive 3D Iron Man ARC Reactor rendering engine in Three.js & GLSL shaders.",
-      "stars": 5,
-      "language": "TypeScript / WebGL",
-      "url": "https://github.com/Tcode-Motion/arc-reactor-3d"
     }
   ]
 }

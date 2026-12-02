@@ -1,20 +1,26 @@
 {
-  "lastUpdated": "2026-09-27",
+  "lastUpdated": "2026-12-02",
   "location": "West Bengal, India",
-  "currentFocus": "TechScript compiler optimizations, Satvora AI beta testing cycles, and Android graphics engines.",
+  "currentFocus": "DeskMac Pro (Rust Windows 11 desktop environment), TechScript 2.0 compiler, LynqDrop, and Satvora AI.",
   "sections": [
     {
       "category": "Currently Building",
       "items": [
         {
+          "title": "DeskMac Pro — macOS Sequoia Environment for Windows 11",
+          "description": "Engineering a native Rust-powered macOS-style dock, window shell, and desktop experience for Windows 11, currently in Microsoft Partner Center submission.",
+          "link": "/projects/deskmac/",
+          "status": "Microsoft Store Submission"
+        },
+        {
           "title": "TechScript 2.0 Toolchain & Compiler Pipeline",
-          "description": "Refining the Rust-based compiler driver ('tsc') with AST validation, bytecode instruction folding, and Language Server Protocol (LSP) integration for IDE diagnostics.",
+          "description": "Refining the Rust-based compiler driver ('tsc') with AST validation, bytecode instruction folding, and Language Server Protocol (LSP) integration.",
           "link": "/techscript/",
           "status": "In Active Development"
         },
         {
           "title": "Satvora AI Closed Testing & Regional Nutrition Models",
-          "description": "Iterating on multimodal food scanning accuracy, ingredient OCR, and local Room database caching during the Google Play closed testing phase with community testers.",
+          "description": "Iterating on multimodal food scanning accuracy, ingredient OCR, and local Room database caching during the Google Play closed testing phase.",
           "link": "/apps/satvora-ai/",
           "status": "Beta Testing Track"
         }

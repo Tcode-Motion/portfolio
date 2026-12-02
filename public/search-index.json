@@ -133,5 +133,63 @@
       "Digital Media",
       "GitHub Pages"
     ]
+  },
+  {
+    "id": "deskmac",
+    "title": "DeskMac Pro",
+    "tagline": "High-performance macOS Sequoia desktop environment and dock for Windows 11, written in Rust.",
+    "category": "Desktop App • Rust & Windows",
+    "description": "DeskMac Pro brings a fluid, native macOS Sequoia-inspired dock, menu bar, and window workflow to Windows 11. Engineered in Rust for minimal memory overhead, 120Hz animations, and native Win32 shell integration, currently submitted on Microsoft Partner Center.",
+    "techStack": [
+      "Rust",
+      "Windows 11",
+      "Win32 API",
+      "DWM",
+      "Microsoft Store",
+      "GPU Rendering"
+    ]
+  },
+  {
+    "id": "lynqdrop",
+    "title": "LynqDrop",
+    "tagline": "Fast, secure cross-platform local & zero-install browser file sharing.",
+    "category": "Networking • Cross-Platform",
+    "description": "LynqDrop enables instant, zero-install file transfers between phones, laptops, and browsers over local networks and peer-to-peer channels. Combines a lightweight browser receiver with native Flutter/Dart clients for high-throughput encrypted sharing.",
+    "techStack": [
+      "JavaScript",
+      "Dart",
+      "Flutter",
+      "WebSockets",
+      "Local HTTP",
+      "P2P"
+    ]
+  },
+  {
+    "id": "velomap",
+    "title": "VeloMap",
+    "tagline": "Zero-API multi-language project knowledge graph, plain-English file explainer, and workflow generator.",
+    "category": "Developer Tool • AST & Graph",
+    "description": "VeloMap statically parses multi-language repositories offline — with zero external LLM API calls — to generate interactive dependency knowledge graphs, plain-English file summaries, and automated workflow maps.",
+    "techStack": [
+      "JavaScript",
+      "Static Analysis",
+      "AST",
+      "Knowledge Graph",
+      "CLI"
+    ]
+  },
+  {
+    "id": "tinyforge-3d",
+    "title": "TinyForge 3D",
+    "tagline": "Lightweight Rust 3D game editor built on the Fyrox engine.",
+    "category": "3D Graphics • Rust Engine",
+    "description": "TinyForge 3D is a lightweight, fast-booting 3D scene and game editor built in Rust on top of the Fyrox engine, focused on responsive viewport manipulation and clean asset workflows.",
+    "techStack": [
+      "Rust",
+      "Fyrox",
+      "3D Graphics",
+      "Scene Graph",
+      "Game Tooling"
+    ]
   }
 ]

@@ -17,10 +17,11 @@ const SITE_PAGES = [
 
 const HIGHLIGHTED_PRODUCTS = [
   { label: 'TechScript Compiler', path: '/projects/techscript', badge: 'Rust 2.0' },
-  { label: 'Satvora AI Nutrition', path: '/apps/satvora-ai', badge: 'Testing' },
+  { label: 'DeskMac Pro', path: '/projects/deskmac', badge: 'Win 11 / Rust' },
   { label: 'KinotiX 4K Wallpaper', path: '/apps/kinotix', badge: 'Google Play' },
+  { label: 'Satvora AI Nutrition', path: '/apps/satvora-ai', badge: 'Testing' },
+  { label: 'LynqDrop Sharing', path: '/projects/lynqdrop', badge: 'Cross-Platform' },
   { label: 'NovOS Web Desktop', path: '/projects/novos', badge: 'Web OS' },
-  { label: 'NeoSketch Photo Editor', path: '/projects/neosketch', badge: 'Flutter+Rust' },
 ];
 
 export const Footer: React.FC = () => {
@@ -56,7 +57,7 @@ export const Footer: React.FC = () => {
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10 rounded-full border-2 border-[#c4ff36] shadow-[0_0_12px_rgba(196,255,54,0.3)] overflow-hidden shrink-0">
                 <img
-                  src="https://github.com/Tcode-Motion.png"
+                  src="/avatar.png"
                   alt="Tanmoy Majumder"
                   className="w-full h-full object-cover"
                   width={40}

@@ -53,7 +53,7 @@ const run = () => {
     const baseUrl = 'https://tanmoy.is-a.dev';
     
     // 1. Scan and detect valid static subfolders containing an index.html (Indexable pages only)
-    const excludedDirs = ['node_modules', 'dist', 'public', 'src', '.github', '.git', 'inspiration', 'scripts', 'automation', 'docs'];
+    const excludedDirs = ['node_modules', 'dist', 'public', 'src', '.github', '.git', 'inspiration', 'scripts', 'automation', 'docs', 'report'];
     const projectSubdirs = fs.readdirSync(portfolioPath, { withFileTypes: true })
       .filter(dirent => dirent.isDirectory() && !excludedDirs.includes(dirent.name))
       .filter(dirent => {
@@ -185,12 +185,14 @@ Sitemap: ${baseUrl}/sitemap.xml
     // 5. Generate RSS Feed
     const rssItems = showcase.map(p => {
       const pubDate = p.stats && p.stats.lastUpdated ? new Date(p.stats.lastUpdated).toUTCString() : new Date().toUTCString();
+      const rawLink = p.liveUrl || `${baseUrl}/projects/${p.id}/`;
+      const safeLink = rawLink.replace(/^http:\/\//i, 'https://');
       return `    <item>
       <title>${p.title}</title>
-      <link>${p.liveUrl || (baseUrl + '/' + p.id + '/')}</link>
+      <link>${safeLink}</link>
       <description>${p.tagline} - ${p.description}</description>
       <pubDate>${pubDate}</pubDate>
-      <guid>${baseUrl}/${p.id}/</guid>
+      <guid>${baseUrl}/projects/${p.id}/</guid>
     </item>`;
     });
 

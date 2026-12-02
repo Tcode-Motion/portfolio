@@ -125,5 +125,77 @@
     ],
     "architecture": "Jetpack Compose UI → Repository Pattern → TDLib Native JNI Wrapper → Telegram MTProto Infrastructure",
     "testingDetails": "Proof of concept verifying infinite object storage abstraction over messaging protocol architectures."
+  },
+  {
+    "id": "photoshield",
+    "name": "PhotoShield",
+    "tagline": "Privacy-first Android photo protection, EXIF stripping & local vault utility",
+    "category": "Privacy & Security",
+    "platform": "Android",
+    "packageId": "com.tcode.photoshield",
+    "status": "Open Source",
+    "isReleased": false,
+    "playStoreUrl": null,
+    "testingUrl": null,
+    "officialUrl": "https://tanmoy.is-a.dev/apps/photoshield/",
+    "downloadUrl": "https://github.com/Tcode-Motion/PhotoShield",
+    "githubUrl": "https://github.com/Tcode-Motion/PhotoShield",
+    "techStack": ["Android", "Kotlin", "Jetpack Compose", "Scoped Storage"],
+    "summary": "PhotoShield protects personal images on Android by stripping sensitive EXIF metadata and securing private photos locally on-device with zero cloud sync.",
+    "highlights": [
+      "One-tap EXIF GPS and device metadata removal before sharing",
+      "100% offline local storage with zero network permissions",
+      "Clean Material 3 Jetpack Compose interface"
+    ],
+    "architecture": "Compose UI → EXIF Sanitizer → Encrypted Local Vault",
+    "testingDetails": "Active open-source Android Kotlin project on GitHub."
+  },
+  {
+    "id": "wallverse",
+    "name": "WallVerse",
+    "tagline": "Curated AMOLED & minimalist wallpaper client for Android",
+    "category": "Personalization",
+    "platform": "Android",
+    "packageId": "com.tcode.wallverse",
+    "status": "Open Source",
+    "isReleased": false,
+    "playStoreUrl": null,
+    "testingUrl": null,
+    "officialUrl": "https://tanmoy.is-a.dev/apps/wallverse/",
+    "downloadUrl": "https://github.com/Tcode-Motion/WallVerse",
+    "githubUrl": "https://github.com/Tcode-Motion/WallVerse",
+    "techStack": ["Android", "Kotlin", "Jetpack Compose", "WallpaperManager"],
+    "summary": "WallVerse is a fast Kotlin & Jetpack Compose wallpaper client featuring curated high-contrast AMOLED collections and instant home/lock screen application.",
+    "highlights": [
+      "Crisp Material 3 gallery with instant category filtering",
+      "Direct Android WallpaperManager integration for home and lock screens",
+      "Lightweight image caching for smooth scrolling"
+    ],
+    "architecture": "Compose Gallery → Coil Image Cache → Android WallpaperManager",
+    "testingDetails": "Open-source Android personalization app on GitHub."
+  },
+  {
+    "id": "docuglass",
+    "name": "DocuGlass",
+    "tagline": "Clean Android document scanner & PDF organizer built with Kotlin",
+    "category": "Productivity",
+    "platform": "Android",
+    "packageId": "com.tcode.docuglass",
+    "status": "Open Source",
+    "isReleased": false,
+    "playStoreUrl": null,
+    "testingUrl": null,
+    "officialUrl": "https://tanmoy.is-a.dev/apps/docuglass/",
+    "downloadUrl": "https://github.com/Tcode-Motion/DocuGlass",
+    "githubUrl": "https://github.com/Tcode-Motion/DocuGlass",
+    "techStack": ["Android", "Kotlin", "Jetpack Compose", "PDF Renderer"],
+    "summary": "DocuGlass is a fast, ad-free Android document scanning and PDF management utility focused on crisp edge enhancement and local-first storage.",
+    "highlights": [
+      "Ad-free, offline document capture and multi-page PDF export",
+      "Clean Material 3 glassmorphic reading and organization UI",
+      "Instant local search and folder tagging"
+    ],
+    "architecture": "CameraX Capture → Document Filter Pipeline → Local PDF Export",
+    "testingDetails": "Open-source Android productivity app on GitHub."
   }
 ]

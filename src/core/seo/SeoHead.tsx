@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 
 const SITE_NAME = 'Tanmoy Majumder';
 const BASE_URL = 'https://tanmoy.is-a.dev';
-const DEFAULT_OG_IMAGE = 'https://github.com/Tcode-Motion.png';
+const DEFAULT_OG_IMAGE = 'https://tanmoy.is-a.dev/og-image.png';
 
 interface SeoHeadProps {
   title: string;
@@ -45,10 +45,11 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
   noindex = false,
 }) => {
   useEffect(() => {
-    const canonicalUrl = `${BASE_URL}${slug ? `/${slug.replace(/^\//, '')}` : '/'}`;
+    const cleanSlug = slug.replace(/^\/+|\/+$/g, '');
+    const canonicalUrl = `${BASE_URL}${cleanSlug ? `/${cleanSlug}/` : '/'}`;
     // For the homepage the title prop already includes the full brand string.
     // For inner pages (slug present) append " | Tanmoy Majumder" as a concise suffix.
-    const fullTitle = slug ? `${title} | ${SITE_NAME}` : title;
+    const fullTitle = cleanSlug ? `${title} | ${SITE_NAME}` : title;
 
     // ── 1. Title
     document.title = fullTitle;

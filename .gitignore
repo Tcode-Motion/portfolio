@@ -1,2 +1,10 @@
 node_modules
 dist
+.env
+.env.*
+*.log
+npm-debug.log*
+issues_overview_report.csv
+report/
+.DS_Store
+Thumbs.db

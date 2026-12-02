@@ -6,7 +6,7 @@ import { ArrowUpRight, Smartphone, ExternalLink } from 'lucide-react';
 import { getAllProjects, getAllApps, getTechnologies, getGithubSnapshot } from '@/core/content/contentLoader';
 
 export const HomePage: React.FC = () => {
-  const featuredProjects = getAllProjects().slice(0, 4);
+  const featuredProjects = getAllProjects().filter(p => p.featured).slice(0, 6);
   const apps = getAllApps();
   const technologies = getTechnologies();
   const gh = getGithubSnapshot();
@@ -14,8 +14,8 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Tanmoy Majumder | Coder, AI App Builder & Open Source"
-        description="Official developer portfolio & knowledge hub of Tanmoy Majumder (Tcode-Motion). Creator of TechScript (Rust language & compiler) and Android developer of KinotiX on Google Play and Satvora AI."
+        title="Tanmoy Majumder | Software Engineer & Creator"
+        description="Tanmoy Majumder (Tcode-Motion) — software engineer building Rust compilers (TechScript), desktop tools (DeskMac), and Android apps."
         slug=""
         jsonLd={[
           {

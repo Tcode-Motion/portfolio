@@ -70,7 +70,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
         >
           <div className="relative w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_12px_rgba(196,255,54,0.35)] group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="https://github.com/Tcode-Motion.png"
+              src="/avatar.png"
               alt="Tanmoy Majumder"
               className="w-full h-full object-cover"
               width={28}
@@ -105,14 +105,14 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
                 onMouseEnter={() => playHover()}
                 className={`flex items-center gap-1.5 px-2.5 py-1.5 lg:px-3 rounded-full text-xs lg:text-[13px] font-display font-medium tracking-tight transition-all duration-200 active:scale-95 shrink-0 ${
                   active
-                    ? 'bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] shadow-[0_0_20px_rgba(196,255,54,0.45)] font-bold'
+                    ? 'bg-slate-100 text-[#08090d] shadow-sm font-semibold'
                     : isHomeItem && isNotHome
-                    ? 'text-white bg-[#c4ff36]/15 hover:bg-[#c4ff36]/25 hover:text-[#c4ff36] border border-[#c4ff36]/30'
-                    : 'text-white/75 hover:text-white hover:bg-white/[0.08] hover:scale-105'
+                    ? 'text-white bg-white/10 hover:bg-white/15 border border-white/15'
+                    : 'text-white/75 hover:text-white hover:bg-white/[0.08]'
                 }`}
                 title={item.label}
               >
-                <Icon className={`w-3.5 h-3.5 ${active ? 'text-[#07090e]' : isHomeItem && isNotHome ? 'text-[#c4ff36]' : 'text-current'}`} />
+                <Icon className={`w-3.5 h-3.5 ${active ? 'text-[#08090d]' : isHomeItem && isNotHome ? 'text-sky-400' : 'text-current'}`} />
                 <span>{item.label}</span>
               </Link>
             );
@@ -170,7 +170,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
         >
           <div className="w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_10px_rgba(196,255,54,0.3)] shrink-0">
             <img
-              src="https://github.com/Tcode-Motion.png"
+              src="/avatar.png"
               alt="Tanmoy Majumder"
               className="w-full h-full object-cover"
               width={28}

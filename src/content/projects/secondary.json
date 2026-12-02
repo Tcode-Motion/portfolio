@@ -1,5 +1,69 @@
 [
   {
+    "id": "zephpull",
+    "title": "ZephPull",
+    "tagline": "High-speed Rust synchronization and pull utility for fast local and remote workflows.",
+    "category": "Systems / Rust",
+    "techStack": ["Rust", "CLI", "Async I/O"],
+    "githubUrl": "https://github.com/Tcode-Motion/ZephPull"
+  },
+  {
+    "id": "kinotix-for-windows",
+    "title": "KinotiX for Windows",
+    "tagline": "Native Rust desktop port of the KinotiX live & interactive wallpaper engine for Windows.",
+    "category": "Desktop / Rust",
+    "techStack": ["Rust", "Windows", "GPU Shaders"],
+    "githubUrl": "https://github.com/Tcode-Motion/kinotix-for-windows"
+  },
+  {
+    "id": "trivenios",
+    "title": "TriveniOS",
+    "tagline": "Experimental modular operating environment and automation system built in Python.",
+    "category": "Systems / Python",
+    "techStack": ["Python", "OS Shell", "Automation"],
+    "githubUrl": "https://github.com/Tcode-Motion/TriveniOS"
+  },
+  {
+    "id": "voiceforge",
+    "title": "VoiceForge",
+    "tagline": "Local Python voice synthesis and audio processing toolkit.",
+    "category": "AI / Audio",
+    "techStack": ["Python", "TTS", "Audio DSP"],
+    "githubUrl": "https://github.com/Tcode-Motion/VoiceForge"
+  },
+  {
+    "id": "readmerocket",
+    "title": "ReadmeRocket",
+    "tagline": "Automated repository documentation and README generator in Python.",
+    "category": "Developer Tool",
+    "techStack": ["Python", "CLI", "Markdown"],
+    "githubUrl": "https://github.com/Tcode-Motion/ReadmeRocket"
+  },
+  {
+    "id": "silencecut",
+    "title": "SilenceCut",
+    "tagline": "Fast automated dead-air and silence trimmer for video and audio workflows.",
+    "category": "Media Tool",
+    "techStack": ["Python", "FFmpeg", "Audio Analysis"],
+    "githubUrl": "https://github.com/Tcode-Motion/SilenceCut"
+  },
+  {
+    "id": "leadforge",
+    "title": "LeadForge",
+    "tagline": "Python-powered outreach and structured lead-intelligence pipeline.",
+    "category": "Automation",
+    "techStack": ["Python", "Data Pipeline", "CLI"],
+    "githubUrl": "https://github.com/Tcode-Motion/leadforge"
+  },
+  {
+    "id": "habitzero",
+    "title": "HabitZero",
+    "tagline": "Minimalist habit-tracking web application built with TypeScript.",
+    "category": "Web Application",
+    "techStack": ["TypeScript", "React", "Tailwind CSS"],
+    "githubUrl": "https://github.com/Tcode-Motion/habitzero"
+  },
+  {
     "id": "ar-keyboard",
     "title": "AR Keyboard",
     "tagline": "Augmented reality virtual keyboard using computer vision hand tracking — type in the air.",
@@ -22,30 +86,6 @@
     "category": "Educational / Web",
     "techStack": ["HTML", "CSS", "JavaScript"],
     "githubUrl": "https://github.com/Tcode-Motion/computer-part-map"
-  },
-  {
-    "id": "ar-photo",
-    "title": "AR Photo Gallery",
-    "tagline": "Universal marker-based AR photo gallery working natively in smartphone web browsers.",
-    "category": "WebXR / AR",
-    "techStack": ["HTML", "JavaScript", "WebXR"],
-    "githubUrl": "https://github.com/Tcode-Motion/ar-photo"
-  },
-  {
-    "id": "weather-dashboard",
-    "title": "Weather Dashboard",
-    "tagline": "Clean meteorological dashboard with real-time API telemetry and dynamic forecasts.",
-    "category": "Web Application",
-    "techStack": ["TypeScript", "Tailwind CSS", "REST APIs"],
-    "githubUrl": "https://github.com/Tcode-Motion/weather-dashboard"
-  },
-  {
-    "id": "aurora-music",
-    "title": "Aurora Music",
-    "tagline": "Open-source audio streaming and offline playback client built with Flutter.",
-    "category": "Mobile App",
-    "techStack": ["Flutter", "Dart", "Audio APIs"],
-    "githubUrl": "https://github.com/Tcode-Motion/Aurora-Music"
   },
   {
     "id": "minivibe-offline-music-player",
