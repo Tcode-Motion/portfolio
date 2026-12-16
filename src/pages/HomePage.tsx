@@ -81,7 +81,7 @@ export const HomePage: React.FC = () => {
                 name: 'What Android apps has Tanmoy Majumder built?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Tanmoy Majumder has built KinotiX (a 4K live & 3D parallax wallpaper engine published on Google Play under developer ID 8946471561851740040), Satvora AI (multimodal health & food scanner for Android, currently in closed testing), and Vortyx (Kotlin media download manager).'
+                  text: 'Tanmoy Majumder has built KinotiX (a 4K live & 3D parallax wallpaper engine published on Google Play under developer ID 8946471561851740040), Satvora AI (multimodal health & food scanner for Android, live on Google Play), and Vortyx (Kotlin media download manager).'
                 }
               },
               {
@@ -462,7 +462,7 @@ export const HomePage: React.FC = () => {
                 What Android apps has Tanmoy Majumder built?
               </h3>
               <p className="text-xs sm:text-sm text-[#94a3b8] leading-relaxed">
-                Tanmoy built KinotiX (a 4K live wallpaper app published on Google Play), Satvora AI (a multimodal nutrition & food scanner app currently in closed testing), and Vortyx (a Material 3 download manager).
+                Tanmoy built KinotiX (a 4K live wallpaper app published on Google Play), Satvora AI (a multimodal nutrition & food scanner app live on Google Play), and Vortyx (a Material 3 download manager).
               </p>
             </div>
 

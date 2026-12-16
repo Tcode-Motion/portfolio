@@ -20,10 +20,10 @@
       "Comprehensive Indian and regional food nutritional taxonomy (supports 14 Indian languages)",
       "Strict privacy-first architecture: core nutrition logs and user diary stored locally on-device",
       "Evidence-informed dietary guidance with zero medical or cure claims",
-      "Active closed testing on Google Play with ongoing beta tester feedback cycles"
+      "Live on Google Play, with ongoing updates from user feedback"
     ],
     "architecture": "Camera / Gallery Input → Multimodal Neural Vision Pipeline → Nutritional Taxonomy Database → On-Device Local Journal Store (Room) → Interactive Wellness Coach Dialogue",
-    "testingDetails": "Currently in closed testing under Google Play developer test tracks (r/AndroidAppTesters, r/GooglePlayClosedTest). Focus areas include OCR reliability, regional Indian dish accuracy, and battery consumption optimization."
+    "testingDetails": "Live on Google Play. Ongoing focus areas include OCR reliability, regional Indian dish accuracy, and battery consumption optimization."
   },
   {
     "id": "kinotix",
