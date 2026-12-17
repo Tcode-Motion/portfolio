@@ -331,7 +331,7 @@
     "tagline": "High-performance macOS Sequoia desktop environment and dock for Windows 11, written in Rust.",
     "category": "Desktop App • Rust & Windows",
     "color": "#38bdf8",
-    "description": "DeskMac Pro brings a fluid, native macOS Sequoia-inspired dock, menu bar, and window workflow to Windows 11. Engineered in Rust for minimal memory overhead, 120Hz animations, and native Win32 shell integration, currently submitted on Microsoft Partner Center.",
+    "description": "DeskMac Pro brings a fluid, native macOS Sequoia-inspired dock, menu bar, and window workflow to Windows 11. Engineered in Rust for minimal memory overhead, 120Hz animations, and native Win32 shell integration. DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. An optional DockDeck Pro lifetime unlock is available inside the same app for $10.99, or Rs. 499 in India.",
     "problem": "Windows desktop customization tools often rely on heavy Electron shells or legacy scripting engines that consume excessive RAM and stutter under high-refresh displays.",
     "solution": "Built a native Rust core interfacing directly with Windows DWM and Win32 APIs to render hardware-accelerated dock physics, app switching, and instant launcher overlays.",
     "techStack": ["Rust", "Windows 11", "Win32 API", "DWM", "Microsoft Store", "GPU Rendering"],

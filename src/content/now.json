@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-17",
   "location": "West Bengal, India",
   "currentFocus": "DeskMac Pro (Rust Windows 11 desktop environment), TechScript 2.0 compiler, LynqDrop, and Satvora AI.",
   "sections": [
@@ -7,7 +7,7 @@
       "category": "Currently Building",
       "items": [
         {
-          "title": "DeskMac Pro — macOS Sequoia Environment for Windows 11",
+          "title": "DeskMac Pro \u2014 macOS Sequoia Environment for Windows 11",
           "description": "Engineering a native Rust-powered macOS-style dock, window shell, and desktop experience for Windows 11, currently in Microsoft Partner Center submission.",
           "link": "/projects/deskmac/",
           "status": "Microsoft Store Submission"
@@ -19,7 +19,7 @@
           "status": "In Active Development"
         },
         {
-          "title": "Satvora AI — Live on Google Play & satvora.me",
+          "title": "Satvora AI \u2014 Live on Google Play & satvora.me",
           "description": "Published AI nutrition companion and multimodal food photo scanner supporting 14 Indian languages with offline-first Room storage.",
           "link": "/apps/satvora-ai/",
           "status": "Live on Google Play"
@@ -63,6 +63,11 @@
     {
       "category": "Recently Shipped",
       "items": [
+        {
+          "title": "DockDeck on the Microsoft Store",
+          "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. An optional DockDeck Pro lifetime unlock is available inside the same app for $10.99, or Rs. 499 in India.",
+          "date": "2026"
+        },
         {
           "title": "KinotiX Google Play Store Deployment",
           "description": "Completed closed testing gate requirements and launched KinotiX to the public Google Play Store catalog.",
