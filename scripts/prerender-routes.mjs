@@ -28,6 +28,9 @@ const now = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/content/now.json'
 const journey = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/content/journey.json'), 'utf8'));
 const workflow = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/content/workflow.json'), 'utf8'));
 const technologies = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/content/technologies.json'), 'utf8'));
+const featuredOrder = ['techscript','deskmac','satvora-ai','kinotix'];
+const featuredProjects = featuredOrder.map(id => showcase.find(p => p.id === id)).filter(Boolean);
+const orderedShowcase = [...featuredProjects, ...showcase.filter(p => !featuredOrder.includes(p.id))];
 
 const BASE_URL = 'https://tanmoy.is-a.dev';
 
@@ -88,7 +91,7 @@ const routes = [
       ${STATIC_NAV}
       <main class="min-h-screen bg-[#08090d] text-white p-8 max-w-5xl mx-auto space-y-12">
         <header class="space-y-4">
-          <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Developer Portfolio &amp; Knowledge Base</p>
+          <p class="text-xs font-mono text-[#c4ff36] uppercase tracking-wider">Developer Portfolio &amp; Knowledge Base</p>
           <h1 class="text-5xl font-extrabold">Tanmoy Majumder</h1>
           <p class="text-xl text-gray-300">Software Engineer, AI App Builder &amp; Open Source Creator (@Tcode-Motion)</p>
           <p class="text-sm text-gray-400 max-w-2xl leading-relaxed">
@@ -99,7 +102,7 @@ const routes = [
         <section class="space-y-4">
           <h2 class="text-2xl font-bold">Featured Works</h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            ${showcase.slice(0, 6).map(p => `
+            ${featuredProjects.map(p => `
               <article class="p-4 rounded-xl border border-white/10 bg-[#0e1017]">
                 <h3 class="text-lg font-bold"><a href="/projects/${p.id}/" class="hover:underline">${p.title}</a></h3>
                 <p class="text-xs text-gray-400">${p.tagline}</p>
@@ -121,7 +124,7 @@ const routes = [
         </section>
         <section class="space-y-4">
           <h2 class="text-2xl font-bold">Explore Directory</h2>
-          <ul class="flex flex-wrap gap-4 text-sm font-mono text-emerald-400">
+          <ul class="flex flex-wrap gap-4 text-sm font-mono text-[#c4ff36]">
             <li><a href="/projects/" class="hover:underline">/projects/</a></li>
             <li><a href="/apps/" class="hover:underline">/apps/</a></li>
             <li><a href="/techscript/" class="hover:underline">/techscript/</a></li>
@@ -151,13 +154,13 @@ const routes = [
           <h2 class="text-2xl font-bold text-white">Who I Am</h2>
           <p>I am an independent software engineer and coder based in West Bengal, India. I build programming language toolchains in Rust, native Android applications on Google Play, and interactive web architectures.</p>
           <h2 class="text-2xl font-bold text-white">What I Build</h2>
-          <p>My work spans low-level systems programming (TechScript compiler &amp; VM in Rust), native Android graphics (KinotiX wallpaper engine with OpenGL ES), multimodal computer vision applications (Satvora AI, NeoSketch with ONNX), and web operating systems (NovOS).</p>
+          <p>My work spans low-level systems programming (TechScript compiler &amp; VM in Rust), native Android graphics (KinotiX wallpaper engine with OpenGL ES), multimodal computer vision applications (Satvora AI), a private Kotlin and C++ photo editing experiment (NeoSketch), and web operating systems (NovOS).</p>
           <h2 class="text-2xl font-bold text-white">Verified Profiles</h2>
           <ul class="list-disc pl-6 space-y-1">
-            <li>GitHub: <a href="https://github.com/Tcode-Motion" class="text-cyan-400">github.com/Tcode-Motion</a></li>
-            <li>Google Play Developer: <a href="https://play.google.com/store/apps/dev?id=8946471561851740040" class="text-cyan-400">Developer ID 8946471561851740040</a></li>
-            <li>ORCID: <a href="https://orcid.org/0009-0007-9079-130X" class="text-cyan-400">0009-0007-9079-130X</a></li>
-            <li>Email: <a href="mailto:tcodemotion@gmail.com" class="text-cyan-400">tcodemotion@gmail.com</a></li>
+            <li>GitHub: <a href="https://github.com/Tcode-Motion" class="text-[#c4ff36]">github.com/Tcode-Motion</a></li>
+            <li>Google Play Developer: <a href="https://play.google.com/store/apps/dev?id=8946471561851740040" class="text-[#c4ff36]">Developer ID 8946471561851740040</a></li>
+            <li>ORCID: <a href="https://orcid.org/0009-0007-9079-130X" class="text-[#c4ff36]">0009-0007-9079-130X</a></li>
+            <li>Email: <a href="mailto:tcodemotion@gmail.com" class="text-[#c4ff36]">tcodemotion@gmail.com</a></li>
           </ul>
         </section>
       </main>
@@ -202,9 +205,9 @@ const routes = [
           <p class="text-gray-300 mt-2">Architected and built by Tanmoy Majumder (Tcode-Motion)</p>
         </header>
         <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          ${showcase.map(p => `
+          ${orderedShowcase.map(p => `
             <article class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-3">
-              <span class="text-xs font-mono text-cyan-400">${p.category}</span>
+              <span class="text-xs font-mono text-[#c4ff36]">${p.category}</span>
               <h2 class="text-xl font-bold text-white"><a href="/projects/${p.id}/" class="hover:underline">${p.title}</a></h2>
               <p class="text-xs text-gray-300">${p.description || p.tagline}</p>
               <div class="text-xs font-mono text-gray-500">${p.techStack.join(' • ')}</div>
@@ -227,7 +230,7 @@ const routes = [
         <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
           ${apps.map(a => `
             <article class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-3">
-              <span class="text-xs font-mono text-emerald-400">${a.category} • ${a.status}</span>
+              <span class="text-xs font-mono text-[#c4ff36]">${a.category} • ${a.status}</span>
               <h2 class="text-xl font-bold text-white"><a href="/apps/${a.id}/" class="hover:underline">${a.name}</a></h2>
               <p class="text-xs text-gray-300">${a.summary}</p>
               ${a.packageId ? `<p class="text-[11px] font-mono text-gray-400">Package: ${a.packageId}</p>` : ''}
@@ -259,7 +262,7 @@ const routes = [
             <li><strong>Stack-Based Virtual Machine:</strong> Executes bytecode with NaN-boxed value representations and lexical call frames.</li>
             <li><strong>CLI Driver ('tsc'):</strong> Unified developer tooling for run, build, check, format, and lint commands.</li>
           </ol>
-          <p>Source Repository: <a href="https://github.com/Tcode-Motion/techscript" class="text-cyan-400">github.com/Tcode-Motion/techscript</a></p>
+          <p>Source Repository: <a href="https://github.com/Tcode-Motion/techscript" class="text-[#c4ff36]">github.com/Tcode-Motion/techscript</a></p>
         </section>
       </main>
     `,
@@ -278,7 +281,7 @@ const routes = [
           ${technologies.map(t => `
             <article class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-3">
               <h2 class="text-xl font-bold text-white">${t.name}</h2>
-              <span class="text-xs font-mono text-cyan-400">${t.category}</span>
+              <span class="text-xs font-mono text-[#c4ff36]">${t.category}</span>
               <p class="text-xs text-gray-300">${t.description}</p>
               <div class="p-3 rounded-lg bg-[#121520] text-xs text-gray-400">
                 <strong>Why Selected:</strong> ${t.whyChosen}
@@ -324,7 +327,7 @@ const routes = [
         <section class="space-y-6">
           ${journey.milestones.map(m => `
             <div class="p-6 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-2">
-              <span class="text-xs font-mono text-cyan-400">${m.year} // ${m.phase}</span>
+              <span class="text-xs font-mono text-[#c4ff36]">${m.year} // ${m.phase}</span>
               <h2 class="text-xl font-bold text-white">${m.highlight}</h2>
               <p class="text-xs text-gray-300">${m.summary}</p>
               <div class="text-xs font-mono text-gray-500">${m.technologies.join(', ')}</div>
@@ -345,11 +348,11 @@ const routes = [
           <p class="text-gray-300 mt-2">Direct channels to reach Tanmoy Majumder</p>
         </header>
         <section class="space-y-4 text-gray-300">
-          <p>Email: <a href="mailto:${profile.contactEmail}" class="text-cyan-400 font-mono">${profile.contactEmail}</a></p>
-          <p>GitHub: <a href="https://github.com/Tcode-Motion" class="text-cyan-400">github.com/Tcode-Motion</a></p>
-          <p>X (Twitter): <a href="https://x.com/Tcodemotion" class="text-cyan-400">@Tcodemotion</a></p>
-          <p>about.me: <a href="https://about.me/Tanmoy.majumder" class="text-cyan-400">about.me/Tanmoy.majumder</a></p>
-          <p>ORCID: <a href="https://orcid.org/0009-0007-9079-130X" class="text-cyan-400">0009-0007-9079-130X</a></p>
+          <p>Email: <a href="mailto:${profile.contactEmail}" class="text-[#c4ff36] font-mono">${profile.contactEmail}</a></p>
+          <p>GitHub: <a href="https://github.com/Tcode-Motion" class="text-[#c4ff36]">github.com/Tcode-Motion</a></p>
+          <p>X (Twitter): <a href="https://x.com/Tcodemotion" class="text-[#c4ff36]">@Tcodemotion</a></p>
+          <p>about.me: <a href="https://about.me/Tanmoy.majumder" class="text-[#c4ff36]">about.me/Tanmoy.majumder</a></p>
+          <p>ORCID: <a href="https://orcid.org/0009-0007-9079-130X" class="text-[#c4ff36]">0009-0007-9079-130X</a></p>
         </section>
       </main>
     `,
@@ -394,7 +397,7 @@ showcase.forEach(project => {
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
         <header class="space-y-2">
-          <span class="text-xs font-mono text-cyan-400">${project.category}</span>
+          <span class="text-xs font-mono text-[#c4ff36]">${project.category}</span>
           <h1 class="text-4xl font-extrabold">${project.title}</h1>
           <p class="text-lg text-gray-300">${project.tagline}</p>
           <p class="text-xs text-gray-400">Architected &amp; Built by Tanmoy Majumder (Tcode-Motion)</p>
@@ -404,7 +407,7 @@ showcase.forEach(project => {
           <p>${project.description || project.tagline}</p>
           ${project.architecture ? `
             <h2 class="text-2xl font-bold text-white">Architecture</h2>
-            <pre class="p-4 rounded-xl bg-[#06070a] border border-white/5 font-mono text-xs text-cyan-400">${project.architecture}</pre>
+            <pre class="p-4 rounded-xl bg-[#06070a] border border-white/5 font-mono text-xs text-[#c4ff36]">${project.architecture}</pre>
           ` : ''}
           ${project.githubUrl ? `
             <p>Source Code: <a href="${project.githubUrl}" class="text-indigo-400">${project.githubUrl}</a></p>
@@ -424,7 +427,7 @@ apps.forEach(app => {
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
         <header class="space-y-2">
-          <span class="text-xs font-mono text-emerald-400">${app.category} • ${app.status}</span>
+          <span class="text-xs font-mono text-[#c4ff36]">${app.category} • ${app.status}</span>
           <h1 class="text-4xl font-extrabold">${app.name}</h1>
           <p class="text-lg text-gray-300">${app.tagline}</p>
           <p class="text-xs text-gray-400">Developed by Tanmoy Majumder (Google Play Dev ID: 8946471561851740040)</p>
@@ -433,7 +436,7 @@ apps.forEach(app => {
           <h2 class="text-2xl font-bold text-white">Summary</h2>
           <p>${app.summary}</p>
           ${app.playStoreUrl ? `
-            <p>Google Play Store: <a href="${app.playStoreUrl}" class="text-emerald-400">${app.playStoreUrl}</a></p>
+            <p>Google Play Store: <a href="${app.playStoreUrl}" class="text-[#c4ff36]">${app.playStoreUrl}</a></p>
           ` : ''}
           ${app.packageId ? `<p class="font-mono text-xs text-gray-400">Package ID: ${app.packageId}</p>` : ''}
         </section>
