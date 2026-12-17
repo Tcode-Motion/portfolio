@@ -110,7 +110,7 @@ export const ConnectPage: React.FC = () => {
               <button
                 type="button"
                 onClick={handleCopyEmail}
-                className="px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 hover:bg-white/10 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-all active:scale-95"
+                className="px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 hover:bg-white/10 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-colors active:scale-95"
               >
                 {copied ? <Check className="w-3.5 h-3.5 text-[#c4ff36]" /> : <Copy className="w-3.5 h-3.5" />}
                 <span>{copied ? 'Copied to Clipboard' : 'Copy Email Address'}</span>
@@ -118,7 +118,7 @@ export const ConnectPage: React.FC = () => {
 
               <a
                 href={`mailto:${profile.contactEmail}`}
-                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all active:scale-95"
+                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors active:scale-95"
               >
                 Send Email &rarr;
               </a>
@@ -179,7 +179,7 @@ export const ConnectPage: React.FC = () => {
 
             <button
               type="submit"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-display font-semibold text-xs transition-all active:scale-95"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-display font-semibold text-xs transition-colors active:scale-95"
             >
               <Send className="w-3.5 h-3.5 text-[#c4ff36]" />
               <span>Open in Default Mail Client</span>
@@ -205,7 +205,7 @@ export const ConnectPage: React.FC = () => {
                 href={s.url}
                 target="_blank"
                 rel={s.rel || 'noopener noreferrer'}
-                className="p-5 rounded-2xl border border-white/10 bg-[#0d1627]/50 hover:border-[#c4ff36]/60 transition-all flex flex-col justify-between group space-y-4"
+                className="p-5 rounded-2xl border border-white/10 bg-[#0d1627]/50 hover:border-[#c4ff36]/60 transition-colors flex flex-col justify-between group space-y-4"
               >
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">

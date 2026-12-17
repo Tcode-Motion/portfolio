@@ -396,7 +396,7 @@ export const ProjectSlugPage: React.FC = () => {
                   <Link
                     key={rel.id}
                     to={`/projects/${rel.id}`}
-                    className="p-4 rounded-xl bg-[#0d0e14] border border-white/6 hover:border-white/15 transition-all flex flex-col justify-between group"
+                    className="p-4 rounded-xl bg-[#0d0e14] border border-white/6 hover:border-white/15 transition-colors flex flex-col justify-between group"
                   >
                     <div>
                       <span className="font-code text-[10px] text-accent-lime uppercase">

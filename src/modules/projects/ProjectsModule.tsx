@@ -49,7 +49,7 @@ export const ProjectsModule: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => playClick()}
-              className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-full border border-[var(--border)] text-[var(--text-2)] hover:border-[var(--accent-lime)] hover:text-[var(--accent-lime)] transition-all magnetic-btn"
+              className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-full border border-[var(--border)] text-[var(--text-2)] hover:border-[var(--accent-lime)] hover:text-[var(--accent-lime)] transition-colors magnetic-btn"
             >
               View All on GitHub
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

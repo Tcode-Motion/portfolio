@@ -38,7 +38,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
         {String(index + 1).padStart(2, '0')}
       </div>
 
-      <div className="relative z-10 flex flex-col h-full rounded-card border border-[#1e2433] bg-[#090c12]/95 backdrop-blur-xl shadow-2xl overflow-hidden transition-all duration-500 group-hover:border-[var(--accent-lime)]">
+      <div className="relative z-10 flex flex-col h-full rounded-card border border-[#1e2433] bg-[#090c12]/95 shadow-2xl overflow-hidden transition-colors duration-500 group-hover:border-[var(--accent-lime)]">
         {/* Visual area */}
         <div
           className="relative h-64 md:h-80 overflow-hidden"
@@ -131,7 +131,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 flex items-center justify-center gap-2 py-3 rounded-button border border-border font-body font-medium text-small text-text-2 hover:text-text-1 hover:border-border-hover transition-all duration-300"
+              className="flex-1 flex items-center justify-center gap-2 py-3 rounded-button border border-border font-body font-medium text-small text-text-2 hover:text-text-1 hover:border-border-hover transition-colors duration-300"
             >
               <Github className="w-4 h-4" />
               <span>View Code</span>

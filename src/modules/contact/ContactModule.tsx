@@ -101,7 +101,7 @@ ${formData.message}`;
 
       <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-20">
         {/* Outer Ultra-Translucent Frosted Dark Glass Container Card */}
-        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 backdrop-blur-2xl shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative">
+        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative">
           {/* Section label */}
           <FadeIn>
             <div className="flex items-center gap-3 mb-4">
@@ -121,7 +121,7 @@ ${formData.message}`;
 
           {/* Large email CTA Banner Card */}
           <FadeIn delay={0.2}>
-            <div className="my-10 p-6 sm:p-8 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 overflow-hidden">
+            <div className="my-10 p-6 sm:p-8 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 overflow-hidden">
               <a
                 href={`mailto:${profile.contactEmail || 'tcodemotion@gmail.com'}`}
                 className="group inline-flex items-center gap-2 font-display text-sm xs:text-lg sm:text-2xl md:text-4xl tracking-heading text-white hover:text-[#c4ff36] transition-colors duration-300 font-bold max-w-full truncate"
@@ -142,7 +142,7 @@ ${formData.message}`;
             {/* Form Card (7 Columns) */}
             <div className="lg:col-span-7">
               <FadeIn delay={0.3}>
-                <div className="p-5 sm:p-10 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl">
+                <div className="p-5 sm:p-10 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl">
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                       <div>
@@ -218,7 +218,7 @@ ${formData.message}`;
 
                     <motion.button
                       type="submit"
-                      className="w-full sm:w-auto px-8 py-3.5 bg-[#c4ff36] text-[#050505] font-bold text-sm rounded-full hover:shadow-md transition-all active:scale-95"
+                      className="w-full sm:w-auto px-8 py-3.5 bg-[#c4ff36] text-[#050505] font-bold text-sm rounded-full hover:shadow-md transition-colors active:scale-95"
                       whileTap={{ scale: 0.98 }}
                     >
                       {submitted ? '✓ Opening Email...' : 'Send Message'}
@@ -233,7 +233,7 @@ ${formData.message}`;
               <FadeIn delay={0.35}>
                 <div className="space-y-6">
                   {/* Availability Card */}
-                  <div className="p-6 rounded-2xl border border-[#c4ff36]/40 bg-[#0c160e]/60 backdrop-blur-xl shadow-lg glow-pulse">
+                  <div className="p-6 rounded-2xl border border-[#c4ff36]/40 bg-[#0c160e]/60 shadow-lg glow-pulse">
                     <div className="flex items-center gap-2 mb-3">
                       <span className="w-2.5 h-2.5 rounded-full bg-[#c4ff36] animate-pulse" />
                       <span className="section-label text-[#c4ff36] font-semibold">Availability</span>
@@ -244,7 +244,7 @@ ${formData.message}`;
                   </div>
 
                   {/* Social Links Panel */}
-                  <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl space-y-4">
+                  <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl space-y-4">
                     <span className="section-label text-[#a1a1aa] block font-semibold">Connect Networks</span>
                     <div className="space-y-2.5">
                       {socials.map((social) => (
@@ -255,7 +255,7 @@ ${formData.message}`;
                           rel="noopener noreferrer"
                           onClick={() => playClick()}
                           onMouseEnter={() => playHover()}
-                          className="group flex items-center justify-between p-3 rounded-xl bg-[#080d1a]/80 border border-white/10 hover:border-[#c4ff36] transition-all"
+                          className="group flex items-center justify-between p-3 rounded-xl bg-[#080d1a]/80 border border-white/10 hover:border-[#c4ff36] transition-colors"
                         >
                           <div className="flex items-center gap-3">
                             <div className="p-2 rounded-lg bg-[#080c14] border border-white/10">
@@ -268,7 +268,7 @@ ${formData.message}`;
                               <span className="text-xs text-[#a1a1aa] ml-2 font-code">@{social.username}</span>
                             </div>
                           </div>
-                          <ArrowUpRight className="w-4 h-4 text-[#a1a1aa] group-hover:text-[#c4ff36] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                          <ArrowUpRight className="w-4 h-4 text-[#a1a1aa] group-hover:text-[#c4ff36] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-colors" />
                         </a>
                       ))}
                     </div>
@@ -288,12 +288,12 @@ ${formData.message}`;
       {/* Email Client Choice Selector Modal Overlay */}
       <AnimatePresence>
         {showMailSelector && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75">
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 15 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 15 }}
-              className="w-full max-w-md p-6 sm:p-8 rounded-3xl border border-white/15 bg-[#0a0f1d]/90 backdrop-blur-2xl shadow-2xl space-y-6"
+              className="w-full max-w-md p-6 sm:p-8 rounded-3xl border border-white/15 bg-[#0a0f1d]/90 shadow-2xl space-y-6"
             >
               <div className="text-left space-y-2">
                 <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
@@ -320,7 +320,7 @@ ${formData.message}`;
                       setSubmitted(true);
                       setTimeout(() => setSubmitted(false), 4000);
                     }}
-                    className="w-full text-left p-4 rounded-xl border border-white/10 hover:border-[#c4ff36] bg-[#0c1220]/60 hover:bg-[#121c33]/70 transition-all flex flex-col justify-center"
+                    className="w-full text-left p-4 rounded-xl border border-white/10 hover:border-[#c4ff36] bg-[#0c1220]/60 hover:bg-[#121c33]/70 transition-colors flex flex-col justify-center"
                   >
                     <span className="text-sm font-bold text-white group-hover:text-[#c4ff36]">{choice.label}</span>
                     <span className="text-[11px] text-[#888] mt-0.5">{choice.desc}</span>
@@ -343,7 +343,7 @@ ${formData.message}`;
               <div className="flex justify-end pt-2 border-t border-white/5">
                 <button
                   onClick={() => { playClick(); setShowMailSelector(false); }}
-                  className="px-4 py-2 text-xs font-code font-bold text-[#a1a1aa] hover:text-white border border-[#1f2430] rounded-xl transition-all"
+                  className="px-4 py-2 text-xs font-code font-bold text-[#a1a1aa] hover:text-white border border-[#1f2430] rounded-xl transition-colors"
                 >
                   Cancel
                 </button>

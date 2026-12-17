@@ -84,7 +84,7 @@ export const NowPage: React.FC = () => {
                 {section.items.map((item) => (
                   <div
                     key={item.title}
-                    className="p-5 rounded-2xl border border-white/10 bg-[#0d1627]/40 hover:border-white/20 transition-all space-y-2"
+                    className="p-5 rounded-2xl border border-white/10 bg-[#0d1627]/40 hover:border-white/20 transition-colors space-y-2"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <h3 className="font-display font-bold text-base text-white">

@@ -2,7 +2,7 @@
 <html lang="en" class="dark" style="background-color: #07090e; color: #f1f5f9;">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
 
     <!-- ═══════════════════════════════════════════════════════════════
          TITLE: ~57 chars, fits Google's display limit without truncation
@@ -17,6 +17,10 @@
     <meta name="description" content="Tanmoy Majumder (Tcode-Motion), software engineer building Rust compilers (TechScript), desktop tools (DockDeck), and Android apps." />
     <meta name="author" content="Tanmoy Majumder" />
     <meta name="theme-color" content="#07090e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Tanmoy" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow" />
     <meta name="keywords" content="Tanmoy Majumder, Tcode-Motion, TechScript, coder, AI app builder, open source, Rust developer, programmer, developer" />
@@ -73,7 +77,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://github.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
 
     <!-- Critical CSS for Instant 0ms Paint Without FOUC -->
     <style>
@@ -86,7 +90,7 @@
         overflow-x: clip;
       }
       #root {
-        min-height: 100vh;
+        min-height: 100dvh;
         background-color: #07090e;
       }
     </style>
@@ -157,7 +161,7 @@
   <body class="bg-[#07090e] text-[#f1f5f9] font-body antialiased selection:bg-accent-lime/25 selection:text-white overflow-x-clip min-h-screen" style="background-color: #07090e; color: #f1f5f9;">
     <!-- React App Root & Instant Zero-FOUC Dark Initial State -->
     <div id="root">
-      <div style="min-height: 100vh; background-color: #07090e;"></div>
+      <div style="min-height: 100dvh; background-color: #07090e;"></div>
     </div>
 
     <!-- Crawler Fallback Content for non-JS Engines -->

@@ -120,7 +120,7 @@ export const SkillConstellationModule: React.FC = () => {
 
       <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-20 relative z-10">
         {/* Ultra-Translucent Frosted Dark Glass Container Card */}
-        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 backdrop-blur-2xl shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative z-10 overflow-hidden">
+        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative z-10 overflow-hidden">
           {/* Top glowing accent line */}
           <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c4ff36]/50 to-transparent" />
 
@@ -148,10 +148,10 @@ export const SkillConstellationModule: React.FC = () => {
             <div className="flex flex-wrap gap-3 mb-10">
               <button
                 onClick={() => { setActiveCategory(null); setHighlightedSkill(null); playClick(); }}
-                className={`flex items-center gap-2 px-5 py-2.5 text-xs font-code font-semibold rounded-full border transition-all duration-300 ${
+                className={`flex items-center gap-2 px-5 py-2.5 text-xs font-code font-semibold rounded-full border transition-colors duration-300 ${
                   !activeCategory
                     ? 'border-[#c4ff36] text-[#c4ff36] bg-[#c4ff36]/10 shadow-sm'
-                    : 'border-white/10 text-[#94a3b8] hover:border-white/30 hover:text-white bg-[#0d1527]/50 backdrop-blur-md'
+                    : 'border-white/10 text-[#94a3b8] hover:border-white/30 hover:text-white bg-[#0d1527]/50'
                 }`}
               >
                 <Sparkles className="w-3.5 h-3.5" />
@@ -164,7 +164,7 @@ export const SkillConstellationModule: React.FC = () => {
                   <button
                     key={key}
                     onClick={() => { setActiveCategory(key); setHighlightedSkill(null); playClick(); }}
-                    className="flex items-center gap-2.5 px-5 py-2.5 text-xs font-code font-semibold rounded-full border transition-all duration-300 backdrop-blur-md"
+                    className="flex items-center gap-2.5 px-5 py-2.5 text-xs font-code font-semibold rounded-full border transition-colors duration-300"
                     style={{
                       borderColor: isSelected ? cat.color : 'rgba(255, 255, 255, 0.1)',
                       color: isSelected ? cat.color : '#94a3b8',
@@ -181,10 +181,10 @@ export const SkillConstellationModule: React.FC = () => {
           </FadeIn>
 
           {/* Mobile View Mode Slider Toggles */}
-          <div className="flex sm:hidden border border-white/10 rounded-2xl p-1 mb-8 bg-[#0d1527]/30 backdrop-blur-md relative z-10 gap-1.5 w-full">
+          <div className="flex sm:hidden border border-white/10 rounded-2xl p-1 mb-8 bg-[#0d1527]/30 relative z-10 gap-1.5 w-full">
             <button
               onClick={() => { setMobileSkillsView('carousel'); playClick(); }}
-              className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-all ${
+              className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-colors ${
                 mobileSkillsView === 'carousel'
                   ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-sm'
                   : 'text-[#94a3b8]'
@@ -194,7 +194,7 @@ export const SkillConstellationModule: React.FC = () => {
             </button>
             <button
               onClick={() => { setMobileSkillsView('grid'); playClick(); }}
-              className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-all ${
+              className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-colors ${
                 mobileSkillsView === 'grid'
                   ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-sm'
                   : 'text-[#94a3b8]'
@@ -235,7 +235,7 @@ export const SkillConstellationModule: React.FC = () => {
                         setHighlightedSkill(isActive ? null : skill.name);
                         playHover();
                       }}
-                      className="w-full text-left p-6 rounded-2xl border transition-all duration-300 relative overflow-hidden bg-[#0d1527]/90 border-white/15 backdrop-blur-2xl shadow-xl flex flex-col justify-between"
+                      className="w-full text-left p-6 rounded-2xl border transition-colors duration-300 relative overflow-hidden bg-[#0d1527]/90 border-white/15 shadow-xl flex flex-col justify-between"
                       style={{
                         borderColor: isActive ? catInfo.color : 'rgba(255, 255, 255, 0.15)',
                         boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
@@ -318,7 +318,7 @@ export const SkillConstellationModule: React.FC = () => {
                   <button
                     key={idx}
                     onClick={() => { playClick(); setCarouselIndex(idx); }}
-                    className={`w-1.5 h-1.5 rounded-full transition-all duration-300 shrink-0 ${
+                    className={`w-1.5 h-1.5 rounded-full transition-colors duration-300 shrink-0 ${
                       idx === carouselIndex % allSkills.length ? 'bg-[#c4ff36] w-4' : 'bg-white/20'
                     }`}
                   />
@@ -356,7 +356,7 @@ export const SkillConstellationModule: React.FC = () => {
                       setHighlightedSkill(isActive ? null : skill.name);
                       playHover();
                     }}
-                    className="group text-left p-5 rounded-2xl border transition-all duration-300 relative overflow-hidden backdrop-blur-md hover:-translate-y-1"
+                    className="group text-left p-5 rounded-2xl border transition-colors duration-300 relative overflow-hidden hover:-translate-y-1"
                     style={{
                       background: isActive ? catInfo.bg : 'rgba(13, 21, 39, 0.85)',
                       borderColor: isActive ? catInfo.color : 'rgba(255, 255, 255, 0.12)',
@@ -368,7 +368,7 @@ export const SkillConstellationModule: React.FC = () => {
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2 min-w-0">
                           <span
-                            className="w-2.5 h-2.5 rounded-full shrink-0 transition-all duration-300"
+                            className="w-2.5 h-2.5 rounded-full shrink-0 transition-colors duration-300"
                             style={{
                               background: catInfo.color,
                               boxShadow: `0 0 10px ${catInfo.color}`,
@@ -431,7 +431,7 @@ export const SkillConstellationModule: React.FC = () => {
                 animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                 exit={{ opacity: 0, y: -10, filter: 'blur(6px)' }}
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                className="p-6 sm:p-8 rounded-2xl border border-[#c4ff36]/60 bg-[#0a1813]/90 backdrop-blur-xl shadow-sm"
+                className="p-6 sm:p-8 rounded-2xl border border-[#c4ff36]/60 bg-[#0a1813]/90 shadow-sm"
               >
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-3">
@@ -454,7 +454,7 @@ export const SkillConstellationModule: React.FC = () => {
                       <a
                         key={p}
                         href="#work"
-                        className="flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/10 bg-[#0d1527] text-xs font-code text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-md"
+                        className="flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/10 bg-[#0d1527] text-xs font-code text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-md"
                       >
                         <span>{p}</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />

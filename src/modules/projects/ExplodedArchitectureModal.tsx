@@ -37,7 +37,7 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
-        className="fixed inset-0 z-50 bg-black/80 backdrop-blur-xl p-4 sm:p-6 flex items-center justify-center overflow-y-auto"
+        className="fixed inset-0 z-50 bg-black/80 p-4 sm:p-6 flex items-center justify-center overflow-y-auto"
         role="dialog"
         aria-modal="true"
         aria-label={`${project.title} Exploded Architecture View`}
@@ -92,7 +92,7 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
               {layers.map((layer, idx) => (
                 <div
                   key={idx}
-                  className="p-4 rounded-xl bg-surface-base border border-border-subtle flex items-start gap-4 hover:border-accent-lime/50 transition-all hover:translate-x-1"
+                  className="p-4 rounded-xl bg-surface-base border border-border-subtle flex items-start gap-4 hover:border-accent-lime/50 transition-colors hover:translate-x-1"
                 >
                   <div className="p-2 rounded-lg bg-surface-raised font-code text-xs text-accent-lime border border-border-subtle">
                     0{idx + 1}

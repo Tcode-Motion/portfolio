@@ -61,7 +61,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
         {/* Fixed Top-Right Floating Cut/Close Button */}
         <button
           onClick={() => { playClick(); onClose(); }}
-          className="fixed top-6 right-6 sm:top-8 sm:right-8 z-[120] flex items-center gap-2 px-4 py-2.5 rounded-full border border-white/20 bg-[#0a0f1d]/90 text-white backdrop-blur-xl hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-[0_10px_25px_rgba(0,0,0,0.5)] group"
+          className="fixed top-6 right-6 sm:top-8 sm:right-8 z-[120] flex items-center gap-2 px-4 py-2.5 rounded-full border border-white/20 bg-[#0a0f1d]/90 text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-[0_10px_25px_rgba(0,0,0,0.5)] group"
           aria-label="Close project view"
         >
           <span className="text-xs font-code font-bold uppercase tracking-wider">Close</span>
@@ -72,7 +72,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
 
         {/* Transparent backdrop allowing 3D sphere background to shine through */}
         <motion.div
-          className="fixed inset-0 bg-[#030508]/80 backdrop-blur-md"
+          className="fixed inset-0 bg-[#030508]/80"
           onClick={onClose}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -81,7 +81,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
         {/* Semi-Transparent Frosted Dark Glass Modal Content Container */}
         <motion.div
           data-lenis-prevent
-          className="relative w-full max-w-5xl mx-auto my-auto rounded-3xl border border-white/15 bg-[#0a0f1d]/75 backdrop-blur-3xl shadow-[0_25px_60px_rgba(0,0,0,0.7)] overflow-y-auto max-h-[85vh] text-white z-10 overscroll-contain custom-scrollbar"
+          className="relative w-full max-w-5xl mx-auto my-auto rounded-3xl border border-white/15 bg-[#0a0f1d]/75 shadow-[0_25px_60px_rgba(0,0,0,0.7)] overflow-y-auto max-h-[85vh] text-white z-10 overscroll-contain custom-scrollbar"
           initial={{ opacity: 0, y: 40, scale: 0.97 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 40, scale: 0.97 }}
@@ -105,7 +105,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               <button
                 onClick={() => { playClick(); onClose(); }}
                 onMouseEnter={() => playHover()}
-                className="flex items-center justify-center w-10 h-10 rounded-full border border-white/15 bg-[#0d1527]/50 text-[#94a3b8] hover:text-white hover:border-white/30 transition-all shrink-0 shadow-md backdrop-blur-md"
+                className="flex items-center justify-center w-10 h-10 rounded-full border border-white/15 bg-[#0d1527]/50 text-[#94a3b8] hover:text-white hover:border-white/30 transition-colors shrink-0 shadow-md"
                 aria-label="Close"
               >
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -121,7 +121,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => playClick()}
-                className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full border border-white/15 bg-[#0d1527]/60 backdrop-blur-md text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-md"
+                className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full border border-white/15 bg-[#0d1527]/60 text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-md"
               >
                 <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                 View Source
@@ -132,7 +132,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => playClick()}
-                  className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full text-black transition-all shadow-sm"
+                  className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full text-black transition-colors shadow-sm"
                   style={{ background: color }}
                 >
                   Live Demo
@@ -146,7 +146,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
 
           {/* Tab navigation pill bar */}
           <div className="px-8 sm:px-10 mb-6">
-            <div className="inline-flex gap-2 p-1.5 rounded-full bg-[#080d1a]/80 border border-white/10 overflow-x-auto max-w-full backdrop-blur-md">
+            <div className="inline-flex gap-2 p-1.5 rounded-full bg-[#080d1a]/80 border border-white/10 overflow-x-auto max-w-full">
               {tabs.map((tab) => {
                 const isActive = activeTab === tab.id;
                 return (
@@ -154,7 +154,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                     key={tab.id}
                     onClick={() => { playClick(); setActiveTab(tab.id); }}
                     onMouseEnter={() => playHover()}
-                    className={`relative px-5 py-2.5 text-xs font-code font-bold rounded-full transition-all duration-300 ${
+                    className={`relative px-5 py-2.5 text-xs font-code font-bold rounded-full transition-colors duration-300 ${
                       isActive
                         ? 'text-black shadow-lg scale-[1.02]'
                         : 'text-[#94a3b8] hover:text-white hover:bg-white/5'
@@ -178,14 +178,14 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
 
                   {/* Problem / Solution */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl">
+                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50">
                       <div className="flex items-center gap-2 mb-3">
                         <span className="w-2 h-2 rounded-full bg-red-400 shadow-[0_0_8px_#f87171]" />
                         <span className="text-xs font-code font-bold uppercase tracking-widest text-[#94a3b8]">Problem</span>
                       </div>
                       <p className="text-sm text-white leading-relaxed font-sans">{project.problem}</p>
                     </div>
-                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl">
+                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50">
                       <div className="flex items-center gap-2 mb-3">
                         <span className="w-2 h-2 rounded-full" style={{ background: color, boxShadow: `0 0 8px ${color}` }} />
                         <span className="text-xs font-code font-bold uppercase tracking-widest text-[#94a3b8]">Solution</span>
@@ -200,7 +200,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                       <h3 className="text-xs font-code uppercase tracking-widest text-[#94a3b8] mb-4 font-bold">Key Features</h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {project.features.map((f, i) => (
-                          <div key={i} className="flex items-start gap-3 p-3.5 rounded-xl bg-[#0d1527]/50 border border-white/15 backdrop-blur-xl">
+                          <div key={i} className="flex items-start gap-3 p-3.5 rounded-xl bg-[#0d1527]/50 border border-white/15">
                             <span className="mt-1 w-1.5 h-1.5 rounded-full shrink-0" style={{ background: color, boxShadow: `0 0 6px ${color}` }} />
                             <span className="text-xs font-sans text-white leading-relaxed">{f}</span>
                           </div>
@@ -216,7 +216,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                       {project.techStack.map((t) => (
                         <span
                           key={t}
-                          className="flex items-center gap-2 px-3.5 py-1.5 text-xs font-code rounded-xl border border-white/15 bg-[#0d1527]/60 text-white backdrop-blur-md shadow-sm"
+                          className="flex items-center gap-2 px-3.5 py-1.5 text-xs font-code rounded-xl border border-white/15 bg-[#0d1527]/60 text-white shadow-sm"
                         >
                           <span className="w-2.5 h-2.5 rounded-full" style={{ background: LANG_COLORS[t] || '#888', boxShadow: `0 0 6px ${LANG_COLORS[t] || '#888'}` }} />
                           {t}
@@ -233,7 +233,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                   {project.architecture && (
                     <div className="mb-8">
                       <h3 className="text-xs font-code uppercase tracking-widest text-[#94a3b8] mb-4 font-bold">System Architecture</h3>
-                      <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl overflow-x-auto">
+                      <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 overflow-x-auto">
                         <div className="flex items-center gap-3 min-w-max">
                           {project.architecture.split('→').map((step, i, arr) => (
                             <React.Fragment key={i}>
@@ -258,7 +258,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                       <h3 className="text-xs font-code uppercase tracking-widest text-[#94a3b8] mb-4 font-bold">Performance Optimizations</h3>
                       <div className="space-y-3">
                         {project.optimizations.map((opt, i) => (
-                          <div key={i} className="flex items-start gap-3 p-4 rounded-xl bg-[#0d1527]/50 border border-white/15 backdrop-blur-xl">
+                          <div key={i} className="flex items-start gap-3 p-4 rounded-xl bg-[#0d1527]/50 border border-white/15">
                             <span className="text-xs font-code font-bold mt-0.5" style={{ color }}>{String(i + 1).padStart(2, '0')}</span>
                             <span className="text-xs font-sans text-white leading-relaxed">{opt}</span>
                           </div>
@@ -273,7 +273,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                 <motion.div key="challenges" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.3 }}>
                   <div className="space-y-4">
                     {project.challenges?.map((c, i) => (
-                      <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-[#0d1527]/50 border border-white/15 backdrop-blur-xl">
+                      <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-[#0d1527]/50 border border-white/15">
                         <span className="flex items-center justify-center w-8 h-8 rounded-full shrink-0 text-xs font-code font-bold" style={{ background: `${color}20`, color }}>
                           {String(i + 1).padStart(2, '0')}
                         </span>
@@ -283,7 +283,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                   </div>
 
                   {project.timeline && (
-                    <div className="mt-8 p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl">
+                    <div className="mt-8 p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50">
                       <span className="text-xs font-code uppercase tracking-widest text-[#94a3b8] font-bold">Timeline</span>
                       <p className="text-xs font-sans text-white mt-2">{project.timeline}</p>
                     </div>
@@ -328,7 +328,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                               )}
                             </div>
 
-                            <div className="p-4 sm:p-5 rounded-2xl bg-[#0d1527]/50 border border-white/15 backdrop-blur-xl flex-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div className="p-4 sm:p-5 rounded-2xl bg-[#0d1527]/50 border border-white/15 flex-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                               <div>
                                 <span className="text-[11px] font-code font-bold uppercase tracking-wider text-[#94a3b8] block mb-1">
                                   {phaseText}

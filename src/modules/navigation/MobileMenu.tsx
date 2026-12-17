@@ -29,7 +29,7 @@ export const MobileMenu: React.FC<{
         >
           {/* Backdrop */}
           <div
-            className="absolute inset-0 bg-[#07090e]/95 backdrop-blur-2xl"
+            className="absolute inset-0 bg-[#07090e]/95"
             onClick={onClose}
           />
 
@@ -92,7 +92,7 @@ export const MobileMenu: React.FC<{
                       className="group flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-white/5 text-lg font-display font-bold text-white hover:text-[#c4ff36] transition-colors border-b border-white/5"
                     >
                       <span>{item.label}</span>
-                      <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-[#c4ff36] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                      <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-[#c4ff36] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-colors" />
                     </Link>
                   </motion.div>
                 ))}
@@ -107,7 +107,7 @@ export const MobileMenu: React.FC<{
                     <Sparkles className="w-4 h-4 text-[#e2e8f0]" />
                     <span>Curriculum Vitae / Resume</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-white transition-all" />
+                  <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-white transition-colors" />
                 </Link>
               </nav>
             </div>

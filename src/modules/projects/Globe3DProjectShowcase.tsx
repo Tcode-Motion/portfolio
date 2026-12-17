@@ -155,7 +155,7 @@ function OrbitalCardsGroup({ projects, rotationAngle, activeIndex, onSelectProje
                   onCardClick(i);
                 }}
                 onMouseEnter={() => playHover()}
-                className="w-[380px] sm:w-[440px] rounded-2xl border bg-[#080c14]/95 backdrop-blur-2xl shadow-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-500 hover:scale-[1.03] cursor-pointer"
+                className="w-[380px] sm:w-[440px] rounded-2xl border bg-[#080c14]/95 shadow-2xl p-6 sm:p-8 flex flex-col justify-between transition-colors duration-500 hover:scale-[1.03] cursor-pointer"
                 style={{
                   borderColor: isFront ? accentColor : 'rgba(39, 39, 42, 0.7)',
                   boxShadow: isFront ? `0 0 45px ${accentColor}30` : '0 10px 30px rgba(0,0,0,0.6)',
@@ -218,7 +218,7 @@ function OrbitalCardsGroup({ projects, rotationAngle, activeIndex, onSelectProje
                           playClick();
                           onSelectProject(proj);
                         }}
-                        className="flex-1 py-2 px-4 rounded-full font-semibold text-xs text-[#050505] flex items-center justify-center gap-1.5 transition-all shadow-md"
+                        className="flex-1 py-2 px-4 rounded-full font-semibold text-xs text-[#050505] flex items-center justify-center gap-1.5 transition-colors shadow-md"
                         style={{ background: accentColor }}
                       >
                         <Sparkles className="w-3.5 h-3.5" />
@@ -232,7 +232,7 @@ function OrbitalCardsGroup({ projects, rotationAngle, activeIndex, onSelectProje
                         target="_blank"
                         rel="noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        className="p-2 rounded-full border border-[#27272a] bg-[#121824] text-[#a1a1aa] hover:text-white transition-all"
+                        className="p-2 rounded-full border border-[#27272a] bg-[#121824] text-[#a1a1aa] hover:text-white transition-colors"
                         title="Source Code"
                       >
                         <Github className="w-4 h-4" />
@@ -363,20 +363,20 @@ export const Globe3DProjectShowcase: React.FC<{ onSelectProject?: (p: ProjectDat
         <button
           onClick={prevProject}
           onMouseEnter={() => playHover()}
-          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/90 backdrop-blur-md flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-xl"
+          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/90 flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-xl"
           title="Previous Project"
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
 
         {/* Orbit Dots Indicator */}
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#090a0f]/90 border border-[#27272a] backdrop-blur-md shadow-xl">
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#090a0f]/90 border border-[#27272a] shadow-xl">
           {projects.map((_, idx) => (
             <button
               key={idx}
               onClick={() => rotateTo(idx)}
               onMouseEnter={() => playHover()}
-              className="h-2 rounded-full transition-all duration-300"
+              className="h-2 rounded-full transition-colors duration-300"
               style={{
                 width: activeIndex === idx ? 24 : 8,
                 background: activeIndex === idx ? '#c4ff36' : '#3f3f46',
@@ -388,7 +388,7 @@ export const Globe3DProjectShowcase: React.FC<{ onSelectProject?: (p: ProjectDat
         <button
           onClick={nextProject}
           onMouseEnter={() => playHover()}
-          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/90 backdrop-blur-md flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-xl"
+          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/90 flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-xl"
           title="Next Project"
         >
           <ArrowRight className="w-5 h-5" />

@@ -74,7 +74,7 @@ export const TechnologiesPage: React.FC = () => {
             {technologies.map((tech) => (
               <article
                 key={tech.id}
-                className="p-8 rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 transition-all flex flex-col justify-between"
+                className="p-8 rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 transition-colors flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-4 mb-4">
@@ -125,7 +125,7 @@ export const TechnologiesPage: React.FC = () => {
                         {projectIds.has(proj.id) && <ArrowUpRight className="w-3.5 h-3.5 text-content-tertiary group-hover:text-white shrink-0 mt-0.5" />}
                       </>);
                       return projectIds.has(proj.id) ? (
-                        <Link key={proj.id} to={`/projects/${proj.id}/`} className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] hover:bg-white/[0.06] border border-white/5 transition-all">{inner}</Link>
+                        <Link key={proj.id} to={`/projects/${proj.id}/`} className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] hover:bg-white/[0.06] border border-white/5 transition-colors">{inner}</Link>
                       ) : (
                         <div key={proj.id} className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] border border-white/5">{inner}</div>
                       );

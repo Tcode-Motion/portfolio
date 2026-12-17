@@ -185,10 +185,9 @@ export const CustomCursor: React.FC = () => {
         {/* ─── 3D Water Droplet Physics Shell ─── */}
         <div
           ref={liquidRef}
-          className="w-full h-full relative rounded-full overflow-hidden transition-all duration-300 ease-out"
+          className="w-full h-full relative rounded-full overflow-hidden transition-colors duration-300 ease-out"
           style={{
-            backdropFilter: 'url(#water-droplet-lens-physics) blur(0.5px) brightness(1.35) contrast(1.2) saturate(1.6)',
-            WebkitBackdropFilter: 'url(#water-droplet-lens-physics) blur(0.5px) brightness(1.35) contrast(1.2) saturate(1.6)',
+            
             background: 'radial-gradient(circle at 32% 24%, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.1) 45%, rgba(0,0,0,0.3) 85%, rgba(0,0,0,0.5) 100%)',
             border: '1.5px solid rgba(255, 255, 255, 0.65)',
             borderRadius: '50%',
