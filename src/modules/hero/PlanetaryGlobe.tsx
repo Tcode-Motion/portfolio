@@ -1,247 +1,93 @@
-import React, { useRef, useMemo, useEffect } from 'react';
-import { useFrame } from '@react-three/fiber';
-import * as THREE from 'three';
+import React, { useEffect, useRef } from 'react';
 
+/**
+ * Lightweight 3D particle globe (Canvas 2D projection, no Three.js).
+ * - lazy-loaded after hero paint (see HeroModule)
+ * - pauses offscreen / tab hidden, reduced-motion = one static frame
+ * - low DPR cap (1 small screens, 1.5 max), ~30fps, fewer points on mobile
+ */
 export const PlanetaryGlobe: React.FC = () => {
-  const groupRef = useRef<THREE.Group>(null);
-  const globeRef = useRef<THREE.Points>(null);
-  const coreMeshRef = useRef<THREE.Mesh>(null);
-  const ring1Ref = useRef<THREE.LineLoop>(null);
-  const ring2Ref = useRef<THREE.LineLoop>(null);
-  const ringDustRef = useRef<THREE.Points>(null);
-
-  // Passive mouse tracking with ZERO React re-renders
-  const mouseRef = useRef({ x: 0, y: 0, targetX: 0, targetY: 0 });
-  const timeRef = useRef(0);
-
+  const canvasRef = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      mouseRef.current.targetX = (e.clientX / window.innerWidth) * 2 - 1;
-      mouseRef.current.targetY = -(e.clientY / window.innerHeight) * 2 + 1;
-    };
-
-    window.addEventListener('mousemove', handleMouseMove, { passive: true });
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
-
-  // 1. High-Performance Particle Shell (2,200 points Fibonacci distribution with chromatic spectral aura)
-  const { positions, colors } = useMemo(() => {
-    const count = 2200;
-    const pos = new Float32Array(count * 3);
-    const col = new Float32Array(count * 3);
-
-    const cAmber = new THREE.Color('#f59e0b');
-    const cLime = new THREE.Color('#c4ff36');
-    const cGreen = new THREE.Color('#10b981');
-    const cCyan = new THREE.Color('#94a3b8');
-    const cPink = new THREE.Color('#d4c5a9');
-    const cPurple = new THREE.Color('#c4ff36');
-    const cWhite = new THREE.Color('#f8fafc');
-    const cSky = new THREE.Color('#e2e8f0');
-
-    const palette = [cAmber, cLime, cGreen, cCyan, cPink, cPurple];
-
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d', { alpha: true });
+    if (!ctx) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isSmall = window.innerWidth < 768;
+    const count = isSmall ? 650 : 1300;
+    const pts = new Float32Array(count * 3);
+    const cols: string[] = new Array(count);
+    const palette = ['#c4ff36', '#a3e635', '#f59e0b', '#e2e8f0', '#10b981', '#94a3b8'];
     for (let i = 0; i < count; i++) {
-      const phi = Math.acos(-1 + (2 * i) / count);
-      const theta = Math.sqrt(count * Math.PI) * phi;
-      const radius = 2.18 + (Math.random() - 0.5) * 0.03;
-
-      const x = radius * Math.cos(theta) * Math.sin(phi);
-      const y = radius * Math.sin(theta) * Math.sin(phi);
-      const z = radius * Math.cos(phi);
-
-      pos[i * 3] = x;
-      pos[i * 3 + 1] = y;
-      pos[i * 3 + 2] = z;
-
-      // Chromatic spherical aura
-      const angleNorm = (Math.atan2(y, x) + Math.PI) / (Math.PI * 2);
-      const scaledIdx = angleNorm * palette.length;
-      const idx1 = Math.floor(scaledIdx) % palette.length;
-      const idx2 = (idx1 + 1) % palette.length;
-      const blend = scaledIdx - Math.floor(scaledIdx);
-      const smoothBlend = 0.5 - 0.5 * Math.cos(blend * Math.PI);
-
-      let finalColor = palette[idx1].clone().lerp(palette[idx2], smoothBlend);
-
-      // Polar ice blending
-      if (phi < 0.55) {
-        const polarFactor = (0.55 - phi) / 0.55;
-        finalColor.lerp(cWhite, Math.pow(polarFactor, 1.4));
-      } else if (phi > Math.PI - 0.55) {
-        const polarFactor = (phi - (Math.PI - 0.55)) / 0.55;
-        finalColor.lerp(cSky, Math.pow(polarFactor, 1.4));
+      const phi = Math.acos(1 - (2 * (i + 0.5)) / count);
+      const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+      pts[i * 3] = Math.cos(theta) * Math.sin(phi);
+      pts[i * 3 + 1] = Math.cos(phi);
+      pts[i * 3 + 2] = Math.sin(theta) * Math.sin(phi);
+      cols[i] = phi < 0.5 || phi > Math.PI - 0.5 ? '#f8fafc' : palette[i % palette.length];
+    }
+    let w = 0, h = 0, raf = 0, running = false, visible = true, last = 0, rot = 0.6;
+    const tilt = 0.42, cosT = Math.cos(tilt), sinT = Math.sin(tilt);
+    const draw = () => {
+      ctx.clearRect(0, 0, w, h);
+      const cx = w / 2, cy = h / 2, R = Math.min(w, h) * 0.36;
+      ctx.beginPath(); ctx.arc(cx, cy, R * 0.97, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(6,9,16,0.92)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(196,255,54,0.18)'; ctx.lineWidth = 1; ctx.stroke();
+      const cosR = Math.cos(rot), sinR = Math.sin(rot);
+      for (let i = 0; i < count; i++) {
+        const x0 = pts[i * 3], y0 = pts[i * 3 + 1], z0 = pts[i * 3 + 2];
+        const x = x0 * cosR + z0 * sinR;
+        const z1 = -x0 * sinR + z0 * cosR;
+        const y = y0 * cosT - z1 * sinT;
+        const z = y0 * sinT + z1 * cosT;
+        const depth = (z + 1) / 2;
+        ctx.globalAlpha = 0.15 + depth * 0.85;
+        ctx.fillStyle = cols[i];
+        ctx.beginPath();
+        ctx.arc(cx + x * R, cy + y * R, 0.7 + depth * 1.5, 0, Math.PI * 2);
+        ctx.fill();
       }
-
-      col[i * 3] = finalColor.r;
-      col[i * 3 + 1] = finalColor.g;
-      col[i * 3 + 2] = finalColor.b;
-    }
-
-    return { positions: pos, colors: col };
+      ctx.globalAlpha = 1;
+      for (const [scale, alpha, squash, phase] of [[1.32, 0.55, 0.34, 0.5], [1.55, 0.35, 0.42, -0.7]] as const) {
+        ctx.beginPath();
+        ctx.ellipse(cx, cy, R * scale, R * scale * squash, phase, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(196,255,54,${alpha})`; ctx.lineWidth = 1; ctx.stroke();
+        const a = rot * 1.6 + phase * 3;
+        const sx = Math.cos(a) * R * scale, sy = Math.sin(a) * R * scale * squash;
+        ctx.beginPath();
+        ctx.arc(cx + sx * Math.cos(phase) - sy * Math.sin(phase), cy + sx * Math.sin(phase) + sy * Math.cos(phase), 2.4, 0, Math.PI * 2);
+        ctx.fillStyle = '#c4ff36'; ctx.fill();
+      }
+    };
+    const resize = () => {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, isSmall ? 1 : 1.5);
+      w = Math.max(1, Math.round(rect.width)); h = Math.max(1, Math.round(rect.height));
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (reduced) draw();
+    };
+    const frame = (t: number) => {
+      if (!running) return;
+      raf = requestAnimationFrame(frame);
+      if (t - last < 33) return;
+      last = t; rot += 0.006; draw();
+    };
+    const start = () => { if (!running && !reduced && visible && !document.hidden) { running = true; raf = requestAnimationFrame(frame); } };
+    const stop = () => { running = false; cancelAnimationFrame(raf); };
+    const io = new IntersectionObserver((e) => { visible = e[0]?.isIntersecting ?? true; if (visible) start(); else stop(); }, { threshold: 0.02 });
+    io.observe(canvas);
+    const onVis = () => (document.hidden ? stop() : start());
+    document.addEventListener('visibilitychange', onVis);
+    const ro = new ResizeObserver(resize); ro.observe(canvas);
+    resize(); if (reduced) draw(); else start();
+    return () => { stop(); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', onVis); };
   }, []);
-
-  // 2. Equatorial dust particle belt (120 points)
-  const { dustPositions, dustColors } = useMemo(() => {
-    const count = 120;
-    const pos = new Float32Array(count * 3);
-    const col = new Float32Array(count * 3);
-    const colorLime = new THREE.Color('#c4ff36');
-    const colorCyan = new THREE.Color('#94a3b8');
-
-    for (let i = 0; i < count; i++) {
-      const angle = (i / count) * Math.PI * 2;
-      const radius = 2.85 + (Math.random() - 0.5) * 0.2;
-      pos[i * 3] = Math.cos(angle) * radius;
-      pos[i * 3 + 1] = Math.sin(angle) * radius;
-      pos[i * 3 + 2] = (Math.random() - 0.5) * 0.12;
-
-      const c = i % 2 === 0 ? colorLime : colorCyan;
-      col[i * 3] = c.r;
-      col[i * 3 + 1] = c.g;
-      col[i * 3 + 2] = c.b;
-    }
-    return { dustPositions: pos, dustColors: col };
-  }, []);
-
-  // 3. Lightweight Orbital Rings (72 segments)
-  const createRingGeometry = (radius: number, segments = 72) => {
-    const points: THREE.Vector3[] = [];
-    for (let i = 0; i <= segments; i++) {
-      const theta = (i / segments) * Math.PI * 2;
-      points.push(new THREE.Vector3(Math.cos(theta) * radius, Math.sin(theta) * radius, 0));
-    }
-    return new THREE.BufferGeometry().setFromPoints(points);
-  };
-
-  const ringGeo1 = useMemo(() => createRingGeometry(2.85, 72), []);
-  const ringGeo2 = useMemo(() => createRingGeometry(3.35, 72), []);
-
-  // 4. Satellite Node Dots (8 nodes)
-  const nodeDots = useMemo(() => {
-    const dots = [];
-    const count = 8;
-    const colorLime = new THREE.Color('#c4ff36');
-    const colorPurple = new THREE.Color('#c4ff36');
-
-    for (let i = 0; i < count; i++) {
-      const angle = (i / count) * Math.PI * 2;
-      const radius = 3.35;
-      dots.push({
-        position: new THREE.Vector3(Math.cos(angle) * radius, Math.sin(angle) * radius, 0),
-        color: i % 2 === 0 ? colorLime : colorPurple,
-      });
-    }
-    return dots;
-  }, []);
-
-  useFrame((_, delta) => {
-    const dt = Math.min(delta, 0.05);
-    timeRef.current += dt;
-    const t = timeRef.current;
-
-    // Smooth lerp mouse tracking
-    mouseRef.current.x = THREE.MathUtils.lerp(mouseRef.current.x, mouseRef.current.targetX, dt * 4);
-    mouseRef.current.y = THREE.MathUtils.lerp(mouseRef.current.y, mouseRef.current.targetY, dt * 4);
-
-    const width = typeof window !== 'undefined' ? window.innerWidth : 1200;
-    const isMobile = width < 768;
-
-    // Stable anchor position: stays visible and elegant across all pages without hiding
-    const targetX = isMobile ? 0.0 : 2.1;
-    const targetY = isMobile ? -0.4 : 0.05;
-    const targetZ = isMobile ? -1.1 : -0.6;
-    const targetScale = isMobile ? 0.6 : 0.85;
-
-    if (groupRef.current) {
-      groupRef.current.position.x = THREE.MathUtils.lerp(groupRef.current.position.x, targetX, 0.08);
-      groupRef.current.position.y = THREE.MathUtils.lerp(groupRef.current.position.y, targetY + Math.sin(t * 0.5) * 0.05, 0.08);
-      groupRef.current.position.z = THREE.MathUtils.lerp(groupRef.current.position.z, targetZ, 0.08);
-      groupRef.current.scale.setScalar(THREE.MathUtils.lerp(groupRef.current.scale.x, targetScale, 0.08));
-
-      // Gentle interactive tilt + rotation
-      groupRef.current.rotation.y = mouseRef.current.x * 0.35 + t * 0.1;
-      groupRef.current.rotation.x = -mouseRef.current.y * 0.25 + Math.sin(t * 0.2) * 0.1;
-    }
-
-    if (globeRef.current) {
-      globeRef.current.rotation.y += dt * 0.22;
-    }
-    if (coreMeshRef.current) {
-      coreMeshRef.current.rotation.y -= dt * 0.15;
-    }
-    if (ring1Ref.current) {
-      ring1Ref.current.rotation.z += dt * 0.25;
-    }
-    if (ringDustRef.current) {
-      ringDustRef.current.rotation.z += dt * 0.25;
-    }
-    if (ring2Ref.current) {
-      ring2Ref.current.rotation.z -= dt * 0.20;
-    }
-  });
-
   return (
-    <group ref={groupRef} position={[2.1, 0.05, -0.6]}>
-      {/* Dark Spherical Core */}
-      <mesh ref={coreMeshRef}>
-        <sphereGeometry args={[2.12, 24, 24]} />
-        <meshBasicMaterial color="#060910" />
-      </mesh>
-
-      {/* 3D Particle Shell */}
-      <points ref={globeRef}>
-        <bufferGeometry>
-          <bufferAttribute attach="attributes-position" args={[positions, 3]} />
-          <bufferAttribute attach="attributes-color" args={[colors, 3]} />
-        </bufferGeometry>
-        <pointsMaterial
-          size={0.035}
-          vertexColors
-          transparent
-          opacity={0.9}
-          sizeAttenuation
-          blending={THREE.AdditiveBlending}
-        />
-      </points>
-
-      {/* Gyroscopic Ring 1 (Cyber Lime) */}
-      <primitive
-        ref={ring1Ref}
-        object={new THREE.LineLoop(ringGeo1, new THREE.LineBasicMaterial({ color: '#c4ff36', transparent: true, opacity: 0.65 }))}
-        rotation={[Math.PI / 3, Math.PI / 6, 0]}
-      />
-
-      {/* Ring 1 Dust Particle Belt */}
-      <points ref={ringDustRef} rotation={[Math.PI / 3, Math.PI / 6, 0]}>
-        <bufferGeometry>
-          <bufferAttribute attach="attributes-position" args={[dustPositions, 3]} />
-          <bufferAttribute attach="attributes-color" args={[dustColors, 3]} />
-        </bufferGeometry>
-        <pointsMaterial
-          size={0.024}
-          vertexColors
-          transparent
-          opacity={0.8}
-          sizeAttenuation
-          blending={THREE.AdditiveBlending}
-        />
-      </points>
-
-      {/* Gyroscopic Ring 2 (Purple) */}
-      <primitive
-        ref={ring2Ref}
-        object={new THREE.LineLoop(ringGeo2, new THREE.LineBasicMaterial({ color: '#c4ff36', transparent: true, opacity: 0.55 }))}
-        rotation={[-Math.PI / 4, Math.PI / 3, Math.PI / 4]}
-      />
-
-      {/* Satellite Node Dots (8 nodes with 6x6 low poly) */}
-      {nodeDots.map((dot, i) => (
-        <mesh key={i} position={dot.position} scale={0.05}>
-          <sphereGeometry args={[1, 6, 6]} />
-          <meshBasicMaterial color={dot.color} transparent opacity={0.8} />
-        </mesh>
-      ))}
-    </group>
+    <canvas ref={canvasRef} aria-hidden="true"
+      className="absolute pointer-events-none select-none opacity-60 sm:opacity-90 w-[520px] h-[520px] -right-40 top-16 sm:w-[640px] sm:h-[640px] sm:-right-32 lg:w-[760px] lg:h-[760px] lg:right-[-120px] lg:top-1/2 lg:-translate-y-1/2" />
   );
 };
+export default PlanetaryGlobe;
