@@ -40,7 +40,7 @@ export const HomePage: React.FC = () => {
             name: 'Tanmoy Majumder',
             alternateName: ['Tcode-Motion', 'Tanmoy', 'tcodemotion'],
             url: 'https://tanmoy.is-a.dev/',
-            image: 'https://github.com/Tcode-Motion.png',
+            image: 'https://tanmoy.is-a.dev/avatar.png',
             email: 'tcodemotion@gmail.com',
             jobTitle: 'Coder, AI App Builder & Open Source Contributor',
             nationality: { '@type': 'Country', name: 'India' },

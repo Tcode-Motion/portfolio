@@ -54,11 +54,11 @@ export const Footer: React.FC = () => {
           {/* Col 1 — Identity (4 Cols) */}
           <div className="lg:col-span-4 space-y-5">
             <div className="flex items-center gap-3">
-              <div className="relative w-10 h-10 rounded-full border-2 border-[#c4ff36] shadow-[0_0_12px_rgba(196,255,54,0.3)] overflow-hidden shrink-0">
+              <div className="relative w-10 h-10 rounded-full ring-1 ring-white/20 overflow-hidden shrink-0">
                 <img
-                  src="https://github.com/Tcode-Motion.png"
-                  alt="Tanmoy Majumder"
-                  className="w-full h-full object-cover"
+                  src="/avatar.png"
+                  alt="Portrait of Tanmoy Majumder"
+                  className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
                   width={40}
                   height={40}
                 />

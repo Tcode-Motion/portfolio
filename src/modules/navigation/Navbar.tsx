@@ -66,15 +66,16 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           to="/"
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
+          aria-label="Tanmoy Majumder, home"
           className="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-white/[0.08] transition-all group shrink-0"
         >
-          <div className="relative w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_12px_rgba(196,255,54,0.35)] group-hover:scale-105 transition-transform shrink-0">
+          <div className="relative w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="https://github.com/Tcode-Motion.png"
-              alt="Tanmoy Majumder"
-              className="w-full h-full object-cover"
-              width={28}
-              height={28}
+              src="/avatar.png"
+              alt=""
+              className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
+              width={32}
+              height={32}
             />
           </div>
           <div className="flex flex-col">
@@ -166,15 +167,16 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
         <Link
           to="/"
           onClick={() => playClick()}
+          aria-label="Tanmoy Majumder, home"
           className="flex items-center gap-2.5 active:scale-95 transition-transform"
         >
-          <div className="w-7 h-7 rounded-full overflow-hidden border border-[#c4ff36]/60 shadow-[0_0_10px_rgba(196,255,54,0.3)] shrink-0">
+          <div className="w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0">
             <img
-              src="https://github.com/Tcode-Motion.png"
-              alt="Tanmoy Majumder"
-              className="w-full h-full object-cover"
-              width={28}
-              height={28}
+              src="/avatar.png"
+              alt=""
+              className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
+              width={32}
+              height={32}
             />
           </div>
           <div className="flex flex-col">
