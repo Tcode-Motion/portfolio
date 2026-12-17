@@ -1,5 +1,4 @@
-import React, { Suspense, lazy, useEffect, useState } from 'react';
-const PlanetaryGlobe = lazy(() => import('./PlanetaryGlobe'));
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Github, Smartphone, Sparkles, Code2 } from 'lucide-react';
 import { useSound } from '@/core/audio/SoundManager';
@@ -9,13 +8,6 @@ export const HeroModule: React.FC = () => {
   const profile = getProfile();
   const gh = getGithubSnapshot();
   const { playClick, playHover } = useSound();
-  const [showGlobe, setShowGlobe] = useState(false);
-  useEffect(() => {
-    // Load globe only after hero paint / idle, so first paint stays fast (no preloader)
-    const ric = (window as any).requestIdleCallback as ((cb: () => void, o?: object) => number) | undefined;
-    const id = ric ? ric(() => setShowGlobe(true), { timeout: 1200 }) : window.setTimeout(() => setShowGlobe(true), 600);
-    return () => { if (ric && (window as any).cancelIdleCallback) (window as any).cancelIdleCallback(id); else clearTimeout(id as number); };
-  }, []);
 
   const badges = [
     { label: 'Creator of TechScript 2.0', icon: Code2, path: '/techscript' },
@@ -26,7 +18,6 @@ export const HeroModule: React.FC = () => {
 
   return (
     <section id="hero" className="relative min-h-[90vh] flex flex-col justify-center pt-28 pb-16 overflow-hidden">
-      {showGlobe && (<Suspense fallback={null}><PlanetaryGlobe /></Suspense>)}
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16 w-full relative z-10">
         
         {/* Editorial Sub-header Badge */}
