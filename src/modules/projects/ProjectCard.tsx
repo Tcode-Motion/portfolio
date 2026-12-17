@@ -5,8 +5,8 @@ import type { ProjectData } from '@/core/content/types';
 
 const PROJECT_COLORS: Record<string, string> = {
   'techscript': '#c4ff36',
-  'aurora-music': '#e8e4df',
-  'cloudvault': '#888888',
+  'minivibe': '#c4ff36',
+  'betadrive': '#c4ff36',
 };
 
 interface ProjectCardProps {

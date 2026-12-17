@@ -4,7 +4,11 @@
     "title": "Weather Dashboard",
     "tagline": "Clean meteorological dashboard with real-time API telemetry and dynamic forecasts.",
     "category": "Web Application",
-    "techStack": ["TypeScript", "Tailwind CSS", "REST APIs"],
+    "techStack": [
+      "TypeScript",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/weather-dashboard",
     "liveUrl": "https://techscript.is-a.dev/weather-dashboard/"
   },
@@ -13,7 +17,11 @@
     "title": "Computer Part Map",
     "tagline": "Interactive visual map and architectural guide exploring computer hardware components.",
     "category": "Educational / Web",
-    "techStack": ["HTML", "CSS", "JavaScript"],
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/computer-part-map",
     "liveUrl": "https://techscript.is-a.dev/computer-part-map/"
   },
@@ -22,25 +30,35 @@
     "title": "Solar System",
     "tagline": "Interactive 3D astronomical simulation with orbital dynamics and celestial body textures.",
     "category": "3D Graphics / WebGL",
-    "techStack": ["JavaScript", "Three.js", "WebGL"],
+    "techStack": [
+      "JavaScript",
+      "Three.js",
+      "WebGL"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/solar-system",
     "liveUrl": "https://techscript.is-a.dev/solar-system/"
   },
   {
     "id": "minivibe-offline-music-player",
-    "title": "MiniVibe Player",
-    "tagline": "Lightweight, zero-overhead offline audio player for minimal distraction listening.",
-    "category": "Audio Utility",
-    "techStack": ["HTML5 Audio", "JavaScript", "CSS"],
-    "githubUrl": "https://github.com/Tcode-Motion/minivibe-offline-music-player",
-    "liveUrl": "https://techscript.is-a.dev/minivibe-offline-music-player/"
+    "title": "MiniVibe",
+    "tagline": "Offline music player for Android, built with Kotlin.",
+    "category": "Android Application",
+    "techStack": [
+      "Kotlin",
+      "Android"
+    ]
   },
   {
     "id": "lusion-clone",
     "title": "Lusion WebGL Showcase",
     "tagline": "High-craft interactive WebGL & shader motion study inspired by Lusion.",
     "category": "3D Graphics / WebGL",
-    "techStack": ["HTML", "WebGL", "GLSL", "JavaScript"],
+    "techStack": [
+      "HTML",
+      "WebGL",
+      "GLSL",
+      "JavaScript"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/lusion-clone",
     "liveUrl": "https://tcode-motion.github.io/lusion-clone/"
   },
@@ -49,7 +67,12 @@
     "title": "AnimeJS Motion Lab",
     "tagline": "Interactive choreography and timeline animation study built with SVG and JS.",
     "category": "Web / Animation",
-    "techStack": ["HTML", "JavaScript", "SVG", "Animation"],
+    "techStack": [
+      "HTML",
+      "JavaScript",
+      "SVG",
+      "Animation"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/animejs-clone",
     "liveUrl": "https://tcode-motion.github.io/animejs-clone/"
   },
@@ -58,7 +81,11 @@
     "title": "ZephPull",
     "tagline": "High-speed Rust synchronization and pull utility for fast local and remote workflows.",
     "category": "Systems / Rust",
-    "techStack": ["Rust", "CLI", "Async I/O"],
+    "techStack": [
+      "Rust",
+      "CLI",
+      "Async I/O"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/ZephPull"
   },
   {
@@ -66,15 +93,23 @@
     "title": "KinotiX for Windows",
     "tagline": "Native Rust desktop port of the KinotiX live & interactive wallpaper engine for Windows.",
     "category": "Desktop / Rust",
-    "techStack": ["Rust", "Windows", "GPU Shaders"],
+    "techStack": [
+      "Rust",
+      "Windows",
+      "GPU Shaders"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/kinotix-for-windows"
   },
   {
     "id": "aegis",
     "title": "A.E.G.I.S.",
-    "tagline": "Adaptive Executive General Intelligence System — autonomous multi-agent Python architecture.",
+    "tagline": "Adaptive Executive General Intelligence System, autonomous multi-agent Python architecture.",
     "category": "AI / Systems",
-    "techStack": ["Python", "AI Agents", "Automation"],
+    "techStack": [
+      "Python",
+      "AI Agents",
+      "Automation"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/A.E.G.I.S"
   },
   {
@@ -82,7 +117,11 @@
     "title": "TriveniOS",
     "tagline": "Experimental modular operating environment and automation system built in Python.",
     "category": "Systems / Python",
-    "techStack": ["Python", "OS Shell", "Automation"],
+    "techStack": [
+      "Python",
+      "OS Shell",
+      "Automation"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/TriveniOS"
   },
   {
@@ -90,7 +129,11 @@
     "title": "VoiceForge",
     "tagline": "Local Python voice synthesis and audio processing toolkit.",
     "category": "AI / Audio",
-    "techStack": ["Python", "TTS", "Audio DSP"],
+    "techStack": [
+      "Python",
+      "TTS",
+      "Audio DSP"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/VoiceForge"
   },
   {
@@ -98,7 +141,11 @@
     "title": "GhostNet",
     "tagline": "Android Kotlin network diagnostics and privacy-oriented connectivity utility.",
     "category": "Mobile / Android",
-    "techStack": ["Kotlin", "Android", "Networking"],
+    "techStack": [
+      "Kotlin",
+      "Android",
+      "Networking"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/GhostNet"
   },
   {
@@ -106,7 +153,11 @@
     "title": "QRNexus",
     "tagline": "Fast offline QR code scanner and generator for Android built with Kotlin.",
     "category": "Mobile / Android",
-    "techStack": ["Kotlin", "Android", "CameraX"],
+    "techStack": [
+      "Kotlin",
+      "Android",
+      "CameraX"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/QRNexus"
   },
   {
@@ -114,7 +165,11 @@
     "title": "SynthZero AI",
     "tagline": "Browser-based AI watermark removal and image restoration utility.",
     "category": "AI / Web",
-    "techStack": ["JavaScript", "Canvas API", "Image Processing"],
+    "techStack": [
+      "JavaScript",
+      "Canvas API",
+      "Image Processing"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/SynthZero-AI"
   },
   {
@@ -122,7 +177,11 @@
     "title": "ReadmeRocket",
     "tagline": "Automated repository documentation and README generator in Python.",
     "category": "Developer Tool",
-    "techStack": ["Python", "CLI", "Markdown"],
+    "techStack": [
+      "Python",
+      "CLI",
+      "Markdown"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/ReadmeRocket"
   },
   {
@@ -130,7 +189,11 @@
     "title": "SilenceCut",
     "tagline": "Fast automated dead-air and silence trimmer for video and audio workflows.",
     "category": "Media Tool",
-    "techStack": ["Python", "FFmpeg", "Audio Analysis"],
+    "techStack": [
+      "Python",
+      "FFmpeg",
+      "Audio Analysis"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/SilenceCut"
   },
   {
@@ -138,7 +201,11 @@
     "title": "LeadForge",
     "tagline": "Python-powered outreach and structured lead-intelligence pipeline.",
     "category": "Automation",
-    "techStack": ["Python", "Data Pipeline", "CLI"],
+    "techStack": [
+      "Python",
+      "Data Pipeline",
+      "CLI"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/leadforge"
   },
   {
@@ -146,15 +213,23 @@
     "title": "HabitZero",
     "tagline": "Minimalist habit-tracking web application built with TypeScript.",
     "category": "Web Application",
-    "techStack": ["TypeScript", "React", "Tailwind CSS"],
+    "techStack": [
+      "TypeScript",
+      "React",
+      "Tailwind CSS"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/habitzero"
   },
   {
     "id": "ar-keyboard",
     "title": "AR Keyboard",
-    "tagline": "Augmented reality virtual keyboard using computer vision hand tracking — type in the air.",
+    "tagline": "Augmented reality virtual keyboard using computer vision hand tracking, type in the air.",
     "category": "Computer Vision / AR",
-    "techStack": ["Python", "OpenCV", "MediaPipe"],
+    "techStack": [
+      "Python",
+      "OpenCV",
+      "MediaPipe"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/AR-Keyboard"
   }
 ]

@@ -59,7 +59,7 @@ export const MobileMenu: React.FC<{
               <Link
                 to="/"
                 onClick={onClose}
-                className="flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-[#c4ff36]/20 to-[#06b6d4]/10 border border-[#c4ff36]/40 active:scale-[0.98] transition-transform"
+                className="flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-[#c4ff36]/20 to-[#94a3b8]/10 border border-[#c4ff36]/40 active:scale-[0.98] transition-transform"
               >
                 <div className="flex items-center gap-3">
                   <div className="p-2 rounded-xl bg-[#c4ff36] text-[#07090e]">
@@ -70,7 +70,7 @@ export const MobileMenu: React.FC<{
                       Return to Homepage
                     </span>
                     <span className="font-code text-xs text-[#94a3b8]">
-                      Overview, flagships & bio
+                      Overview, projects & bio
                     </span>
                   </div>
                 </div>
@@ -101,10 +101,10 @@ export const MobileMenu: React.FC<{
                 <Link
                   to="/resume"
                   onClick={onClose}
-                  className="group flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-white/5 text-lg font-display font-bold text-[#38bdf8] hover:text-white transition-colors border-b border-white/5"
+                  className="group flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-white/5 text-lg font-display font-bold text-[#e2e8f0] hover:text-white transition-colors border-b border-white/5"
                 >
                   <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#38bdf8]" />
+                    <Sparkles className="w-4 h-4 text-[#e2e8f0]" />
                     <span>Curriculum Vitae / Resume</span>
                   </div>
                   <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-white transition-all" />

@@ -26,12 +26,12 @@ export const AppSlugPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title={`${app.name} — App by Tanmoy Majumder`}
-        description={`${app.tagline} — Developed by Tanmoy Majumder. ${app.summary.slice(0, 150)}...`}
+        title={`${app.name} | Tanmoy Majumder`}
+        description={`${app.name}: ${app.tagline}. Developed by Tanmoy Majumder.`}
         slug={`apps/${app.id}`}
         breadcrumbs={[
-          { name: 'Apps', item: 'https://tanmoy.is-a.dev/apps' },
-          { name: app.name, item: `https://tanmoy.is-a.dev/apps/${app.id}` },
+          { name: 'Apps', item: 'https://tanmoy.is-a.dev/apps/' },
+          { name: app.name, item: `https://tanmoy.is-a.dev/apps/${app.id}/` },
         ]}
         jsonLd={[
           {
@@ -44,7 +44,7 @@ export const AppSlugPage: React.FC = () => {
             description: app.summary,
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             creator: { '@id': 'https://tanmoy.is-a.dev/#person' },
-            url: `https://tanmoy.is-a.dev/apps/${app.id}`,
+            url: `https://tanmoy.is-a.dev/apps/${app.id}/`,
             downloadUrl: app.downloadUrl || app.microsoftStoreUrl || app.playStoreUrl || undefined,
             keywords: app.techStack,
           }
@@ -70,13 +70,13 @@ export const AppSlugPage: React.FC = () => {
             <span>All Apps</span>
           </Link>
           <span className="text-white/20">/</span>
-          <span className="text-[#06b6d4]">{app.name}</span>
+          <span className="text-[#94a3b8]">{app.name}</span>
         </nav>
 
         {/* Product Hero */}
         <header className="space-y-6 pb-8 border-b border-white/10">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="text-xs font-code text-[#06b6d4] bg-[#06b6d4]/10 px-3 py-1 rounded-full border border-[#06b6d4]/20">
+            <span className="text-xs font-code text-[#94a3b8] bg-[#94a3b8]/10 px-3 py-1 rounded-full border border-[#94a3b8]/20">
               {app.category}
             </span>
             <span
@@ -116,7 +116,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.playStoreUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.4)] transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
               >
                 <Play className="w-4 h-4 fill-current" />
                 <span>Open in Google Play Store</span>
@@ -128,7 +128,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.microsoftStoreUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.4)] transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
               >
                 <Download className="w-4 h-4" />
                 <span>Open in Microsoft Store</span>
@@ -219,7 +219,7 @@ export const AppSlugPage: React.FC = () => {
         {app.architecture && (
           <section className="space-y-4">
             <h2 className="font-display font-bold text-2xl text-white flex items-center gap-2">
-              <Cpu className="w-5 h-5 text-[#06b6d4]" />
+              <Cpu className="w-5 h-5 text-[#94a3b8]" />
               <span>Technical Data Flow &amp; Pipeline</span>
             </h2>
             <div className="p-6 rounded-2xl border border-white/10 bg-[#080d1a] font-code text-xs sm:text-sm text-[#c4ff36] leading-relaxed overflow-x-auto">

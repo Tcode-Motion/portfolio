@@ -40,8 +40,8 @@ export const Footer: React.FC = () => {
     if (p.includes('play')) return <Smartphone className="w-4 h-4 text-[#10b981]" />;
     if (p.includes('instagram')) return <Instagram className="w-4 h-4 text-[#e1306c]" />;
     if (p.includes('youtube')) return <Youtube className="w-4 h-4 text-[#ef4444]" />;
-    if (p.includes('twitter') || p.includes('x')) return <Twitter className="w-4 h-4 text-[#38bdf8]" />;
-    if (p.includes('about')) return <User className="w-4 h-4 text-[#a855f7]" />;
+    if (p.includes('twitter') || p.includes('x')) return <Twitter className="w-4 h-4 text-[#e2e8f0]" />;
+    if (p.includes('about')) return <User className="w-4 h-4 text-[#c4ff36]" />;
     return <ExternalLink className="w-4 h-4 text-[#c4ff36]" />;
   };
 
@@ -51,7 +51,7 @@ export const Footer: React.FC = () => {
         {/* Top 4-Column Layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 border-b border-white/10">
           
-          {/* Col 1 — Identity (4 Cols) */}
+          {/* Col 1, Identity (4 Cols) */}
           <div className="lg:col-span-4 space-y-5">
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10 rounded-full ring-1 ring-white/20 overflow-hidden shrink-0">
@@ -88,7 +88,7 @@ export const Footer: React.FC = () => {
             </button>
           </div>
 
-          {/* Col 2 — Knowledge Hub Routes (2 Cols) */}
+          {/* Col 2, Knowledge Hub Routes (2 Cols) */}
           <div className="lg:col-span-2 space-y-4">
             <h4 className="font-code text-xs text-[#c4ff36] tracking-wider uppercase font-semibold">
               Knowledge Hub
@@ -109,10 +109,10 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Col 3 — Flagship Works (3 Cols - Spacious, NO truncation) */}
+          {/* Col 3, Featured Works (3 Cols - Spacious, NO truncation) */}
           <div className="lg:col-span-3 space-y-4">
             <h4 className="font-code text-xs text-[#c4ff36] tracking-wider uppercase font-semibold">
-              Flagship Products
+              Products
             </h4>
             <ul className="space-y-2 text-xs sm:text-sm">
               {HIGHLIGHTED_PRODUCTS.map((prod) => (
@@ -135,7 +135,7 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Col 4 — Verified Profiles (3 Cols) */}
+          {/* Col 4, Verified Profiles (3 Cols) */}
           <div className="lg:col-span-3 space-y-4">
             <h4 className="font-code text-xs text-[#c4ff36] tracking-wider uppercase font-semibold">
               Verified Profiles

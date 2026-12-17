@@ -20,20 +20,6 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
           { name: 'Layer 3: Bytecode Engine & Stack VM', desc: 'Stack-based virtual machine executing bytecode instructions & standard library.' },
           { name: 'Layer 4: Future LLVM & LSP Backend', desc: 'Planned LLVM IR emitter, JIT compilation, and Language Server Protocol.' },
         ];
-      case 'cloudvault':
-        return [
-          { name: 'Layer 1: UI Viewport (Jetpack Compose)', desc: 'Modern reactive Material 3 user interface built with Kotlin Coroutines.' },
-          { name: 'Layer 2: Architecture & State Layer', desc: 'MVVM architecture with Hilt dependency injection & Room local database.' },
-          { name: 'Layer 3: TDLib Engine Abstraction', desc: 'Telegram Database Library C++ binding for cloud file streaming & chunking.' },
-          { name: 'Layer 4: Storage Infrastructure', desc: 'Infinite encrypted cloud storage backed by Telegram server nodes.' },
-        ];
-      case 'aurora-music':
-        return [
-          { name: 'Layer 1: User Interface (Flutter & Material 3)', desc: 'Smooth 60fps responsive UI with reactive state management.' },
-          { name: 'Layer 2: Media Indexing Engine', desc: 'High-speed local Android media library scanner & metadata parser.' },
-          { name: 'Layer 3: Playback Architecture', desc: 'Low-latency background audio service with notification controls.' },
-          { name: 'Layer 4: Audio Processing DSP', desc: 'Equalizer pipeline & spatial audio processing abstraction.' },
-        ];
       default:
         return [
           { name: 'Layer 1: Client Application UI', desc: 'Modern user interface with responsive state rendering.' },
@@ -65,14 +51,14 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
           {/* Top Bar */}
           <div className="flex items-center justify-between border-b border-border-subtle pb-4">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 rounded-xl bg-accent-indigo/10 text-accent-indigo border border-accent-indigo/30">
+              <div className="p-2.5 rounded-xl bg-accent-lime/10 text-accent-lime border border-accent-lime/30">
                 <Layers className="w-5 h-5" />
               </div>
               <div>
                 <h3 className="font-display font-bold text-xl text-content-primary">
-                  {project.title} — Architectural Explode View
+                  {project.title}, Architectural Explode View
                 </h3>
-                <span className="font-code text-xs text-accent-cyan">{project.category}</span>
+                <span className="font-code text-xs text-accent-lime">{project.category}</span>
               </div>
             </div>
 
@@ -88,11 +74,11 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
           {/* Problem & Solution Summary */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-body">
             <div className="p-4 rounded-xl bg-surface-base border border-border-subtle space-y-1">
-              <span className="font-code text-accent-purple font-semibold">Engineering Challenge:</span>
+              <span className="font-code text-accent-lime font-semibold">Engineering Challenge:</span>
               <p className="text-content-secondary">{project.problem}</p>
             </div>
             <div className="p-4 rounded-xl bg-surface-base border border-border-subtle space-y-1">
-              <span className="font-code text-accent-cyan font-semibold">Architectural Solution:</span>
+              <span className="font-code text-accent-lime font-semibold">Architectural Solution:</span>
               <p className="text-content-secondary">{project.solution}</p>
             </div>
           </div>
@@ -106,9 +92,9 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
               {layers.map((layer, idx) => (
                 <div
                   key={idx}
-                  className="p-4 rounded-xl bg-surface-base border border-border-subtle flex items-start gap-4 hover:border-accent-indigo/50 transition-all hover:translate-x-1"
+                  className="p-4 rounded-xl bg-surface-base border border-border-subtle flex items-start gap-4 hover:border-accent-lime/50 transition-all hover:translate-x-1"
                 >
-                  <div className="p-2 rounded-lg bg-surface-raised font-code text-xs text-accent-cyan border border-border-subtle">
+                  <div className="p-2 rounded-lg bg-surface-raised font-code text-xs text-accent-lime border border-border-subtle">
                     0{idx + 1}
                   </div>
                   <div>
@@ -126,7 +112,7 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
               {project.techStack.map((tech) => (
                 <span
                   key={tech}
-                  className="px-2.5 py-1 rounded-md bg-surface-base border border-border-subtle font-code text-[11px] text-accent-cyan"
+                  className="px-2.5 py-1 rounded-md bg-surface-base border border-border-subtle font-code text-[11px] text-accent-lime"
                 >
                   {tech}
                 </span>
@@ -137,7 +123,7 @@ export const ExplodedArchitectureModal: React.FC<ModalProps> = ({ project, onClo
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-accent-indigo text-white font-body font-semibold text-xs hover:bg-indigo-600 transition-colors"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-accent-lime text-[#07090e] font-body font-semibold text-xs hover:opacity-90 transition-colors"
             >
               <Github className="w-4 h-4" />
               <span>View Repository</span>

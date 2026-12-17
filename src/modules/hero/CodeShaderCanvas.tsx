@@ -62,7 +62,7 @@ export const CodeShaderCanvas: React.FC = () => {
 
         // Draw character code node
         ctx.font = '10px "JetBrains Mono", monospace';
-        ctx.fillStyle = `rgba(99, 102, 241, ${p1.opacity * 0.6})`;
+        ctx.fillStyle = `rgba(196,255,54, ${p1.opacity * 0.6})`;
         ctx.fillText(p1.char, p1.x, p1.y);
 
         // Distance check to mouse for interactive heat effect
@@ -74,7 +74,7 @@ export const CodeShaderCanvas: React.FC = () => {
           ctx.beginPath();
           ctx.moveTo(p1.x, p1.y);
           ctx.lineTo(mouseX, mouseY);
-          ctx.strokeStyle = `rgba(6, 182, 212, ${1 - dist / 120})`;
+          ctx.strokeStyle = `rgba(148,163,184, ${1 - dist / 120})`;
           ctx.lineWidth = 0.6;
           ctx.stroke();
         }
@@ -97,7 +97,7 @@ export const CodeShaderCanvas: React.FC = () => {
       {allowComplexAnimations ? (
         <canvas ref={canvasRef} className="w-full h-full" />
       ) : (
-        <div className="w-full h-full bg-gradient-to-tr from-accent-indigo/10 via-accent-purple/5 to-transparent" />
+        <div className="w-full h-full bg-gradient-to-tr from-accent-lime/10 via-accent-lime/5 to-transparent" />
       )}
     </div>
   );

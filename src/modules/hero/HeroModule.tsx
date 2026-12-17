@@ -21,7 +21,7 @@ export const HeroModule: React.FC = () => {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16 w-full relative z-10">
         
         {/* Editorial Sub-header Badge */}
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#c4ff36]/10 border border-[#c4ff36]/25 mb-8">
+        <div className="inline-flex items-center gap-2 font-code text-xs text-accent-lime mb-8">
           <span className="w-2 h-2 rounded-full bg-[#c4ff36] animate-pulse" />
           <span className="font-code text-xs text-[#c4ff36] font-semibold tracking-wider uppercase">
             Official Developer Portfolio &amp; Knowledge Base
@@ -50,14 +50,14 @@ export const HeroModule: React.FC = () => {
 
             <h1 className="font-display font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] tracking-[-0.035em] text-white leading-[1.05]">
               Coder, AI App Builder <br className="hidden sm:inline" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c4ff36] via-[#38bdf8] to-[#a855f7]">
+              <span className="text-[#c4ff36]">
                 &amp; Systems Creator.
               </span>
             </h1>
           </div>
 
           <p className="font-body text-base sm:text-xl text-[#94a3b8] max-w-2xl leading-relaxed">
-            I engineer programming languages, native Android applications, and technical developer software from scratch. Creator of <strong className="text-white font-semibold">TechScript</strong> in Rust and publisher of <strong className="text-white font-semibold">KinotiX</strong> on Google Play.
+            I engineer programming languages, native Android applications, and technical developer software. Creator of <strong className="text-white font-semibold">TechScript</strong> in Rust and publisher of <strong className="text-white font-semibold">KinotiX</strong> on Google Play.
           </p>
 
           {/* Primary Action Row */}
@@ -66,7 +66,7 @@ export const HeroModule: React.FC = () => {
               to="/projects"
               onClick={() => playClick()}
               onMouseEnter={() => playHover()}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-sm hover:shadow-[0_0_25px_rgba(196,255,54,0.4)] transition-all active:scale-95 shadow-md"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-sm hover:shadow-md transition-all active:scale-95 shadow-md"
             >
               <span>Explore Projects</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -78,7 +78,7 @@ export const HeroModule: React.FC = () => {
               onMouseEnter={() => playHover()}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/15 bg-[#0d1627]/60 text-white font-display font-semibold text-sm hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all backdrop-blur-md active:scale-95 shadow-sm"
             >
-              <Smartphone className="w-4 h-4 text-[#06b6d4]" />
+              <Smartphone className="w-4 h-4 text-[#c4ff36]" />
               <span>Android Applications</span>
             </Link>
 

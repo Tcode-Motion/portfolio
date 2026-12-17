@@ -47,13 +47,6 @@ export const GlobalPlanetaryCanvas: React.FC = () => {
         <PlanetaryGlobe />
       </Canvas>
 
-      {/* Atmospheric Ambient Glow behind Planet (pure hardware CSS radial gradient, 0% blur overhead) */}
-      <div
-        className="absolute top-1/4 right-6 w-[450px] h-[450px] rounded-full pointer-events-none opacity-20"
-        style={{
-          background: 'radial-gradient(circle, rgba(99,102,241,0.25) 0%, rgba(139,92,246,0.1) 40%, transparent 70%)',
-        }}
-      />
     </div>
   );
 };

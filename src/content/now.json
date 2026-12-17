@@ -1,16 +1,16 @@
 {
   "lastUpdated": "2026-12-17",
   "location": "West Bengal, India",
-  "currentFocus": "DeskMac Pro (Rust Windows 11 desktop environment), TechScript 2.0 compiler, LynqDrop, and Satvora AI.",
+  "currentFocus": "DockDeck on the Microsoft Store, TechScript 2.0 compiler, LynqDrop, and Satvora AI.",
   "sections": [
     {
       "category": "Currently Building",
       "items": [
         {
-          "title": "DeskMac Pro \u2014 macOS Sequoia Environment for Windows 11",
-          "description": "Engineering a native Rust-powered macOS-style dock, window shell, and desktop experience for Windows 11, currently in Microsoft Partner Center submission.",
+          "title": "DockDeck, live on the Microsoft Store",
+          "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. A DockDeck Pro lifetime unlock is prepared and will roll out in an upcoming update; it is not available yet.",
           "link": "/projects/deskmac/",
-          "status": "Microsoft Store Submission"
+          "status": "Live on Microsoft Store"
         },
         {
           "title": "TechScript 2.0 Toolchain & Compiler Pipeline",
@@ -19,7 +19,7 @@
           "status": "In Active Development"
         },
         {
-          "title": "Satvora AI \u2014 Live on Google Play & satvora.me",
+          "title": "Satvora AI, Live on Google Play & satvora.me",
           "description": "Published AI nutrition companion and multimodal food photo scanner supporting 14 Indian languages with offline-first Room storage.",
           "link": "/apps/satvora-ai/",
           "status": "Live on Google Play"
@@ -47,10 +47,10 @@
       "category": "Currently Experimenting With",
       "items": [
         {
-          "title": "On-Device Neural Inference (ONNX + Rust FFI)",
-          "description": "Benchmarking zero-copy memory pipelines between Dart/Flutter and native Rust libraries running quantized ONNX models without cloud dependencies.",
+          "title": "NeoSketch private experiment",
+          "description": "A private Kotlin and C++ photo editing experiment. Not released, and the source is not public.",
           "link": "/projects/neosketch/",
-          "status": "Research & Prototyping"
+          "status": "Private experiment"
         },
         {
           "title": "Multi-Threaded Android Media Pipeline in Kotlin",
@@ -65,18 +65,18 @@
       "items": [
         {
           "title": "DockDeck on the Microsoft Store",
-          "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. An optional DockDeck Pro lifetime unlock is available inside the same app for $10.99, or Rs. 499 in India.",
+          "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. A DockDeck Pro lifetime unlock is prepared and will roll out in an upcoming update; it is not available yet.",
           "date": "2026"
         },
         {
           "title": "KinotiX Google Play Store Deployment",
           "description": "Completed closed testing gate requirements and launched KinotiX to the public Google Play Store catalog.",
-          "date": "2025"
+          "date": "2026"
         },
         {
           "title": "TechScript 2.0 Language Architecture Specification",
           "description": "Completed the 2.0 language rewrite featuring keyword-delimited block structure, custom lexer, parser, and stack-based bytecode VM.",
-          "date": "2025"
+          "date": "2026"
         }
       ]
     }

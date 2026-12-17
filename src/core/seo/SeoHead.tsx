@@ -11,7 +11,7 @@ interface SeoHeadProps {
   ogImage?: string;
   ogType?: 'website' | 'article' | 'profile';
   /**
-   * Page-specific JSON-LD schemas. Do NOT pass Person or WebSite here —
+   * Page-specific JSON-LD schemas. Do NOT pass Person or WebSite here , 
    * those are already in the static index.html and will be read by all crawlers
    * without JavaScript. Only pass rich-result-eligible schemas:
    * FAQPage, SoftwareSourceCode, BreadcrumbList, CollectionPage, etc.
@@ -49,7 +49,7 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
     const canonicalUrl = `${BASE_URL}${cleanSlug ? `/${cleanSlug}/` : '/'}`;
     // For the homepage the title prop already includes the full brand string.
     // For inner pages (slug present) append " | Tanmoy Majumder" as a concise suffix.
-    const fullTitle = cleanSlug ? `${title} | ${SITE_NAME}` : title;
+    const fullTitle = cleanSlug && !title.includes(SITE_NAME) ? `${title} | ${SITE_NAME}` : title;
 
     // ── 1. Title
     document.title = fullTitle;
@@ -73,7 +73,7 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
     setMeta('meta[property="og:image"]',       'content', ogImage);
     setMeta('meta[property="og:image:width"]', 'content', '1200');
     setMeta('meta[property="og:image:height"]','content', '630');
-    setMeta('meta[property="og:image:alt"]',   'content', `${title} — Tanmoy Majumder`);
+    setMeta('meta[property="og:image:alt"]',   'content', title);
     setMeta('meta[property="og:site_name"]',   'content', SITE_NAME);
     setMeta('meta[property="og:locale"]',      'content', 'en_US');
 
@@ -82,7 +82,7 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
     setMeta('meta[name="twitter:title"]',       'content', fullTitle);
     setMeta('meta[name="twitter:description"]', 'content', description);
     setMeta('meta[name="twitter:image"]',       'content', ogImage);
-    setMeta('meta[name="twitter:image:alt"]',   'content', `${title} — Tanmoy Majumder`);
+    setMeta('meta[name="twitter:image:alt"]',   'content', title);
     setMeta('meta[name="twitter:site"]',        'content', '@Tcodemotion');
     setMeta('meta[name="twitter:creator"]',     'content', '@Tcodemotion');
 
@@ -102,7 +102,7 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: BASE_URL },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           ...breadcrumbs.map((b, i) => ({
             '@type': 'ListItem',
             position: i + 2,

@@ -31,67 +31,17 @@ const GITHUB_USER = 'Tcode-Motion';
 const CACHE_TTL = 5 * 60 * 1000; // 5 minutes
 
 const FALLBACK_PROFILE: GithubProfile = {
-  public_repos: 15,
+  public_repos: 29,
   followers: 18,
   following: 12,
   created_at: '2021-03-24T00:00:00Z',
 };
 
 const FALLBACK_REPOS: GithubRepo[] = [
-  {
-    name: 'techscript',
-    description: 'A lightweight, statically-typed compiled language with a custom AST, VM compiler, and WASM playground.',
-    stargazers_count: 42,
-    forks_count: 12,
-    language: 'Rust',
-    html_url: 'https://github.com/Tcode-Motion/techscript',
-    topics: ['compiler', 'vm', 'programming-language', 'ast', 'wasm', 'rust'],
-  },
-  {
-    name: 'NovOS',
-    description: 'A web-based interactive desktop environment built with Three.js, React, and CSS Glassmorphism.',
-    stargazers_count: 38,
-    forks_count: 8,
-    language: 'TypeScript',
-    html_url: 'https://github.com/Tcode-Motion/NovOS',
-    topics: ['desktop-environment', 'threejs', 'react', 'glassmorphism', 'webgl'],
-  },
-  {
-    name: 'Aurora-OS.js',
-    description: 'A custom audio synthesis engine and visual canvas playground built with pure JavaScript.',
-    stargazers_count: 22,
-    forks_count: 5,
-    language: 'JavaScript',
-    html_url: 'https://github.com/Tcode-Motion/Aurora-OS.js',
-    topics: ['audio-synthesis', 'canvas', 'javascript', 'visualizer'],
-  },
-  {
-    name: 'os-wallpapers',
-    description: 'A collection of premium minimalist 4K wallpapers created for custom operating system desktops.',
-    stargazers_count: 12,
-    forks_count: 2,
-    language: 'JavaScript',
-    html_url: 'https://github.com/Tcode-Motion/os-wallpapers',
-    topics: ['wallpapers', 'minimalist', 'javascript'],
-  },
-  {
-    name: 'arc-reactor-3d',
-    description: 'A real-time interactive 3D WebGL render of the Iron Man Arc Reactor using Three.js.',
-    stargazers_count: 8,
-    forks_count: 1,
-    language: 'JavaScript',
-    html_url: 'https://github.com/Tcode-Motion/arc-reactor-3d',
-    topics: ['threejs', 'webgl', '3d', 'arc-reactor'],
-  },
-  {
-    name: 'Vortyx',
-    description: 'An experimental high-performance astrodynamics simulation engine written in Rust.',
-    stargazers_count: 6,
-    forks_count: 1,
-    language: 'Rust',
-    html_url: 'https://github.com/Tcode-Motion/Vortyx',
-    topics: ['simulation-engine', 'astrodynamics', 'rust'],
-  },
+  { name: 'techscript', description: 'Programming language with a Rust compiler core, bytecode VM and CLI.', stargazers_count: 8, forks_count: 0, language: 'Rust', html_url: 'https://github.com/Tcode-Motion/techscript', topics: ['compiler', 'rust'] },
+  { name: 'NovOS', description: 'Web-based desktop environment in React and TypeScript.', stargazers_count: 8, forks_count: 0, language: 'TypeScript', html_url: 'https://github.com/Tcode-Motion/NovOS', topics: ['react', 'typescript'] },
+  { name: 'os-wallpapers', description: 'Minimalist wallpaper collection for operating system desktops.', stargazers_count: 9, forks_count: 0, language: null, html_url: 'https://github.com/Tcode-Motion/os-wallpapers', topics: ['wallpapers'] },
+  { name: 'kinotix', description: 'Android live wallpaper engine, published on Google Play.', stargazers_count: 4, forks_count: 0, language: 'Kotlin', html_url: 'https://github.com/Tcode-Motion/kinotix', topics: ['android', 'kotlin'] },
 ];
 
 let cached: { data: GithubStats; ts: number } | null = null;

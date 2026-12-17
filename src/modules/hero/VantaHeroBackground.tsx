@@ -63,7 +63,7 @@ export const VantaHeroBackground: React.FC<VantaHeroBackgroundProps> = ({ scroll
 
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-0 bg-[#050505]">
-      {/* Vanta BIRDS Container — Right 55% with smooth left fade */}
+      {/* Vanta BIRDS Container, Right 55% with smooth left fade */}
       <div
         className="absolute top-0 right-0 w-[60%] h-full"
         style={{

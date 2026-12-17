@@ -132,7 +132,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => playClick()}
-                  className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full text-black transition-all shadow-[0_0_20px_rgba(196,255,54,0.2)]"
+                  className="flex items-center gap-2 px-5 py-2.5 text-xs font-code font-bold rounded-full text-black transition-all shadow-sm"
                   style={{ background: color }}
                 >
                   Live Demo
@@ -313,7 +313,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                                 isDone
                                   ? 'bg-[#c4ff36] border-[#c4ff36] text-black shadow-[0_0_10px_#c4ff36]'
                                   : isInProgress
-                                  ? 'bg-[#38bdf8]/20 border-[#38bdf8] text-[#38bdf8] shadow-[0_0_10px_#38bdf8]'
+                                  ? 'bg-[#e2e8f0]/20 border-[#e2e8f0] text-[#e2e8f0] shadow-[0_0_10px_#e2e8f0]'
                                   : 'bg-[#0a0f1d] border-white/20 text-[#94a3b8]'
                               }`}
                             >
@@ -322,7 +322,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                                   <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                                 </svg>
                               ) : isInProgress ? (
-                                <span className="w-1.5 h-1.5 rounded-full bg-[#38bdf8] animate-pulse" />
+                                <span className="w-1.5 h-1.5 rounded-full bg-[#e2e8f0] animate-pulse" />
                               ) : (
                                 <span className="w-1 h-1 rounded-full bg-white/30" />
                               )}
@@ -341,7 +341,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                                   isDone
                                     ? 'border-[#c4ff36]/40 text-[#c4ff36] bg-[#c4ff36]/10'
                                     : isInProgress
-                                    ? 'border-[#38bdf8]/40 text-[#38bdf8] bg-[#38bdf8]/10'
+                                    ? 'border-[#e2e8f0]/40 text-[#e2e8f0] bg-[#e2e8f0]/10'
                                     : 'border-white/10 text-[#94a3b8] bg-white/5'
                                 }`}
                               >

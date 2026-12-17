@@ -7,14 +7,14 @@ import { Github, ArrowUpRight, Search, ExternalLink, Code2, Terminal, Sparkles, 
 
 const CATEGORY_COLORS: Record<string, string> = {
   'techscript': '#c4ff36',
-  'satvora-ai': '#10b981',
-  'kinotix': '#f43f5e',
-  'novos': '#38bdf8',
-  'neosketch': '#00b4ab',
-  'vortyx': '#f59e0b',
-  'arc-reactor-3d': '#00f2fe',
-  'aurora-os': '#a855f7',
-  'os-wallpapers': '#ec4899',
+  'satvora-ai': '#c4ff36',
+  'kinotix': '#c4ff36',
+  'novos': '#c4ff36',
+  'neosketch': '#94a3b8',
+  'vortyx': '#c4ff36',
+  'arc-reactor-3d': '#94a3b8',
+  'os-wallpapers': '#94a3b8',
+  'deskmac': '#c4ff36',
 };
 
 export const ProjectsPage: React.FC = () => {
@@ -78,10 +78,10 @@ export const ProjectsPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Open Source Projects & Case Studies by Tanmoy Majumder (Tcode-Motion)"
+        title="Projects | Tanmoy Majumder"
         description="Comprehensive project knowledge base and case studies by Tanmoy Majumder. Featuring TechScript (Rust compiler), Satvora AI, KinotiX 4K live wallpaper on Google Play, NovOS web operating system, and open source repositories."
         slug="projects"
-        breadcrumbs={[{ name: 'Projects', item: 'https://tanmoy.is-a.dev/projects' }]}
+        breadcrumbs={[{ name: 'Projects', item: 'https://tanmoy.is-a.dev/projects/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
@@ -89,13 +89,13 @@ export const ProjectsPage: React.FC = () => {
             '@id': 'https://tanmoy.is-a.dev/projects#collection',
             name: 'Open Source Projects by Tanmoy Majumder',
             description: 'Engineering case studies and repositories built by Tanmoy Majumder (Tcode-Motion).',
-            url: 'https://tanmoy.is-a.dev/projects',
+            url: 'https://tanmoy.is-a.dev/projects/',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             hasPart: showcaseProjects.map((p) => ({
               '@type': 'SoftwareSourceCode',
               name: p.title,
               description: p.tagline,
-              url: `https://tanmoy.is-a.dev/projects/${p.id}`,
+              url: `https://tanmoy.is-a.dev/projects/${p.id}/`,
               codeRepository: p.githubUrl || undefined,
               programmingLanguage: p.techStack.join(', '),
               author: { '@id': 'https://tanmoy.is-a.dev/#person' },
@@ -124,7 +124,7 @@ export const ProjectsPage: React.FC = () => {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-indigo/10 border border-accent-indigo/20 font-code text-xs text-accent-indigo"
+            className="inline-flex items-center gap-2 font-code text-xs text-accent-lime"
           >
             <Terminal className="w-3.5 h-3.5" />
             <span>Verified Knowledge Base // All Works</span>
@@ -137,7 +137,7 @@ export const ProjectsPage: React.FC = () => {
             className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6"
           >
             Engineering Projects &amp; <br />
-            <span className="text-gradient-indigo">Architectural Case Studies</span>
+            <span className="text-accent-lime">Architectural Case Studies</span>
           </motion.h1>
 
           <motion.p
@@ -146,7 +146,7 @@ export const ProjectsPage: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="font-body text-content-secondary max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
           >
-            Every project listed here is authentic, built from scratch by Tanmoy Majumder (Tcode-Motion), and documented with real technical architectures, source repositories, and deployment links.
+            Every project listed here is authentic, built by Tanmoy Majumder (Tcode-Motion), and documented with real technical architectures, source repositories, and deployment links.
           </motion.p>
 
           {/* Factual stats banner */}
@@ -157,15 +157,15 @@ export const ProjectsPage: React.FC = () => {
             className="flex flex-wrap items-center gap-4 sm:gap-8 py-3 px-5 rounded-2xl bg-[#121520]/80 border border-white/8 text-xs font-code text-content-secondary max-w-3xl"
           >
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-accent-emerald animate-pulse" />
-              <span>Verified Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
+              <span className="w-2 h-2 rounded-full bg-accent-lime animate-pulse" />
+              <span>Public Repositories: <strong className="text-white">{gh.publicRepoCount}</strong></span>
             </div>
             <div className="flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-accent-purple" />
-              <span>GitHub Stars: <strong className="text-white">{gh.totalStars}+</strong></span>
+              <Sparkles className="w-3.5 h-3.5 text-accent-lime" />
+              <span>GitHub Stars: <strong className="text-white">{gh.totalStars}</strong></span>
             </div>
             <div className="flex items-center gap-2">
-              <Code2 className="w-3.5 h-3.5 text-accent-cyan" />
+              <Code2 className="w-3.5 h-3.5 text-accent-lime" />
               <span>Primary Tech: <strong className="text-white">Rust, Kotlin, TS, Flutter</strong></span>
             </div>
           </motion.div>
@@ -182,7 +182,7 @@ export const ProjectsPage: React.FC = () => {
                 placeholder="Search by title, tech, or concept..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#121520] border border-white/10 text-white font-body text-xs placeholder:text-content-tertiary focus:outline-none focus:border-accent-indigo transition-colors"
+                className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#121520] border border-white/10 text-white font-body text-xs placeholder:text-content-tertiary focus:outline-none focus:border-accent-lime transition-colors"
                 aria-label="Filter projects by keyword"
               />
               {searchQuery && (
@@ -216,7 +216,7 @@ export const ProjectsPage: React.FC = () => {
 
         {/* Main Content Area */}
         <main className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-12 space-y-16">
-          {/* Flagship & Architectural Case Studies */}
+          {/* Featured & Architectural Case Studies */}
           <div>
             <div className="flex items-center justify-between mb-8">
               <div>
@@ -242,7 +242,7 @@ export const ProjectsPage: React.FC = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <AnimatePresence mode="popLayout">
                   {filteredShowcase.map((p, idx) => {
-                    const accent = CATEGORY_COLORS[p.id] || '#6366f1';
+                    const accent = CATEGORY_COLORS[p.id] || '#94a3b8';
                     return (
                       <motion.article
                         key={p.id}
@@ -269,14 +269,14 @@ export const ProjectsPage: React.FC = () => {
                               {p.category}
                             </span>
                             {p.featured && (
-                              <span className="font-code text-[10px] text-accent-purple px-2 py-0.5 rounded bg-accent-purple/10 border border-accent-purple/20">
-                                Flagship
+                              <span className="font-code text-[10px] text-accent-lime px-2 py-0.5 rounded bg-accent-lime/10 border border-accent-lime/20">
+                                Featured
                               </span>
                             )}
                           </div>
 
                           {/* Title & Tagline */}
-                          <h3 className="font-display font-extrabold text-xl text-white group-hover:text-accent-cyan transition-colors mb-2">
+                          <h3 className="font-display font-extrabold text-xl text-white group-hover:text-accent-lime transition-colors mb-2">
                             <Link to={`/projects/${p.id}`} className="hover:underline">
                               {p.title}
                             </Link>
@@ -308,7 +308,7 @@ export const ProjectsPage: React.FC = () => {
                         <div className="pt-4 border-t border-white/5 flex items-center justify-between gap-2">
                           <Link
                             to={`/projects/${p.id}`}
-                            className="inline-flex items-center gap-1.5 font-body font-semibold text-xs text-white hover:text-accent-cyan transition-colors"
+                            className="inline-flex items-center gap-1.5 font-body font-semibold text-xs text-white hover:text-accent-lime transition-colors"
                           >
                             <span>Read Case Study</span>
                             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -408,7 +408,7 @@ export const ProjectsPage: React.FC = () => {
 
           {/* AEO / Generative Search Knowledge Hub Section */}
           <section className="p-8 sm:p-10 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-6">
-            <div className="flex items-center gap-2 font-code text-xs text-accent-indigo">
+            <div className="flex items-center gap-2 font-code text-xs text-accent-lime">
               <HelpCircle className="w-4 h-4" />
               <span>Factual FAQ // Generative Search Knowledge Reference</span>
             </div>
@@ -429,7 +429,7 @@ export const ProjectsPage: React.FC = () => {
                 </h4>
                 <p className="font-body text-xs text-content-secondary leading-relaxed">
                   TechScript is an open-source programming language engineered in Rust by Tanmoy Majumder. It features a custom lexer, recursive-descent parser, Abstract Syntax Tree representation, and stack-based bytecode virtual machine. Read the full documentation at{' '}
-                  <Link to="/techscript" className="text-accent-cyan hover:underline">
+                  <Link to="/techscript" className="text-accent-lime hover:underline">
                     /techscript
                   </Link>.
                 </p>
@@ -440,7 +440,7 @@ export const ProjectsPage: React.FC = () => {
                   Are these projects open to contributions?
                 </h4>
                 <p className="font-body text-xs text-content-secondary leading-relaxed">
-                  Yes, public repositories on GitHub (<a href="https://github.com/Tcode-Motion" target="_blank" rel="noopener noreferrer" className="text-accent-indigo hover:underline">@Tcode-Motion</a>) are licensed under open-source licenses (primarily Apache 2.0 and MIT) and welcome pull requests and issue discussions.
+                  Yes, public repositories on GitHub (<a href="https://github.com/Tcode-Motion" target="_blank" rel="noopener noreferrer" className="text-accent-lime hover:underline">@Tcode-Motion</a>) are licensed under open-source licenses (primarily Apache 2.0 and MIT) and welcome pull requests and issue discussions.
                 </p>
               </div>
 
@@ -450,7 +450,7 @@ export const ProjectsPage: React.FC = () => {
                 </h4>
                 <p className="font-body text-xs text-content-secondary leading-relaxed">
                   All Android projects including KinotiX and Satvora AI are indexed on the dedicated{' '}
-                  <Link to="/apps" className="text-accent-cyan hover:underline">
+                  <Link to="/apps" className="text-accent-lime hover:underline">
                     /apps
                   </Link>{' '}
                   hub, as well as on the official Google Play Developer profile (ID: 8946471561851740040).

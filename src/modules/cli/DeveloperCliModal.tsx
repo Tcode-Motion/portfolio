@@ -47,7 +47,7 @@ const COMMANDS: Record<string, (args: string) => React.ReactNode> = {
           <p key={p.id} className="text-[var(--text-2)]">
             <span className="text-[var(--accent-lime)]">→</span>{' '}
             <span className="text-[var(--text-1)]">{p.title}</span>
-            <span className="text-[var(--text-3)]"> — {p.category}</span>
+            <span className="text-[var(--text-3)]">, {p.category}</span>
             {p.featured && <span className="text-[var(--accent-lime)] ml-2">★</span>}
           </p>
         ))}
@@ -78,7 +78,7 @@ const COMMANDS: Record<string, (args: string) => React.ReactNode> = {
         {socials.map((s) => (
           <p key={s.platform} className="text-[var(--text-2)]">
             <span className="text-[var(--text-1)]">{s.platform}</span>
-            <span className="text-[var(--text-3)]"> — {s.username}</span>
+            <span className="text-[var(--text-3)]">, {s.username}</span>
           </p>
         ))}
       </div>

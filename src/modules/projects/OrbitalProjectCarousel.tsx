@@ -7,13 +7,13 @@ import type { ProjectData } from '@/core/content/types';
 
 const PROJECT_ACCENTS: Record<string, string> = {
   'techscript': '#c4ff36',
-  'aurora-music': '#8b5cf6',
-  'cloudvault': '#06b6d4',
-  'techscript-playground': '#22d3ee',
-  'neosketch': '#a855f7',
+  'minivibe': '#c4ff36',
+  'betadrive': '#c4ff36',
+  'techscript-playground': '#c4ff36',
+  'neosketch': '#c4ff36',
   'wallverse': '#14b8a6',
   'nutrilens-ai': '#f59e0b',
-  'armenu-ai': '#ec4899',
+  'armenu-ai': '#c4ff36',
   'kinotix': '#f43f5e',
   'vidstrim': '#ef4444',
 };

@@ -62,7 +62,7 @@ const STATIC_FOOTER = `
   <footer class="border-t border-white/10 bg-[#08090d] px-6 py-8 mt-12 text-xs text-gray-400">
     <div class="max-w-5xl mx-auto flex flex-wrap justify-between gap-6">
       <div>
-        <p class="text-white font-semibold">Tanmoy Majumder — Software Engineer &amp; Systems Creator</p>
+        <p class="text-white font-semibold">Tanmoy Majumder, Software Engineer &amp; Systems Creator</p>
         <p>West Bengal, India · <a href="mailto:tcodemotion@gmail.com">tcodemotion@gmail.com</a></p>
       </div>
       <nav aria-label="Footer Navigation" class="flex flex-wrap gap-4">
@@ -83,7 +83,7 @@ const routes = [
   {
     path: '',
     title: 'Tanmoy Majumder | Software Engineer & Creator',
-    description: 'Tanmoy Majumder (Tcode-Motion) — software engineer building Rust compilers (TechScript), desktop tools (DeskMac), and Android apps.',
+    description: 'Tanmoy Majumder (Tcode-Motion), software engineer building Rust compilers (TechScript), desktop tools (DockDeck), and Android apps.',
     bodyHtml: `
       ${STATIC_NAV}
       <main class="min-h-screen bg-[#08090d] text-white p-8 max-w-5xl mx-auto space-y-12">
@@ -97,7 +97,7 @@ const routes = [
         </header>
 
         <section class="space-y-4">
-          <h2 class="text-2xl font-bold">Featured Flagship Works</h2>
+          <h2 class="text-2xl font-bold">Featured Works</h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             ${showcase.slice(0, 6).map(p => `
               <article class="p-4 rounded-xl border border-white/10 bg-[#0e1017]">
@@ -108,6 +108,17 @@ const routes = [
           </div>
         </section>
 
+        <section class="space-y-4">
+          <h2 class="text-2xl font-bold">Frequently Asked Questions</h2>
+          <h3>Who is Tanmoy Majumder?</h3>
+          <p>Tanmoy Majumder, also known online as Tcode-Motion, is an independent software engineer and AI app builder from West Bengal, India. He is the creator of TechScript and the developer of KinotiX, Satvora AI and DockDeck.</p>
+          <h3>What is TechScript?</h3>
+          <p>TechScript is a programming language created by Tanmoy Majumder with a Rust compiler core, lexer, parser, bytecode VM and CLI.</p>
+          <h3>What apps has Tanmoy Majumder built?</h3>
+          <p>KinotiX and Satvora AI on Google Play, and DockDeck and Zuri AI on the Microsoft Store.</p>
+          <h3>How can I contact Tanmoy Majumder?</h3>
+          <p>Email tcodemotion@gmail.com or visit the connect page.</p>
+        </section>
         <section class="space-y-4">
           <h2 class="text-2xl font-bold">Explore Directory</h2>
           <ul class="flex flex-wrap gap-4 text-sm font-mono text-emerald-400">
@@ -128,7 +139,7 @@ const routes = [
   },
   {
     path: 'about',
-    title: 'About Tanmoy Majumder (Tcode-Motion) — Coder, AI App Builder & TechScript Creator',
+    title: 'About Tanmoy Majumder | TechScript Creator',
     description: 'Learn about Tanmoy Majumder (Tcode-Motion): independent software engineer from West Bengal, India. Creator of TechScript programming language, Android developer of KinotiX on Google Play and Satvora AI.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -154,7 +165,7 @@ const routes = [
   },
   {
     path: 'now',
-    title: "What I'm Doing Now — Tanmoy Majumder (Tcode-Motion)",
+    title: "Now | Tanmoy Majumder",
     description: 'Current focus, active software development projects, maintenance tasks, and technical experiments by Tanmoy Majumder as of September 2026.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -182,7 +193,7 @@ const routes = [
   },
   {
     path: 'projects',
-    title: 'Open Source Projects & Case Studies by Tanmoy Majumder (Tcode-Motion)',
+    title: 'Projects | Tanmoy Majumder',
     description: 'Comprehensive project knowledge base and case studies by Tanmoy Majumder. Featuring TechScript (Rust compiler), Satvora AI, KinotiX 4K live wallpaper on Google Play, NovOS web operating system, and open source repositories.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-5xl mx-auto space-y-8">
@@ -205,7 +216,7 @@ const routes = [
   },
   {
     path: 'apps',
-    title: 'Android Applications by Tanmoy Majumder — Google Play Store & Android SDK',
+    title: 'Apps | Tanmoy Majumder',
     description: 'Official Android application directory by Tanmoy Majumder (Google Play Developer ID: 8946471561851740040). Explore KinotiX 4K live wallpaper, Satvora AI food scanner, NeoSketch, and Vortyx.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-5xl mx-auto space-y-8">
@@ -229,7 +240,7 @@ const routes = [
   },
   {
     path: 'techscript',
-    title: 'TechScript 2.0 — Programming Language & Compiler Toolchain in Rust by Tanmoy Majumder',
+    title: 'TechScript | Programming Language by Tanmoy Majumder',
     description: 'TechScript is an open-source programming language created by Tanmoy Majumder and built in Rust. Features a custom lexer, recursive-descent parser, AST representation, stack-based bytecode VM, and CLI driver.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-5xl mx-auto space-y-8">
@@ -239,7 +250,7 @@ const routes = [
         </header>
         <section class="space-y-4 text-gray-300 leading-relaxed">
           <h2 class="text-2xl font-bold text-white">What is TechScript?</h2>
-          <p>TechScript is an open-source compiled programming language designed to make code read like structured English while retaining native systems performance. The compiler and runtime toolchain are built from scratch in Rust.</p>
+          <p>TechScript is an open-source compiled programming language designed to make code read like structured English while retaining native systems performance. The compiler and runtime toolchain are built in Rust.</p>
           <h2 class="text-2xl font-bold text-white">Compiler Pipeline</h2>
           <ol class="list-decimal pl-6 space-y-2">
             <li><strong>Lexer &amp; Tokenizer:</strong> Converts source code into discrete typed tokens with source span coordinates.</li>
@@ -255,7 +266,7 @@ const routes = [
   },
   {
     path: 'technologies',
-    title: 'Technologies & Engineering Toolchains Used by Tanmoy Majumder',
+    title: 'Technologies | Tanmoy Majumder',
     description: 'Contextual breakdown of technologies, programming languages, and frameworks used by Tanmoy Majumder (Tcode-Motion). Explore why Rust, Kotlin, TypeScript, Flutter, and Three.js were chosen across real projects.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-5xl mx-auto space-y-8">
@@ -280,7 +291,7 @@ const routes = [
   },
   {
     path: 'workflow',
-    title: 'Engineering Workflow — How Tanmoy Majumder Builds Software',
+    title: 'Workflow | Tanmoy Majumder',
     description: 'A transparent look into how Tanmoy Majumder architects, implements, tests, and deploys compilers, Android applications, and technical software from first principles.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -302,7 +313,7 @@ const routes = [
   },
   {
     path: 'journey',
-    title: 'Engineering Journey & Milestones — Tanmoy Majumder (Tcode-Motion)',
+    title: 'Journey | Tanmoy Majumder',
     description: 'The technical evolution of Tanmoy Majumder: from early programming in C and Python to architecting compilers in Rust and publishing Android apps on Google Play.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -325,7 +336,7 @@ const routes = [
   },
   {
     path: 'connect',
-    title: 'Connect & Contact — Tanmoy Majumder (Tcode-Motion)',
+    title: 'Connect | Tanmoy Majumder',
     description: 'Get in touch with Tanmoy Majumder (Tcode-Motion) for software engineering roles, open source collaboration, or technical inquiries. Verified profiles on GitHub, Google Play, and X.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -345,12 +356,12 @@ const routes = [
   },
   {
     path: 'resume',
-    title: 'Tanmoy Majumder Resume — Software Engineer, Rust Developer & TechScript Creator',
-    description: 'Download or view the professional resume of Tanmoy Majumder — software engineer, Rust programmer, TechScript language creator, AI developer, and open source builder from West Bengal, India.',
+    title: 'Resume | Tanmoy Majumder',
+    description: 'Download or view the professional resume of Tanmoy Majumder, software engineer, Rust programmer, TechScript language creator, AI developer, and open source builder from West Bengal, India.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
         <header>
-          <h1 class="text-4xl font-extrabold">Tanmoy Majumder — Professional Resume</h1>
+          <h1 class="text-4xl font-extrabold">Tanmoy Majumder, Professional Resume</h1>
           <p class="text-gray-300 mt-2">Coder, AI App Builder &amp; Open Source Contributor</p>
         </header>
         <section class="space-y-4 text-gray-300">
@@ -361,7 +372,7 @@ const routes = [
   },
   {
     path: 'blog',
-    title: 'Technical Articles & Engineering Blog — Tanmoy Majumder',
+    title: 'Blog | Tanmoy Majumder',
     description: 'Articles on compiler design, Rust, WebGL shaders, React performance optimization, and AI application development by Tanmoy Majumder.',
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -378,8 +389,8 @@ const routes = [
 showcase.forEach(project => {
   routes.push({
     path: `projects/${project.id}`,
-    title: `${project.title} — Architectural Case Study by Tanmoy Majumder`,
-    description: `${project.title}: ${project.tagline} An open source engineering project built by Tanmoy Majumder (Tcode-Motion) using ${project.techStack.join(', ')}.`,
+    title: `${project.title} | Tanmoy Majumder`,
+    description: `${project.title}: ${project.tagline} A project built by Tanmoy Majumder (Tcode-Motion) using ${project.techStack.join(', ')}.`,
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
         <header class="space-y-2">
@@ -408,7 +419,7 @@ showcase.forEach(project => {
 apps.forEach(app => {
   routes.push({
     path: `apps/${app.id}`,
-    title: `${app.name} — Android Application Case Study by Tanmoy Majumder`,
+    title: `${app.name} | Tanmoy Majumder`,
     description: `${app.name}: ${app.tagline}. Developed by Tanmoy Majumder (Google Play Developer ID: 8946471561851740040) using ${app.techStack.join(', ')}.`,
     bodyHtml: `
       <main class="min-h-screen bg-[#090a0f] text-white p-8 max-w-4xl mx-auto space-y-8">
@@ -435,7 +446,7 @@ console.log(`Prerendering ${routes.length} static routes for crawlable HTML outp
 
 routes.forEach(route => {
   const canonicalUrl = route.path ? `${BASE_URL}/${route.path}/` : `${BASE_URL}/`;
-  const safeTitle = clampText(route.title, 58).replace(/"/g, '&quot;');
+  const safeTitle = String(route.title).replace(/\s+/g, ' ').trim().replace(/"/g, '&quot;');
   const safeDesc = clampText(route.description, 152).replace(/"/g, '&quot;');
   const wrappedBody = route.bodyHtml.includes('aria-label="Primary Navigation"')
     ? route.bodyHtml
@@ -458,6 +469,8 @@ routes.forEach(route => {
   html = html.replace(/<meta\s+property=["']og:url["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:url" content="${canonicalUrl}" />`);
   html = html.replace(/<meta\s+name=["']twitter:title["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="twitter:title" content="${safeTitle}" />`);
   html = html.replace(/<meta\s+name=["']twitter:description["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="twitter:description" content="${safeDesc}" />`);
+  html = html.replace(/<meta\s+property=["']og:image:alt["']\s+content=["'].*?["']\s*\/?>/i, `<meta property="og:image:alt" content="${safeTitle}" />`);
+  html = html.replace(/<meta\s+name=["']twitter:image:alt["']\s+content=["'].*?["']\s*\/?>/i, `<meta name="twitter:image:alt" content="${safeTitle}" />`);
 
   // Inject semantic HTML into <noscript> for crawlers while preserving the instant inline dark loader in #root
   html = html.replace(/<noscript>[\s\S]*?<\/noscript>/i, `<noscript>\n${wrappedBody}\n    </noscript>`);
@@ -475,7 +488,8 @@ routes.forEach(route => {
 
 // Create 404.html fallback for GitHub Pages SPA routing
 const notFoundTarget = path.join(distDir, '404.html');
-fs.writeFileSync(notFoundTarget, templateHtml, 'utf8');
+const notFoundHtml = templateHtml.replace(/<meta\s+name=["']robots["']\s+content=["'].*?["']\s*\/?>/i, '<meta name="robots" content="noindex, nofollow" />').replace(/<title>.*?<\/title>/i, '<title>404 | Tanmoy Majumder</title>');
+fs.writeFileSync(notFoundTarget, notFoundHtml, 'utf8');
 console.log(`✓ Generated: 404.html SPA fallback -> ${path.relative(rootDir, notFoundTarget)}`);
 
 console.log('✅ Route prerendering completed successfully.');
