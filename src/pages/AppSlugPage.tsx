@@ -26,7 +26,7 @@ export const AppSlugPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title={`${app.name} — Android App by Tanmoy Majumder`}
+        title={`${app.name} — App by Tanmoy Majumder`}
         description={`${app.tagline} — Developed by Tanmoy Majumder. ${app.summary.slice(0, 150)}...`}
         slug={`apps/${app.id}`}
         breadcrumbs={[
@@ -45,7 +45,7 @@ export const AppSlugPage: React.FC = () => {
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             creator: { '@id': 'https://tanmoy.is-a.dev/#person' },
             url: `https://tanmoy.is-a.dev/apps/${app.id}`,
-            downloadUrl: app.downloadUrl || app.playStoreUrl || undefined,
+            downloadUrl: app.downloadUrl || app.microsoftStoreUrl || app.playStoreUrl || undefined,
             keywords: app.techStack,
           }
         ]}
@@ -123,6 +123,18 @@ export const AppSlugPage: React.FC = () => {
               </a>
             )}
 
+            {app.microsoftStoreUrl && (
+              <a
+                href={app.microsoftStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.4)] transition-all"
+              >
+                <Download className="w-4 h-4" />
+                <span>Open in Microsoft Store</span>
+              </a>
+            )}
+
             {app.testingUrl && (
               <a
                 href={app.testingUrl}
@@ -135,7 +147,7 @@ export const AppSlugPage: React.FC = () => {
               </a>
             )}
 
-            {app.downloadUrl && !app.playStoreUrl && (
+            {app.downloadUrl && !app.playStoreUrl && !app.microsoftStoreUrl && (
               <a
                 href={app.downloadUrl}
                 target="_blank"
@@ -147,7 +159,7 @@ export const AppSlugPage: React.FC = () => {
               </a>
             )}
 
-            {app.officialUrl && !app.officialUrl.includes('is-a.dev') && (
+            {app.officialUrl && !app.microsoftStoreUrl && !app.officialUrl.includes('is-a.dev') && (
               <a
                 href={app.officialUrl}
                 target="_blank"
