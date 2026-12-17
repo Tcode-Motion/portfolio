@@ -40,7 +40,7 @@ export const AppsPage: React.FC = () => {
               operatingSystem: app.platform,
               applicationCategory: app.category,
               url: `https://tanmoy.is-a.dev/apps/${app.id}`,
-              downloadUrl: app.downloadUrl || app.playStoreUrl
+              downloadUrl: app.downloadUrl || app.microsoftStoreUrl || app.playStoreUrl
             }))
           }
         ]}
@@ -193,7 +193,18 @@ export const AppsPage: React.FC = () => {
                       <span>Play Store</span>
                     </a>
                   )}
-                  {app.officialUrl && !app.officialUrl.includes('is-a.dev') && (
+                  {app.microsoftStoreUrl && (
+                    <a
+                      href={app.microsoftStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-code text-white bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg transition-colors"
+                    >
+                      <span>Microsoft Store</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                  {app.officialUrl && !app.microsoftStoreUrl && !app.officialUrl.includes('is-a.dev') && (
                     <a
                       href={app.officialUrl}
                       target="_blank"

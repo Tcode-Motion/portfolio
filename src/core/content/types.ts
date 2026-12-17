@@ -85,6 +85,7 @@ export interface AppItem {
   status: string;
   isReleased: boolean;
   playStoreUrl?: string | null;
+  microsoftStoreUrl?: string | null;
   testingUrl?: string | null;
   officialUrl?: string | null;
   downloadUrl?: string | null;

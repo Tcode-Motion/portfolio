@@ -52,6 +52,31 @@
     "testingDetails": "Publicly verified and published on Google Play under developer Tanmoy Majumder (Developer ID: 8946471561851740040)."
   },
   {
+    "id": "zuri-ai",
+    "name": "Zuri AI",
+    "tagline": "Productivity app for Windows, free with in-app purchases",
+    "category": "Productivity",
+    "platform": "Windows",
+    "packageId": null,
+    "status": "Live on Microsoft Store",
+    "isReleased": true,
+    "playStoreUrl": null,
+    "microsoftStoreUrl": "https://apps.microsoft.com/detail/9phqg7g5p6d7?hl=en-US&gl=US",
+    "testingUrl": null,
+    "officialUrl": "https://apps.microsoft.com/detail/9phqg7g5p6d7?hl=en-US&gl=US",
+    "downloadUrl": "https://apps.microsoft.com/detail/9phqg7g5p6d7?hl=en-US&gl=US",
+    "githubUrl": null,
+    "techStack": ["Windows", "Microsoft Store"],
+    "summary": "Zuri AI is published by Tanmoy Majumder on the Microsoft Store. It is free with in-app purchases, so visitors can install it directly from its official Store listing.",
+    "highlights": [
+      "Live on the Microsoft Store",
+      "Free with in-app purchases",
+      "Published by Tanmoy Majumder"
+    ],
+    "architecture": null,
+    "testingDetails": "Released on the Microsoft Store on December 17, 2026."
+  },
+  {
     "id": "neosketch",
     "name": "NeoSketch",
     "tagline": "Offline AI-Powered Artistic Photo Editor for Android & Windows",
