@@ -10,17 +10,17 @@ export const NowPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="What I'm Doing Now — Tanmoy Majumder (Tcode-Motion)"
+        title="Now | Tanmoy Majumder"
         description="Current focus, active software development projects, maintenance tasks, and technical experiments by Tanmoy Majumder as of September 2026."
         slug="now"
-        breadcrumbs={[{ name: 'Now', item: 'https://tanmoy.is-a.dev/now' }]}
+        breadcrumbs={[{ name: 'Now', item: 'https://tanmoy.is-a.dev/now/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             '@id': 'https://tanmoy.is-a.dev/now#page',
-            name: 'What I Am Doing Now — Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/now',
+            name: 'What I Am Doing Now, Tanmoy Majumder',
+            url: 'https://tanmoy.is-a.dev/now/',
             description: 'Current development focus, active software projects, and recently shipped work by Tanmoy Majumder.',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             dateModified: now.lastUpdated
@@ -50,7 +50,7 @@ export const NowPage: React.FC = () => {
               <span>Last updated: {now.lastUpdated}</span>
             </div>
             <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10">
-              <MapPin className="w-3.5 h-3.5 text-[#06b6d4]" />
+              <MapPin className="w-3.5 h-3.5 text-[#94a3b8]" />
               <span>{now.location}</span>
             </div>
           </div>
@@ -113,7 +113,7 @@ export const NowPage: React.FC = () => {
                             href={item.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 text-xs font-code text-[#06b6d4] hover:underline"
+                            className="inline-flex items-center gap-1.5 text-xs font-code text-[#94a3b8] hover:underline"
                           >
                             <span>Learn more</span>
                             <ArrowUpRight className="w-3.5 h-3.5" />

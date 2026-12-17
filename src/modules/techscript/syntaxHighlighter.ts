@@ -26,7 +26,7 @@ export function highlightTechScript(code: string): string {
   html = html.replace(keywordRegex, '<span style="color: #c4ff36; font-weight: 700;">$1</span>');
 
   // Function calls
-  html = html.replace(/\b([a-zA-Z_]\w*)\s*(?=\()/g, '<span style="color: #38bdf8; font-weight: 600;">$1</span>');
+  html = html.replace(/\b([a-zA-Z_]\w*)\s*(?=\()/g, '<span style="color: #e2e8f0; font-weight: 600;">$1</span>');
 
   // Restore comments
   html = html.replace(/___COMMENT___(.*?)___ENDCOMMENT___/g, '<span style="color: #6b7280; font-style: italic;">$1</span>');
@@ -42,7 +42,7 @@ export function highlightASTJson(jsonObj: object): string {
     .replace(/>/g, '&gt;');
 
   // Keys
-  html = html.replace(/"([^"]+)":/g, '<span style="color: #38bdf8; font-weight: 600;">"$1"</span>:');
+  html = html.replace(/"([^"]+)":/g, '<span style="color: #e2e8f0; font-weight: 600;">"$1"</span>:');
 
   // AST Node Type values
   html = html.replace(
@@ -54,7 +54,7 @@ export function highlightASTJson(jsonObj: object): string {
   html = html.replace(/: "([^"]*)"/g, ': <span style="color: #0df28b;">"$1"</span>');
 
   // Numbers
-  html = html.replace(/: (\d+(?:\.\d+)?)/g, ': <span style="color: #ec4899; font-weight: 600;">$1</span>');
+  html = html.replace(/: (\d+(?:\.\d+)?)/g, ': <span style="color: #d4c5a9; font-weight: 600;">$1</span>');
 
   // Booleans / null
   html = html.replace(/: (true|false|null)/g, ': <span style="color: #f59e0b; font-weight: 700;">$1</span>');

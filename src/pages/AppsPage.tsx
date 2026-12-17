@@ -21,17 +21,17 @@ export const AppsPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Android Applications & Mobile Software — Tanmoy Majumder (Tcode-Motion)"
+        title="Apps | Tanmoy Majumder"
         description="Official Android and mobile application directory by Tanmoy Majumder. Featuring KinotiX (4K Live & 3D Wallpaper on Google Play), Satvora AI (multimodal nutrition scanner), NeoSketch, and Vortyx."
         slug="apps"
-        breadcrumbs={[{ name: 'Apps', item: 'https://tanmoy.is-a.dev/apps' }]}
+        breadcrumbs={[{ name: 'Apps', item: 'https://tanmoy.is-a.dev/apps/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
             '@id': 'https://tanmoy.is-a.dev/apps#collection',
             name: 'Android & Mobile Applications by Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/apps',
+            url: 'https://tanmoy.is-a.dev/apps/',
             description: 'Verified catalog of Android applications built and published by Tanmoy Majumder.',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             hasPart: apps.map((app) => ({
@@ -39,7 +39,7 @@ export const AppsPage: React.FC = () => {
               name: app.name,
               operatingSystem: app.platform,
               applicationCategory: app.category,
-              url: `https://tanmoy.is-a.dev/apps/${app.id}`,
+              url: `https://tanmoy.is-a.dev/apps/${app.id}/`,
               downloadUrl: app.downloadUrl || app.microsoftStoreUrl || app.playStoreUrl
             }))
           }
@@ -112,7 +112,7 @@ export const AppsPage: React.FC = () => {
             >
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs font-code text-[#06b6d4] bg-[#06b6d4]/10 px-3 py-1 rounded-full border border-[#06b6d4]/20">
+                  <span className="text-xs font-code text-[#94a3b8] bg-[#94a3b8]/10 px-3 py-1 rounded-full border border-[#94a3b8]/20">
                     {app.category}
                   </span>
                   <span

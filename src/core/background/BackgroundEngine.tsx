@@ -7,11 +7,7 @@ export const BackgroundEngine: React.FC = () => {
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          backgroundImage: `
-            radial-gradient(circle at 85% 15%, rgba(99, 102, 241, 0.12) 0%, rgba(139, 92, 246, 0.05) 35%, transparent 65%),
-            radial-gradient(circle at 10% 80%, rgba(6, 182, 212, 0.09) 0%, rgba(56, 189, 248, 0.03) 35%, transparent 60%),
-            radial-gradient(circle at 50% 45%, rgba(196, 255, 54, 0.035) 0%, transparent 50%)
-          `,
+          backgroundImage: `radial-gradient(circle at 50% 45%, rgba(196, 255, 54, 0.03) 0%, transparent 50%)`,
         }}
       />
 

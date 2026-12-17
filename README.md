@@ -1,6 +1,6 @@
 # Tanmoy's Portfolio 🚀
 
-A premium, interactive, sci-fi themed developer portfolio showcasing custom projects, engineering philosophy, and custom code integrations.
+The personal portfolio of Tanmoy Majumder showcasing custom projects, engineering philosophy, and custom code integrations.
 
 > [!NOTE]
 > Designed with high-fidelity aesthetics, immersive audio routing, and real-time WebGL graphics, this portfolio serves as an interactive hub for my technical creations.
@@ -31,10 +31,9 @@ A premium, interactive, sci-fi themed developer portfolio showcasing custom proj
 | :--- | :--- | :--- | :--- |
 | **TechScript** | A modern programming language and developer ecosystem built from the ground up in Rust. | Compiler • Developer Tool | Rust, Cargo Workspaces, AST, Bytecode VM, TypeScript |
 | **NovOS** | A futuristic web-based desktop operating system with neomorphic window management. | Web OS • Operating System | React, TypeScript, Tailwind, Framer Motion, Zustand |
-| **Aurora-OS.js** | Extensible web OS game and hacking simulator framework in TypeScript. | Web OS • Game Framework | TypeScript, React, State Machine, Canvas API, WebGL |
 | **ARC Reactor 3D** | Interactive 3D Iron Man ARC Reactor rendering engine in Three.js & TypeScript. | 3D Graphics • WebGL | Three.js, TypeScript, WebGL, GLSL Shaders, Vite |
-| **NeoSketch** | Offline AI-powered artistic photo editor for Android & Windows. | Mobile App • Flutter & Rust | Flutter, Dart, Rust, ONNX Runtime, Android, Windows |
-| **Vortyx** | High-performance CLI utility and system performance tool. | CLI Tool • Utility | Rust, CLI, System Telemetry, Process Inspection |
+| **NeoSketch** | Private Kotlin and C++ photo editing experiment, not released. | Mobile App, Private | Kotlin, C++ |
+| **Vortyx** | Android media downloader. Website public, app source private. | Mobile App | Kotlin, Jetpack Compose |
 | **OS Wallpapers** | Collection of minimalist wallpapers tailored for operating system interfaces. | Design Assets • Collection | Design, Vector Art, Digital Media, GitHub Pages |
 
 ## 🚀 Getting Started
@@ -68,7 +67,7 @@ Make sure you have Node.js installed.
 
 ## 🚀 Live Demo
 
-Visit the live site: [https://tcode-motion.github.io/portfolio/](https://tcode-motion.github.io/portfolio/)
+Visit the live site: [https://tanmoy.is-a.dev/](https://tanmoy.is-a.dev/)
 
 ## 📬 Contact
 

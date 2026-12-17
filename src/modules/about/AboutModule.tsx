@@ -6,22 +6,21 @@ import { getProfile } from '@/core/content/contentLoader';
 const STATS = [
   { number: '15+', label: 'Projects Shipped' },
   { number: '6', label: 'Languages Spoken' },
-  { number: '4+', label: 'Years Building' },
+  { number: '2026', label: 'Current Focus' },
   { number: '∞', label: 'Curiosity' },
 ];
 
 const SUPERPOWERS = [
-  { title: 'Full-Stack Mastery', desc: 'From Flutter frontends to Rust backends — I own the entire stack.', icon: '⚡' },
-  { title: 'Compiler Wizardry', desc: 'Built TechScript from scratch: lexer → parser → AST → bytecode → VM.', icon: '⟁' },
+  { title: 'Full-Stack Mastery', desc: 'Rust, Kotlin, TypeScript and Flutter across desktop, mobile and web.', icon: '⚡' },
+  { title: 'Compiler Wizardry', desc: 'Built TechScript: lexer → parser → AST → bytecode → VM.', icon: '⟁' },
   { title: 'Systems Thinking', desc: 'I see architecture, not just code. Every decision serves the whole.', icon: '◎' },
   { title: 'Relentless Curiosity', desc: 'Always learning, always building. Comfort lives on the other side of fear.', icon: '∞' },
 ];
 
 const TIMELINE = [
-  { year: '2021', event: 'Started building with C and Python' },
-  { year: '2022', event: 'Discovered Flutter, shipped first mobile apps' },
-  { year: '2023', event: 'Built Aurora Music — 500+ active users' },
-  { year: '2024', event: 'Created TechScript language from scratch' },
+  { year: '2026', event: 'TechScript compiler and toolchain in Rust' },
+  { year: '2026', event: 'KinotiX and Satvora AI live on Google Play' },
+  { year: '2026', event: 'DockDeck and Zuri AI on the Microsoft Store' },
   { year: 'Now', event: 'Open to collaboration and freelance' },
 ];
 
@@ -60,7 +59,7 @@ export const AboutModule: React.FC = () => {
 
           {/* Editorial grid */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
-            {/* Left column — stats + status + timeline (moved below introduction on mobile) */}
+            {/* Left column, stats + status + timeline (moved below introduction on mobile) */}
             <div className="lg:col-span-5 order-2 lg:order-1">
               <motion.div style={{ y: y1 }}>
                 <FadeIn delay={0.1}>
@@ -86,7 +85,7 @@ export const AboutModule: React.FC = () => {
                         <span className="section-label text-[#c4ff36] font-semibold">Currently</span>
                       </div>
                       <p className="text-sm text-[#d1d5db] leading-relaxed font-sans">
-                        Building <span className="text-white font-semibold">TechScript</span> — a programming language from scratch. Open to freelance and collaboration.
+                        Building <span className="text-white font-semibold">TechScript</span>, a programming language. Open to freelance and collaboration.
                       </p>
                     </div>
 
@@ -113,7 +112,7 @@ export const AboutModule: React.FC = () => {
               </motion.div>
             </div>
 
-            {/* Right column — heading + bio + superpowers (displayed at top on mobile) */}
+            {/* Right column, heading + bio + superpowers (displayed at top on mobile) */}
             <div className="lg:col-span-7 order-1 lg:order-2">
               <motion.div style={{ y: y2 }}>
                 <FadeIn delay={0.15}>
@@ -139,7 +138,7 @@ export const AboutModule: React.FC = () => {
                 <div className="flex sm:grid grid-cols-1 sm:grid-cols-2 gap-4 overflow-x-auto sm:overflow-visible scrollbar-none snap-x snap-mandatory pb-4 sm:pb-0">
                   {SUPERPOWERS.map((power, i) => (
                     <FadeIn key={power.title} delay={0.3 + i * 0.08} className="shrink-0 w-[260px] sm:w-auto snap-center">
-                      <div className="group p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl hover:border-[#c4ff36] hover:shadow-[0_0_25px_rgba(196,255,54,0.15)] transition-all duration-300 relative overflow-hidden h-full">
+                      <div className="group p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl hover:border-[#c4ff36] hover:shadow-md transition-all duration-300 relative overflow-hidden h-full">
                         <div className="absolute top-4 right-4 text-xl opacity-40 group-hover:opacity-100 transition-opacity">
                           {power.icon}
                         </div>

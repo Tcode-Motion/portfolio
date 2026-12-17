@@ -10,17 +10,17 @@ export const AboutPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="About Tanmoy Majumder (Tcode-Motion) — Coder, AI App Builder & Creator of TechScript"
+        title="About Tanmoy Majumder | TechScript Creator"
         description="Learn about Tanmoy Majumder (Tcode-Motion): independent software engineer from West Bengal, India. Creator of TechScript programming language, Android developer of KinotiX on Google Play and Satvora AI, and open-source contributor."
         slug="about"
-        breadcrumbs={[{ name: 'About', item: 'https://tanmoy.is-a.dev/about' }]}
+        breadcrumbs={[{ name: 'About', item: 'https://tanmoy.is-a.dev/about/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'ProfilePage',
             '@id': 'https://tanmoy.is-a.dev/about#page',
             name: 'About Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/about',
+            url: 'https://tanmoy.is-a.dev/about/',
             description: 'Engineering philosophy, background, and open-source contributions of Tanmoy Majumder.',
             mainEntity: {
               '@type': 'Person',
@@ -48,7 +48,7 @@ export const AboutPage: React.FC = () => {
 
         {/* Header Intro */}
         <header className="space-y-4 pb-8 border-b border-white/10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c4ff36]/10 border border-[#c4ff36]/25">
+          <div className="inline-flex items-center gap-2 font-code text-xs text-accent-lime">
             <span className="w-2 h-2 rounded-full bg-[#c4ff36]" />
             <span className="font-code text-xs text-[#c4ff36] uppercase tracking-wider font-semibold">
               Identity &amp; Engineering Philosophy
@@ -71,7 +71,7 @@ export const AboutPage: React.FC = () => {
           </h2>
           <div className="space-y-4 text-sm sm:text-base text-[#94a3b8] leading-relaxed">
             <p>
-              I am an independent software engineer and open source builder based in West Bengal, India. My journey began with an insatiable curiosity about how software actually works beneath the user interface — what happens when high-level code is transformed into machine instructions, how memory is laid out, and how hardware graphics pipelines render pixels smoothly.
+              I am an independent software engineer and open source builder based in West Bengal, India. My journey began with an insatiable curiosity about how software actually works beneath the user interface, what happens when high-level code is transformed into machine instructions, how memory is laid out, and how hardware graphics pipelines render pixels smoothly.
             </p>
             <p>
               Rather than sticking strictly to pre-configured frameworks, I choose to understand systems from the ground up. That mindset led me to engineer <Link to="/techscript" className="text-[#c4ff36] hover:underline font-medium">TechScript</Link> (a language with its own compiler and bytecode VM in Rust), publish <Link to="/apps/kinotix" className="text-[#c4ff36] hover:underline font-medium">KinotiX</Link> (an interactive 4K wallpaper engine) on Google Play, and build privacy-first Android products like <Link to="/apps/satvora-ai" className="text-[#c4ff36] hover:underline font-medium">Satvora AI</Link>.
@@ -96,7 +96,7 @@ export const AboutPage: React.FC = () => {
             </div>
 
             <div className="p-6 rounded-2xl border border-white/10 bg-[#0d1627]/60 space-y-2">
-              <div className="flex items-center gap-2 text-[#06b6d4]">
+              <div className="flex items-center gap-2 text-[#94a3b8]">
                 <Smartphone className="w-4 h-4" />
                 <h3 className="font-display font-bold text-base text-white">Android Applications</h3>
               </div>
@@ -106,7 +106,7 @@ export const AboutPage: React.FC = () => {
             </div>
 
             <div className="p-6 rounded-2xl border border-white/10 bg-[#0d1627]/60 space-y-2">
-              <div className="flex items-center gap-2 text-[#8b5cf6]">
+              <div className="flex items-center gap-2 text-[#c4ff36]">
                 <Terminal className="w-4 h-4" />
                 <h3 className="font-display font-bold text-base text-white">Web Operating Systems</h3>
               </div>
@@ -212,7 +212,7 @@ export const AboutPage: React.FC = () => {
           <div className="flex flex-wrap gap-4 pt-2">
             <Link
               to="/connect"
-              className="px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.35)] transition-all"
+              className="px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
             >
               Contact Me Directly &rarr;
             </Link>

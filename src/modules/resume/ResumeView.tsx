@@ -20,7 +20,7 @@ export const ResumeView: React.FC = () => {
         {/* Section Header & Toolbar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 mb-12">
           <div className="space-y-2 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent-purple/10 border border-accent-purple/30 font-code text-xs text-accent-purple">
+            <div className="inline-flex items-center gap-2 font-code text-xs text-accent-lime">
               <FileText className="w-3.5 h-3.5" />
               <span>Executive Resume View</span>
             </div>
@@ -32,7 +32,7 @@ export const ResumeView: React.FC = () => {
           <div className="flex items-center gap-3">
             <button
               onClick={handlePrint}
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent-indigo text-white font-body font-semibold text-xs hover:bg-indigo-600 transition-colors shadow-lg shadow-accent-indigo/25"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent-lime text-[#07090e] font-body font-semibold text-xs hover:opacity-90 transition-colors shadow-lg shadow-accent-lime/25"
             >
               <Printer className="w-4 h-4" />
               <span>Print / Save PDF</span>
@@ -50,20 +50,20 @@ export const ResumeView: React.FC = () => {
                 <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-content-primary">
                   {profile.name}
                 </h1>
-                <p className="font-display font-bold text-lg text-accent-cyan">
+                <p className="font-display font-bold text-lg text-accent-lime">
                   {profile.title}
                 </p>
                 <div className="flex flex-wrap items-center gap-4 font-code text-xs text-content-secondary pt-1">
-                  <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5 text-accent-indigo" /> {profile.location}</span>
-                  <span className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5 text-accent-purple" /> {profile.contactEmail}</span>
-                  <span className="flex items-center gap-1.5"><Github className="w-3.5 h-3.5 text-accent-cyan" /> github.com/Tcode-Motion</span>
+                  <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5 text-accent-lime" /> {profile.location}</span>
+                  <span className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5 text-accent-lime" /> {profile.contactEmail}</span>
+                  <span className="flex items-center gap-1.5"><Github className="w-3.5 h-3.5 text-accent-lime" /> github.com/Tcode-Motion</span>
                 </div>
               </div>
             </div>
 
             {/* Summary */}
             <div className="space-y-3">
-              <h3 className="font-display font-bold text-lg text-accent-indigo uppercase tracking-wider">
+              <h3 className="font-display font-bold text-lg text-accent-lime uppercase tracking-wider">
                 Professional Summary
               </h3>
               <p className="font-body text-sm text-content-secondary leading-relaxed">
@@ -73,7 +73,7 @@ export const ResumeView: React.FC = () => {
 
             {/* Core Competencies */}
             <div className="space-y-3">
-              <h3 className="font-display font-bold text-lg text-accent-purple uppercase tracking-wider">
+              <h3 className="font-display font-bold text-lg text-accent-lime uppercase tracking-wider">
                 Primary Superpowers & Technical Stack
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 font-code text-xs">
@@ -88,15 +88,15 @@ export const ResumeView: React.FC = () => {
 
             {/* Key Software Products */}
             <div className="space-y-4">
-              <h3 className="font-display font-bold text-lg text-accent-cyan uppercase tracking-wider">
-                Flagship Engineering Works & Case Studies
+              <h3 className="font-display font-bold text-lg text-accent-lime uppercase tracking-wider">
+                Engineering Works & Case Studies
               </h3>
               <div className="space-y-4">
                 {projects.map((proj) => (
                   <div key={proj.id} className="p-4 rounded-xl bg-surface-base border border-border-subtle space-y-2">
                     <div className="flex items-center justify-between">
                       <h4 className="font-display font-bold text-base text-content-primary">{proj.title}</h4>
-                      <span className="font-code text-xs text-accent-cyan">{proj.category}</span>
+                      <span className="font-code text-xs text-accent-lime">{proj.category}</span>
                     </div>
                     <p className="font-body text-xs text-content-secondary">{proj.tagline}</p>
                     <div className="flex flex-wrap gap-1 pt-1">

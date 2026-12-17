@@ -36,17 +36,17 @@ export const ConnectPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Connect &amp; Contact — Tanmoy Majumder (Tcode-Motion)"
+        title="Connect | Tanmoy Majumder"
         description="Official contact hub and verified identity directory for Tanmoy Majumder (Tcode-Motion). Connect via GitHub, Google Play Developer profile, Twitter/X, ORCID, about.me, or direct email."
         slug="connect"
-        breadcrumbs={[{ name: 'Connect', item: 'https://tanmoy.is-a.dev/connect' }]}
+        breadcrumbs={[{ name: 'Connect', item: 'https://tanmoy.is-a.dev/connect/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'ContactPage',
             '@id': 'https://tanmoy.is-a.dev/connect#page',
             name: 'Connect with Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/connect',
+            url: 'https://tanmoy.is-a.dev/connect/',
             description: 'Public identity profiles and communication channels for Tanmoy Majumder.',
             mainEntity: {
               '@type': 'Person',
@@ -118,7 +118,7 @@ export const ConnectPage: React.FC = () => {
 
               <a
                 href={`mailto:${profile.contactEmail}`}
-                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.4)] transition-all active:scale-95"
+                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all active:scale-95"
               >
                 Send Email &rarr;
               </a>

@@ -13,7 +13,14 @@
     "officialUrl": "https://satvora.me/",
     "downloadUrl": "https://satvora.me/download",
     "githubUrl": null,
-    "techStack": ["Android", "Kotlin", "Multimodal AI", "Computer Vision", "Offline SQLite / Room", "Jetpack"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Multimodal AI",
+      "Computer Vision",
+      "Offline SQLite / Room",
+      "Jetpack"
+    ],
     "summary": "Satvora AI is an evidence-informed AI nutrition companion and food photo scanner for Android. Built specifically with Indian dietary diversity in mind, it provides multimodal meal recognition, macro logging, and conversational wellness guidance with an offline-first privacy architecture.",
     "highlights": [
       "Multimodal meal scanning and portion estimation from camera photos",
@@ -39,7 +46,13 @@
     "officialUrl": "https://tanmoy.is-a.dev/apps/kinotix/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.kinotix.app",
     "githubUrl": "https://github.com/Tcode-Motion/kinotix",
-    "techStack": ["Android", "Kotlin", "Custom OpenGL ES Shaders", "Hardware Gyroscope Sensors", "Fluid Physics Engine"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Custom OpenGL ES Shaders",
+      "Hardware Gyroscope Sensors",
+      "Fluid Physics Engine"
+    ],
     "summary": "KinotiX is an Android live wallpaper engine published on Google Play. It transforms device home and lock screens with multi-layer 3D gyro parallax depth, touch-reactive interactive fluid physics, and curated AMOLED-optimized 4K visual themes.",
     "highlights": [
       "Real-time 3D parallax depth shifting using hardware accelerometer and gyroscope sensor input",
@@ -66,7 +79,10 @@
     "officialUrl": "https://apps.microsoft.com/detail/9phqg7g5p6d7?hl=en-US&gl=US",
     "downloadUrl": "https://apps.microsoft.com/detail/9phqg7g5p6d7?hl=en-US&gl=US",
     "githubUrl": null,
-    "techStack": ["Windows", "Microsoft Store"],
+    "techStack": [
+      "Windows",
+      "Microsoft Store"
+    ],
     "summary": "Zuri AI is published by Tanmoy Majumder on the Microsoft Store. It is free with in-app purchases, so visitors can install it directly from its official Store listing.",
     "highlights": [
       "Live on the Microsoft Store",
@@ -79,27 +95,29 @@
   {
     "id": "neosketch",
     "name": "NeoSketch",
-    "tagline": "Offline AI-Powered Artistic Photo Editor for Android & Windows",
+    "tagline": "Private Kotlin and C++ photo editing experiment",
     "category": "Photography & AI Tools",
-    "platform": "Android & Windows",
-    "packageId": "com.tcode.neosketch",
-    "status": "Experimental Open Source",
+    "platform": "Android",
+    "packageId": null,
+    "status": "Private experiment",
     "isReleased": false,
     "playStoreUrl": null,
     "testingUrl": null,
     "officialUrl": "https://tanmoy.is-a.dev/apps/neosketch/",
-    "downloadUrl": "https://github.com/Tcode-Motion/NeoSketch/releases",
-    "githubUrl": "https://github.com/Tcode-Motion/NeoSketch",
-    "techStack": ["Flutter", "Dart", "Rust Native Core", "Dart FFI", "ONNX Runtime", "DirectML / NNAPI"],
-    "summary": "NeoSketch is a privacy-first, offline image processing and artistic filter application. Built with a cross-platform Flutter UI connected via native Dart FFI to a Rust core executing ONNX neural network models entirely on-device without cloud dependencies.",
-    "highlights": [
-      "100% offline on-device neural style transfer and image enhancement",
-      "Zero cloud data transfers — photos never leave the user's hardware",
-      "High-speed zero-copy memory bridge between Dart and Rust native shared libraries",
-      "Hardware acceleration using NNAPI on Android and DirectML on Windows"
+    "downloadUrl": null,
+    "githubUrl": null,
+    "techStack": [
+      "Kotlin",
+      "C++",
+      "Android"
     ],
-    "architecture": "Flutter Canvas UI → Dart FFI Foreign Interface → Rust Processing Core → ONNX Inference Runtime (NNAPI/DirectML) → Framebuffer Output",
-    "testingDetails": "Open source research project verifying local neural inference performance across mobile and desktop chipsets."
+    "summary": "NeoSketch is a private photo editing experiment written in Kotlin with C++. It is not released and the source is not public.",
+    "highlights": [
+      "Private experiment, not released",
+      "Kotlin and C++ implementation"
+    ],
+    "architecture": "Kotlin app layer with a C++ core",
+    "testingDetails": "Private experiment. No public release."
   },
   {
     "id": "vortyx",
@@ -108,14 +126,22 @@
     "category": "Utilities",
     "platform": "Android",
     "packageId": "com.tcode.vortyx",
-    "status": "Open Source",
+    "status": "Website public, app source private",
     "isReleased": false,
     "playStoreUrl": null,
     "testingUrl": null,
     "officialUrl": "https://tanmoy.is-a.dev/apps/vortyx/",
-    "downloadUrl": "https://github.com/Tcode-Motion/Vortyx",
-    "githubUrl": "https://github.com/Tcode-Motion/Vortyx",
-    "techStack": ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Kotlin Coroutines", "OkHttp", "WorkManager"],
+    "downloadUrl": "https://techscript.is-a.dev/Vortyx/",
+    "githubUrl": null,
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Kotlin Coroutines",
+      "OkHttp",
+      "WorkManager"
+    ],
     "summary": "Vortyx is a high-performance Android media download manager engineered with modern Kotlin and Jetpack Compose. Features a clean Material 3 interface, concurrent multi-threaded downloads, smart file categorization, and resumable transfer management.",
     "highlights": [
       "Material 3 dynamic theming interface with fluid Compose animations",
@@ -124,32 +150,33 @@
       "Background processing managed via Android Jetpack WorkManager"
     ],
     "architecture": "Jetpack Compose UI → ViewModel & StateFlow → Download Dispatcher Service (WorkManager) → OkHttp HTTP Client → Scoped Storage SAF",
-    "testingDetails": "Active open source repository on GitHub under Tcode-Motion/Vortyx."
+    "testingDetails": "The Vortyx website is public. The app source is private."
   },
   {
-    "id": "cloudvault",
-    "name": "CloudVault",
-    "tagline": "Encrypted Android Cloud Storage Experience Powered by Telegram TDLib",
-    "category": "Cloud & Storage",
+    "id": "betadrive",
+    "name": "BetaDrive",
+    "tagline": "Android app in closed testing",
+    "category": "Android",
     "platform": "Android",
-    "packageId": "com.tcode.cloudvault",
-    "status": "Architecture Project",
+    "packageId": null,
+    "status": "Closed testing",
     "isReleased": false,
     "playStoreUrl": null,
+    "microsoftStoreUrl": null,
     "testingUrl": null,
-    "officialUrl": "https://tanmoy.is-a.dev/apps/cloudvault/",
-    "downloadUrl": "https://github.com/Tcode-Motion",
-    "githubUrl": "https://github.com/Tcode-Motion",
-    "techStack": ["Android", "Kotlin", "Jetpack Compose", "TDLib Native C++", "Room Database", "Coroutines", "Hilt"],
-    "summary": "CloudVault leverages Telegram's distributed cloud infrastructure via the TDLib native client library to provide a secure personal drive interface with folder navigation, chunked uploads, and local offline caching.",
-    "highlights": [
-      "Custom drive abstraction layer over Telegram protocol messages",
-      "Large file streaming and automatic chunk segmentation",
-      "Local metadata indexing and search powered by Room Database",
-      "Offline file caching with intelligent disk quota pruning"
+    "officialUrl": "https://tanmoy.is-a.dev/apps/betadrive/",
+    "downloadUrl": null,
+    "githubUrl": null,
+    "techStack": [
+      "Android"
     ],
-    "architecture": "Jetpack Compose UI → Repository Pattern → TDLib Native JNI Wrapper → Telegram MTProto Infrastructure",
-    "testingDetails": "Proof of concept verifying infinite object storage abstraction over messaging protocol architectures."
+    "summary": "BetaDrive is an Android app currently in closed testing on Google Play. It is not publicly released yet.",
+    "highlights": [
+      "In closed testing on Google Play",
+      "Not publicly released yet"
+    ],
+    "architecture": null,
+    "testingDetails": "Closed testing in progress."
   },
   {
     "id": "photoshield",
@@ -157,15 +184,20 @@
     "tagline": "Privacy-first Android photo protection, EXIF stripping & local vault utility",
     "category": "Privacy & Security",
     "platform": "Android",
-    "packageId": "com.tcode.photoshield",
-    "status": "Open Source",
+    "packageId": "com.tcodemotion.photokavach",
+    "status": "Private, closed testing",
     "isReleased": false,
     "playStoreUrl": null,
     "testingUrl": null,
     "officialUrl": "https://tanmoy.is-a.dev/apps/photoshield/",
-    "downloadUrl": "https://github.com/Tcode-Motion/PhotoShield",
-    "githubUrl": "https://github.com/Tcode-Motion/PhotoShield",
-    "techStack": ["Android", "Kotlin", "Jetpack Compose", "Scoped Storage"],
+    "downloadUrl": null,
+    "githubUrl": null,
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Scoped Storage"
+    ],
     "summary": "PhotoShield protects personal images on Android by stripping sensitive EXIF metadata and securing private photos locally on-device with zero cloud sync.",
     "highlights": [
       "One-tap EXIF GPS and device metadata removal before sharing",
@@ -173,7 +205,7 @@
       "Clean Material 3 Jetpack Compose interface"
     ],
     "architecture": "Compose UI → EXIF Sanitizer → Encrypted Local Vault",
-    "testingDetails": "Active open-source Android Kotlin project on GitHub."
+    "testingDetails": "PhotoShield is private and in closed testing on Google Play."
   },
   {
     "id": "wallverse",
@@ -189,7 +221,12 @@
     "officialUrl": "https://tanmoy.is-a.dev/apps/wallverse/",
     "downloadUrl": "https://github.com/Tcode-Motion/WallVerse",
     "githubUrl": "https://github.com/Tcode-Motion/WallVerse",
-    "techStack": ["Android", "Kotlin", "Jetpack Compose", "WallpaperManager"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "WallpaperManager"
+    ],
     "summary": "WallVerse is a fast Kotlin & Jetpack Compose wallpaper client featuring curated high-contrast AMOLED collections and instant home/lock screen application.",
     "highlights": [
       "Crisp Material 3 gallery with instant category filtering",
@@ -213,7 +250,12 @@
     "officialUrl": "https://tanmoy.is-a.dev/apps/docuglass/",
     "downloadUrl": "https://github.com/Tcode-Motion/DocuGlass",
     "githubUrl": "https://github.com/Tcode-Motion/DocuGlass",
-    "techStack": ["Android", "Kotlin", "Jetpack Compose", "PDF Renderer"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "PDF Renderer"
+    ],
     "summary": "DocuGlass is a fast, ad-free Android document scanning and PDF management utility focused on crisp edge enhancement and local-first storage.",
     "highlights": [
       "Ad-free, offline document capture and multi-page PDF export",

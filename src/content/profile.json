@@ -1,7 +1,11 @@
 {
   "name": "Tanmoy Majumder",
   "handle": "Tcode-Motion",
-  "aliases": ["Tcode-Motion", "Tanmoy", "tcodemotion"],
+  "aliases": [
+    "Tcode-Motion",
+    "Tanmoy",
+    "tcodemotion"
+  ],
   "title": "Coder, AI App Builder & Open Source Contributor",
   "roles": [
     "Compiler & Systems Enthusiast",
@@ -13,19 +17,19 @@
   "location": "West Bengal, India",
   "country": "India",
   "githubUsername": "Tcode-Motion",
-  "tagline": "Building programming languages, privacy-first mobile apps, and technical tools from scratch.",
-  "elevatorPitch": "I am Tanmoy Majumder (online alias Tcode-Motion) — a coder, AI app builder, and open source contributor from West Bengal, India. I specialize in Rust systems programming, Android mobile development (Kotlin & Flutter), and modern web architectures. I am the creator of TechScript (a plain-English programming language with a Rust compiler and bytecode VM) and developer of Android applications including KinotiX on Google Play and Satvora AI.",
-  "philosophy": "Software should be fast, transparent, and grounded in understanding every layer — from lexers and bytecodes to native mobile runtimes and accessible user interfaces.",
+  "tagline": "Building programming languages, privacy-first mobile apps, and technical tools.",
+  "elevatorPitch": "I am Tanmoy Majumder (online alias Tcode-Motion), a coder and AI app builder from West Bengal, India. I work with Rust, Kotlin for Android, TypeScript and React for the web, and Flutter. I am the creator of TechScript and the developer of KinotiX, Satvora AI and DockDeck.",
+  "philosophy": "Software should be fast, transparent, and grounded in understanding every layer, from lexers and bytecodes to native mobile runtimes and accessible user interfaces.",
   "contactEmail": "tcodemotion@gmail.com",
   "googlePlayDevId": "8946471561851740040",
   "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=8946471561851740040",
   "orcid": "https://orcid.org/0009-0007-9079-130X",
   "aboutMe": "https://about.me/Tanmoy.majumder",
   "superpowers": [
-    "Compiler Architecture: Creator of TechScript (custom Lexer, Parser, AST, Bytecode VM, and toolchain in Rust)",
-    "Android Development: Published KinotiX (4K Live & 3D Wallpaper) on Google Play and Satvora AI health scanner",
-    "Systems & Offline AI: Combining Rust FFI, ONNX runtime, and Flutter for offline neural processing in NeoSketch",
-    "Web Operating Systems: Architected NovOS with reactive window management and POSIX VFS over IndexedDB",
-    "Full-Stack & Open Source: 45+ repositories across Rust, Kotlin, TypeScript, Python, and Flutter"
+    "Compiler Architecture: Creator of TechScript (lexer, parser, AST, bytecode VM and toolchain in Rust)",
+    "Android Development: KinotiX and Satvora AI published on Google Play",
+    "Windows Software: DockDeck live on the Microsoft Store, Zuri AI published there too",
+    "Web: This portfolio and the Vortyx website in TypeScript and React",
+    "GitHub: 29 public repositories, checked 2026-12-17"
   ]
 }

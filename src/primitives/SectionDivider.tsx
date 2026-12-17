@@ -53,7 +53,7 @@ export const SectionDivider: React.FC<{ className?: string }> = ({ className = '
   return (
     <div ref={ref} className={`relative flex items-center justify-center py-8 ${className}`}>
       <div className="divider-line absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-[var(--border)] to-transparent origin-center" />
-      <div className="divider-dot relative z-10 w-2 h-2 rounded-full bg-[var(--accent-lime)] shadow-[0_0_12px_rgba(196,255,54,0.3)]" />
+      <div className="divider-dot relative z-10 w-2 h-2 rounded-full bg-[var(--accent-lime)] shadow-sm" />
     </div>
   );
 };

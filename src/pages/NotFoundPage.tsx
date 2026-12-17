@@ -8,9 +8,10 @@ export const NotFoundPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="404 — Page Not Found"
+        title="404, Page Not Found"
         description="The requested page route does not exist."
         slug="/404"
+        noindex
       />
 
       <div className="min-h-screen bg-[#090a0f] flex items-center justify-center px-6">
@@ -18,7 +19,7 @@ export const NotFoundPage: React.FC = () => {
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(99,102,241,0.08) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(196,255,54,0.04) 0%, transparent 70%)',
           }}
           aria-hidden="true"
         />
@@ -30,7 +31,7 @@ export const NotFoundPage: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
             className="font-display font-extrabold leading-none select-none mb-6"
-            style={{ fontSize: 'clamp(7rem, 20vw, 14rem)', color: 'rgba(99,102,241,0.12)' }}
+            style={{ fontSize: 'clamp(7rem, 20vw, 14rem)', color: 'rgba(148,163,184,0.15)' }}
             aria-hidden="true"
           >
             404

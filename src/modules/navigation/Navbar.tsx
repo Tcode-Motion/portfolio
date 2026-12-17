@@ -72,7 +72,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           <div className="relative w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 group-hover:scale-105 transition-transform shrink-0">
             <img
               src="/avatar.png"
-              alt=""
+              alt="Portrait of Tanmoy Majumder"
               className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
               width={32}
               height={32}
@@ -106,7 +106,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
                 onMouseEnter={() => playHover()}
                 className={`flex items-center gap-1.5 px-2.5 py-1.5 lg:px-3 rounded-full text-xs lg:text-[13px] font-display font-medium tracking-tight transition-all duration-200 active:scale-95 shrink-0 ${
                   active
-                    ? 'bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] shadow-[0_0_20px_rgba(196,255,54,0.45)] font-bold'
+                    ? 'bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] shadow-sm font-bold'
                     : isHomeItem && isNotHome
                     ? 'text-white bg-[#c4ff36]/15 hover:bg-[#c4ff36]/25 hover:text-[#c4ff36] border border-[#c4ff36]/30'
                     : 'text-white/75 hover:text-white hover:bg-white/[0.08] hover:scale-105'
@@ -144,7 +144,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           to="/connect"
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
-          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#a3e020] text-[#07090e] font-display text-xs font-bold shadow-[0_0_15px_rgba(196,255,54,0.35)] hover:shadow-[0_0_25px_rgba(196,255,54,0.55)] hover:scale-105 active:scale-95 transition-all shrink-0 ml-0.5"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#a3e020] text-[#07090e] font-display text-xs font-bold shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all shrink-0 ml-0.5"
         >
           <span>Contact</span>
           <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5]" />
@@ -173,7 +173,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           <div className="w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0">
             <img
               src="/avatar.png"
-              alt=""
+              alt="Portrait of Tanmoy Majumder"
               className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
               width={32}
               height={32}
@@ -196,7 +196,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             <Link
               to="/"
               onClick={() => playClick()}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] font-display font-bold text-xs shadow-[0_0_14px_rgba(196,255,54,0.4)] active:scale-95 transition-transform"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] font-display font-bold text-xs shadow-sm active:scale-95 transition-transform"
             >
               <Home className="w-3.5 h-3.5" />
               <span>Home</span>
@@ -244,7 +244,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           }}
           className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
             location.pathname === '/'
-              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-[0_0_12px_rgba(196,255,54,0.2)]'
+              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
           }`}
         >
@@ -261,7 +261,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           }}
           className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
             isCurrent('/projects')
-              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-[0_0_12px_rgba(196,255,54,0.2)]'
+              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
           }`}
         >
@@ -278,7 +278,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           }}
           className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
             isCurrent('/apps')
-              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-[0_0_12px_rgba(196,255,54,0.2)]'
+              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
           }`}
         >
@@ -295,7 +295,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           }}
           className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
             isCurrent('/techscript')
-              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-[0_0_12px_rgba(196,255,54,0.2)]'
+              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
           }`}
         >
@@ -312,7 +312,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           }}
           className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
             menuOpen
-              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-[0_0_12px_rgba(196,255,54,0.2)]'
+              ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
           }`}
           aria-label={menuOpen ? 'Close Navigation Menu' : 'Open Full Menu'}

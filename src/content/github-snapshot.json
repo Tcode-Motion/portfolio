@@ -1,24 +1,17 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-17",
   "username": "Tcode-Motion",
-  "publicRepoCount": 92,
-  "totalStars": 102,
-  "totalForks": 4,
-  "topLanguages": [
-    ["Kotlin", 22],
-    ["TypeScript", 19],
-    ["HTML", 14],
-    ["Python", 13],
-    ["JavaScript", 10],
-    ["Rust", 7]
-  ],
+  "publicRepoCount": 29,
+  "totalStars": 115,
+  "totalForks": 3,
+  "topLanguages": [],
   "featuredRepos": [
     {
       "name": "Vortyx",
       "description": "Modern Android media downloader and download manager built with Kotlin and Jetpack Compose.",
       "stars": 10,
       "language": "Kotlin / Compose",
-      "url": "https://github.com/Tcode-Motion/Vortyx"
+      "url": "https://techscript.is-a.dev/Vortyx/"
     },
     {
       "name": "os-wallpapers",
@@ -42,11 +35,11 @@
       "url": "https://github.com/Tcode-Motion/NovOS"
     },
     {
-      "name": "DeskMac",
-      "description": "DeskMac Pro — High-performance macOS Sequoia Desktop Environment and Dock for Windows 11, written in Rust.",
+      "name": "DockDeck",
+      "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026.",
       "stars": 0,
       "language": "Rust / Windows",
-      "url": "https://github.com/Tcode-Motion/DeskMac"
+      "url": "https://tanmoy.is-a.dev/projects/deskmac/"
     },
     {
       "name": "kinotix",
@@ -57,7 +50,7 @@
     },
     {
       "name": "satvora",
-      "description": "AI food scanner, barcode scanner, and nutrition tracker for Android — live on Google Play and satvora.me.",
+      "description": "AI food scanner, barcode scanner, and nutrition tracker for Android, live on Google Play and satvora.me.",
       "stars": 1,
       "language": "Android / AI",
       "url": "https://github.com/Tcode-Motion/satvora"

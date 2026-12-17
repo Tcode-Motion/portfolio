@@ -10,10 +10,10 @@ interface SecondaryGridProps {
 export const SecondaryProjectsGrid: React.FC<SecondaryGridProps> = ({ projects }) => {
   const getIcon = (id: string) => {
     switch (id) {
-      case 'nutrilens-ai': return <Sparkles className="w-4 h-4 text-accent-cyan" />;
-      case 'armenu-ai': return <Box className="w-4 h-4 text-accent-purple" />;
-      case 'wallvault': return <Layout className="w-4 h-4 text-accent-indigo" />;
-      default: return <Server className="w-4 h-4 text-accent-cyan" />;
+      case 'nutrilens-ai': return <Sparkles className="w-4 h-4 text-accent-lime" />;
+      case 'armenu-ai': return <Box className="w-4 h-4 text-accent-lime" />;
+      case 'wallvault': return <Layout className="w-4 h-4 text-accent-lime" />;
+      default: return <Server className="w-4 h-4 text-accent-lime" />;
     }
   };
 
@@ -33,14 +33,14 @@ export const SecondaryProjectsGrid: React.FC<SecondaryGridProps> = ({ projects }
           <GlassPanel
             key={project.id}
             glow
-            className="flex flex-col justify-between space-y-4 border-border-subtle hover:border-accent-cyan/40 transition-all"
+            className="flex flex-col justify-between space-y-4 border-border-subtle hover:border-accent-lime/40 transition-all"
           >
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <div className="p-2 rounded-lg bg-surface-raised border border-border-subtle">
                   {getIcon(project.id)}
                 </div>
-                <span className="font-code text-[10px] text-accent-cyan px-2 py-0.5 rounded bg-accent-cyan/10">
+                <span className="font-code text-[10px] text-accent-lime px-2 py-0.5 rounded bg-accent-lime/10">
                   {project.category}
                 </span>
               </div>
@@ -70,7 +70,7 @@ export const SecondaryProjectsGrid: React.FC<SecondaryGridProps> = ({ projects }
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 font-code text-xs text-accent-indigo hover:text-indigo-400 transition-colors pt-1"
+                className="flex items-center gap-1.5 font-code text-xs text-accent-lime hover:text-accent-lime transition-colors pt-1"
               >
                 <Github className="w-3.5 h-3.5" />
                 <span>View Code</span>

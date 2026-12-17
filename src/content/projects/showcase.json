@@ -4,13 +4,22 @@
     "featured": true,
     "layout": "featured",
     "title": "TechScript",
-    "tagline": "A modern, human-readable programming language and compiler toolchain built from scratch in Rust.",
+    "tagline": "A modern, human-readable programming language and compiler toolchain built in Rust.",
     "category": "Compiler • Programming Language",
     "color": "#c4ff36",
     "description": "TechScript is an open-source programming language designed to make source code read like clear, structured English while retaining systems-level performance. The ecosystem includes a native Rust compiler, lexer, recursive-descent parser, strict AST representation, stack-based bytecode virtual machine, package manager, and language server.",
     "problem": "Modern programming languages often enforce heavy punctuation syntax that obscures procedural intent, while high-level scripting languages lack deterministic native toolchains and integrated compilation pipelines.",
     "solution": "Engineered a complete 2.0 language specification and compiler driver ('tsc') in Rust using Cargo workspaces. Features keyword-delimited blocks (do/when/loop/end), strict type checking, intermediate bytecode representation, and a stack-based VM runtime.",
-    "techStack": ["Rust", "Cargo Workspaces", "Compiler Design", "AST", "Bytecode VM", "CLI Tooling", "WebAssembly", "TypeScript"],
+    "techStack": [
+      "Rust",
+      "Cargo Workspaces",
+      "Compiler Design",
+      "AST",
+      "Bytecode VM",
+      "CLI Tooling",
+      "WebAssembly",
+      "TypeScript"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/techscript",
     "githubRepo": "Tcode-Motion/techscript",
     "liveUrl": "https://techscript.is-a.dev/",
@@ -23,7 +32,7 @@
       "Interactive in-browser WebAssembly execution playground"
     ],
     "architecture": "Source (.txs) → Lexer (Tokens) → Parser (AST) → Semantic Analyzer → IR Lowering → Bytecode Compiler / LLVM Backend → VM Runtime / Native Binary",
-    "timeline": "2024 — Active",
+    "timeline": "2026, Active",
     "challenges": [
       "Implementing efficient stack frames and lexical scope resolution in a custom Rust VM",
       "Balancing plain-English readability with unambiguous grammar rules",
@@ -35,11 +44,31 @@
       "Arena-allocated syntax tree nodes to reduce heap allocation churn"
     ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Core Rust Lexer, Parser & Cargo Workspace Setup", "status": "completed" },
-      { "phase": "Phase 2", "title": "TechScript 2.0 AST Generator & Stack Bytecode VM Runtime", "status": "completed" },
-      { "phase": "Phase 3", "title": "Standard Library Modules & CLI Driver ('tsc')", "status": "completed" },
-      { "phase": "Phase 4", "title": "Interactive WebAssembly Compiler Sandbox", "status": "completed" },
-      { "phase": "Phase 5", "title": "LLVM Native IR Emitter & Language Server Protocol (LSP)", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Core Rust Lexer, Parser & Cargo Workspace Setup",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "TechScript 2.0 AST Generator & Stack Bytecode VM Runtime",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Standard Library Modules & CLI Driver ('tsc')",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 4",
+        "title": "Interactive WebAssembly Compiler Sandbox",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 5",
+        "title": "LLVM Native IR Emitter & Language Server Protocol (LSP)",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "playground"
   },
@@ -50,11 +79,19 @@
     "title": "Satvora AI",
     "tagline": "AI health coach, multimodal food photo scanner & calorie tracker for Android.",
     "category": "Mobile App • Health & AI",
-    "color": "#10b981",
+    "color": "#c4ff36",
     "description": "Satvora AI is an Android application that combines multimodal computer vision with a comprehensive nutritional taxonomy designed specifically for Indian dietary diversity. It lets users scan meals, track macros, and receive evidence-informed dietary dialogue while keeping personal journal data stored locally on-device.",
     "problem": "Most calorie tracking applications rely on Western-centric food databases, require tedious manual gram typing, and store sensitive personal biometrics on third-party servers.",
     "solution": "Built an Android-native application that leverages camera-based multimodal meal analysis, offline-first local SQLite/Room data architecture, and multi-lingual Indian dietary taxonomy.",
-    "techStack": ["Android", "Kotlin", "Multimodal AI", "Computer Vision", "Room Database", "Jetpack Compose", "Coroutines"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "Multimodal AI",
+      "Computer Vision",
+      "Room Database",
+      "Jetpack Compose",
+      "Coroutines"
+    ],
     "liveUrl": "https://satvora.me/",
     "playStoreUrl": "https://play.google.com/store/apps/details?id=com.Satvora.AI",
     "features": [
@@ -65,7 +102,7 @@
       "Evidence-informed dietary feedback with zero unsupported medical claims"
     ],
     "architecture": "Camera Scanner → Multimodal Vision Parser → Food Taxonomy Mapper → Local Room Database → Reactive Compose UI",
-    "timeline": "2025 — Live on Google Play",
+    "timeline": "2026, Live on Google Play",
     "challenges": [
       "Distinguishing complex multi-ingredient regional Indian dishes with diverse gravies",
       "Guaranteeing zero latency on low-end Android hardware via asynchronous background processing",
@@ -77,10 +114,26 @@
       "Asynchronous background image pre-processing with Kotlin Coroutines"
     ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Multimodal Food Scanner & Core Macro Calculation", "status": "completed" },
-      { "phase": "Phase 2", "title": "Regional Indian Dietary Database & Multi-Language Support", "status": "completed" },
-      { "phase": "Phase 3", "title": "Closed Testing & Regional Nutrition Accuracy Tuning", "status": "completed" },
-      { "phase": "Phase 4", "title": "Public Google Play Production Release & satvora.me", "status": "completed" }
+      {
+        "phase": "Phase 1",
+        "title": "Multimodal Food Scanner & Core Macro Calculation",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Regional Indian Dietary Database & Multi-Language Support",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Closed Testing & Regional Nutrition Accuracy Tuning",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 4",
+        "title": "Public Google Play Production Release & satvora.me",
+        "status": "completed"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -91,11 +144,18 @@
     "title": "KinotiX",
     "tagline": "Interactive 4K live & 3D parallax wallpaper engine published on Google Play.",
     "category": "Android App • Graphics Engine",
-    "color": "#f43f5e",
+    "color": "#c4ff36",
     "description": "KinotiX is an Android wallpaper engine published on the Google Play Store (com.kinotix.app). It provides dynamic 3D gyroscope parallax depth, interactive touch-reactive fluid simulations, AMOLED deep-black galleries, and transparent live camera backgrounds.",
     "problem": "Live wallpaper applications on mobile devices frequently cause severe battery drain, frame drops, and lack physical depth responsiveness.",
     "solution": "Built a custom OpenGL ES rendering engine in Kotlin with strict lifecycle hooks that completely suspends render loops when the device is locked or occluded.",
-    "techStack": ["Android", "Kotlin", "OpenGL ES", "Hardware Gyro Sensors", "Fluid Simulation", "WallpaperService"],
+    "techStack": [
+      "Android",
+      "Kotlin",
+      "OpenGL ES",
+      "Hardware Gyro Sensors",
+      "Fluid Simulation",
+      "WallpaperService"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/kinotix",
     "githubRepo": "Tcode-Motion/kinotix",
     "liveUrl": "https://play.google.com/store/apps/details?id=com.kinotix.app",
@@ -108,9 +168,9 @@
       "Automated battery saver mode suspending GPU calls when screen is off"
     ],
     "architecture": "Hardware Sensor Events → Physics Velocity Field → OpenGL ES Shader Pipeline → SurfaceHolder Canvas",
-    "timeline": "2024 — Published on Google Play",
+    "timeline": "2026, Published on Google Play",
     "challenges": [
-      "Maintaining smooth 60–120Hz display refresh rates while executing fluid physics shaders",
+      "Maintaining smooth 60-120Hz display refresh rates while executing fluid physics shaders",
       "Calibrating multi-axis sensor smoothing to avoid jitter during hand tremors"
     ],
     "optimizations": [
@@ -119,10 +179,26 @@
       "Zero background execution when device display is inactive"
     ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "OpenGL ES Gyro Parallax Core & WallpaperService Pipeline", "status": "completed" },
-      { "phase": "Phase 2", "title": "Touch Fluid Simulation & AMOLED Theme Library", "status": "completed" },
-      { "phase": "Phase 3", "title": "Google Play Production Store Deployment", "status": "completed" },
-      { "phase": "Phase 4", "title": "Custom User Video Import & 3D Layer Editor", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "OpenGL ES Gyro Parallax Core & WallpaperService Pipeline",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Touch Fluid Simulation & AMOLED Theme Library",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Google Play Production Store Deployment",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 4",
+        "title": "Custom User Video Import & 3D Layer Editor",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -133,11 +209,18 @@
     "title": "NovOS",
     "tagline": "A futuristic web-based desktop operating system with neomorphic window management.",
     "category": "Web OS • Operating System",
-    "color": "#38bdf8",
+    "color": "#c4ff36",
     "description": "NovOS is a complete web-based operating system providing a reactive desktop interface, draggable multi-window manager, POSIX virtual file system over IndexedDB, taskbar launcher, and built-in system utilities engineered in React and TypeScript.",
     "problem": "Standard web portfolios feel flat, static, and fail to demonstrate complex multi-entity state management, windowing systems, and filesystem architectures.",
     "solution": "Engineered a custom windowing engine with draggable floating viewports, virtual file system with persistent storage, theme customization, and an integrated suite of desktop applications.",
-    "techStack": ["React", "TypeScript", "Tailwind CSS", "Zustand", "IndexedDB", "Vite"],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "IndexedDB",
+      "Vite"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/NovOS",
     "githubRepo": "Tcode-Motion/NovOS",
     "liveUrl": "https://tcode-motion.github.io/NovOS/",
@@ -148,7 +231,7 @@
       "Built-in terminal emulator with custom shell commands and file manipulation utilities"
     ],
     "architecture": "React Desktop Shell → Window Focus Engine → IndexedDB VFS Layer → Zustand State Stores → Viewport Render",
-    "timeline": "2024 — Open Source",
+    "timeline": "2026, Open Source",
     "challenges": [
       "Managing focus states and dynamic z-index layers across multiple concurrent windows",
       "Ensuring 60fps window dragging and resizing performance with complex child layouts"
@@ -159,10 +242,26 @@
       "Lazy loading application sub-modules on demand"
     ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Reactive Window Manager & Snap Engine", "status": "completed" },
-      { "phase": "Phase 2", "title": "IndexedDB Virtual File System & File Previews", "status": "completed" },
-      { "phase": "Phase 3", "title": "Terminal Emulator & System Utilities", "status": "completed" },
-      { "phase": "Phase 4", "title": "In-Browser WebAssembly Application Sandbox", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Reactive Window Manager & Snap Engine",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "IndexedDB Virtual File System & File Previews",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Terminal Emulator & System Utilities",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 4",
+        "title": "In-Browser WebAssembly Application Sandbox",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -171,30 +270,33 @@
     "featured": false,
     "layout": "standard",
     "title": "NeoSketch",
-    "tagline": "Offline AI-powered artistic photo editor for Android and Windows.",
-    "category": "Mobile App • Flutter & Rust",
-    "color": "#00b4ab",
-    "description": "NeoSketch is an offline AI-powered artistic photo editor for Android and Windows built with Flutter, Rust, and the ONNX runtime for privacy-first on-device image processing.",
-    "problem": "Cloud-based photo editors compromise user privacy, introduce latency, and require constant high-speed internet connections.",
-    "solution": "Engineered an on-device image processing pipeline leveraging Flutter for UI, Rust for systems logic, and ONNX Runtime for local neural network inference.",
-    "techStack": ["Flutter", "Dart", "Rust", "ONNX Runtime", "Dart FFI", "Android", "Windows"],
-    "githubUrl": "https://github.com/Tcode-Motion/NeoSketch",
-    "githubRepo": "Tcode-Motion/NeoSketch",
-    "liveUrl": "https://tanmoy.is-a.dev/apps/neosketch/",
-    "features": [
-      "100% offline AI artistic filters and style transfer",
-      "Zero cloud data transfers — photos never leave the user's hardware",
-      "Cross-platform Flutter UI for Android and Windows",
-      "High-speed zero-copy memory bridge between Dart and Rust FFI"
+    "tagline": "Private Kotlin and C++ photo editing experiment.",
+    "category": "Mobile App, Private Experiment",
+    "color": "#c4ff36",
+    "description": "NeoSketch is a private photo editing experiment written in Kotlin with C++. It is not released and the source is not public.",
+    "problem": "Exploring on-device photo editing without sending photos to a server.",
+    "solution": "A private Kotlin and C++ experiment. No public release or source link.",
+    "techStack": [
+      "Kotlin",
+      "C++",
+      "Android"
     ],
-    "architecture": "Flutter UI → Dart FFI Bridge → Rust Processing Core → ONNX Neural Model Inference → Render Output",
-    "timeline": "2024",
-    "challenges": ["Optimizing ONNX neural model execution speed across heterogeneous mobile chipsets"],
-    "optimizations": ["Zero-copy memory sharing between Dart and Rust FFI buffers"],
+    "features": [
+      "Private experiment, not released",
+      "Kotlin and C++ implementation"
+    ],
+    "architecture": "Kotlin app layer with a C++ core",
+    "timeline": "2026",
+    "challenges": [
+      "Keeping image processing responsive on device"
+    ],
+    "optimizations": [],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Flutter UI & Cross-Platform Canvas Frame", "status": "completed" },
-      { "phase": "Phase 2", "title": "Rust FFI Bridge & ONNX Model Execution Core", "status": "completed" },
-      { "phase": "Phase 3", "title": "Batch Image Processing & Model Quantization", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Private prototype",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -205,13 +307,18 @@
     "title": "Vortyx",
     "tagline": "Modern Android media downloader and download manager built with Kotlin & Jetpack Compose.",
     "category": "Mobile App • Tool",
-    "color": "#f59e0b",
-    "description": "Vortyx is a high-performance Android media downloader and transfer manager built with modern Kotlin and Jetpack Compose. It provides multi-threaded chunked downloads, pause/resume capability, and smart directory organization.",
+    "color": "#c4ff36",
+    "description": "Vortyx is an Android media downloader and transfer manager built with Kotlin and Jetpack Compose. The website is public; the app source is private.",
     "problem": "Most media downloaders are cluttered with invasive advertisements, lack background transfer reliability, and suffer from poor Material Design standards.",
     "solution": "Engineered a lightweight, ad-free Android utility with Material 3 guidelines, Jetpack WorkManager background task management, and asynchronous I/O.",
-    "techStack": ["Kotlin", "Jetpack Compose", "Android SDK", "Material 3", "Coroutines", "WorkManager"],
-    "githubUrl": "https://github.com/Tcode-Motion/Vortyx",
-    "githubRepo": "Tcode-Motion/Vortyx",
+    "techStack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "Material 3",
+      "Coroutines",
+      "WorkManager"
+    ],
     "liveUrl": "https://techscript.is-a.dev/Vortyx/",
     "features": [
       "Material 3 dynamic theming interface with smooth Compose animations",
@@ -220,13 +327,29 @@
       "Background worker tasks utilizing Android Jetpack WorkManager"
     ],
     "architecture": "Compose UI → ViewModel StateFlow → WorkManager Dispatcher → OkHttp Network Engine → Scoped Storage",
-    "timeline": "2024",
-    "challenges": ["Managing reliable background download transfers across aggressive Android OEM battery optimizations"],
-    "optimizations": ["Non-blocking asynchronous network polling and I/O buffer streaming"],
+    "timeline": "2026",
+    "challenges": [
+      "Managing reliable background download transfers across aggressive Android OEM battery optimizations"
+    ],
+    "optimizations": [
+      "Non-blocking asynchronous network polling and I/O buffer streaming"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Core Kotlin Engine & Jetpack Compose UI", "status": "completed" },
-      { "phase": "Phase 2", "title": "Multi-threaded Download Manager & Storage Access Framework", "status": "completed" },
-      { "phase": "Phase 3", "title": "Speed Limiting & Batch Queue Management", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Core Kotlin Engine & Jetpack Compose UI",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Multi-threaded Download Manager & Storage Access Framework",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Speed Limiting & Batch Queue Management",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -237,11 +360,17 @@
     "title": "ARC Reactor 3D",
     "tagline": "Interactive 3D Iron Man ARC Reactor rendering engine in Three.js and GLSL shaders.",
     "category": "3D Graphics • WebGL",
-    "color": "#00f2fe",
+    "color": "#c4ff36",
     "description": "An interactive 3D WebGL experience rendering a high-detail Iron Man ARC Reactor with customizable energy core glow, rotating metallic mechanical rings, and dynamic lighting effects.",
     "problem": "Rendering complex mechanical models with glowing plasma cores requires heavy geometry and custom GLSL tuning for smooth 60fps web performance.",
     "solution": "Utilized custom GLSL fragment shaders and optimized Three.js geometries for realistic energy core glow and physical metallic rendering.",
-    "techStack": ["Three.js", "TypeScript", "WebGL", "GLSL Shaders", "Vite"],
+    "techStack": [
+      "Three.js",
+      "TypeScript",
+      "WebGL",
+      "GLSL Shaders",
+      "Vite"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/arc-reactor-3d",
     "githubRepo": "Tcode-Motion/arc-reactor-3d",
     "liveUrl": "https://tcode-motion.github.io/arc-reactor-3d/",
@@ -251,45 +380,29 @@
       "Interactive mouse and touch orbit controls"
     ],
     "architecture": "Three.js Scene Graph → GLSL Energy Core Shader → Metallic Ring Mesh → Canvas WebGLRenderer",
-    "timeline": "2024",
-    "challenges": ["Simulating realistic glowing energy core shaders at 60fps across mobile browsers"],
-    "optimizations": ["Instanced mesh rendering and uniform parameter caching"],
-    "roadmap": [
-      { "phase": "Phase 1", "title": "3D Mesh Geometry & Ring Physics Rotation Engine", "status": "completed" },
-      { "phase": "Phase 2", "title": "Custom GLSL Bloom Core Energy Shaders", "status": "completed" },
-      { "phase": "Phase 3", "title": "Audio-Reactive Pulse Mode Integration", "status": "in-progress" }
+    "timeline": "2026",
+    "challenges": [
+      "Simulating realistic glowing energy core shaders at 60fps across mobile browsers"
     ],
-    "interactiveType": "case-study"
-  },
-  {
-    "id": "aurora-os",
-    "featured": false,
-    "layout": "standard",
-    "title": "Aurora-OS.js",
-    "tagline": "Extensible web OS game and hacking simulator framework in TypeScript.",
-    "category": "Web OS • Game Framework",
-    "color": "#a855f7",
-    "description": "Aurora-OS.js is an extensible web OS game and hacking simulator framework providing a virtual operating system experience with scripting, sandboxed apps, interactive terminals, and gameplay mechanics.",
-    "problem": "Building complex web OS simulators requires huge boilerplate for process isolation and app sandboxing.",
-    "solution": "Built a modular web OS architecture with a virtual process scheduler, terminal emulator, and custom app registration system.",
-    "techStack": ["TypeScript", "React", "State Machine", "Canvas API", "WebGL"],
-    "githubUrl": "https://github.com/Tcode-Motion/Aurora-OS.js",
-    "githubRepo": "Tcode-Motion/Aurora-OS.js",
-    "liveUrl": "https://mental-os.github.io/Aurora-OS.js/",
-    "features": [
-      "Virtual process scheduler and application execution framework",
-      "Extensible terminal interface with custom command scripts",
-      "Glassmorphism UI design system",
-      "Sandboxed gameplay and hacking simulator mechanics"
+    "optimizations": [
+      "Instanced mesh rendering and uniform parameter caching"
     ],
-    "architecture": "Virtual Kernel → Shell → App Sandbox → Window Manager → Viewport",
-    "timeline": "2024",
-    "challenges": ["Sandboxing virtual app execution without polluting global scope"],
-    "optimizations": ["Dynamic module imports for app packages"],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Virtual Kernel & Shell Execution Framework", "status": "completed" },
-      { "phase": "Phase 2", "title": "Pluggable Terminal Emulator & Command Engine", "status": "completed" },
-      { "phase": "Phase 3", "title": "App Sandboxing & Interactive Gameplay Mechanics", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "3D Mesh Geometry & Ring Physics Rotation Engine",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Custom GLSL Bloom Core Energy Shaders",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Audio-Reactive Pulse Mode Integration",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -300,11 +413,16 @@
     "title": "OS Wallpapers",
     "tagline": "Curated collection of minimalist wallpapers tailored for operating system interfaces.",
     "category": "Design Assets • Collection",
-    "color": "#ec4899",
+    "color": "#c4ff36",
     "description": "A hand-crafted collection of ambient wallpapers and background textures designed specifically for custom Linux setups, Android ROMs, and desktop operating systems.",
     "problem": "Standard desktop backgrounds clash with developer IDEs and dark mode UI elements.",
     "solution": "Curated a dedicated set of deep-contrast, low-distraction background assets optimized for OLED displays.",
-    "techStack": ["Design", "Vector Art", "Digital Media", "GitHub Pages"],
+    "techStack": [
+      "Design",
+      "Vector Art",
+      "Digital Media",
+      "GitHub Pages"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/os-wallpapers",
     "githubRepo": "Tcode-Motion/os-wallpapers",
     "liveUrl": "https://tcode-motion.github.io/os-wallpapers/",
@@ -314,12 +432,24 @@
       "Multiple aspect ratio formats (16:9, 21:9, Mobile)"
     ],
     "architecture": "Vector Source → Export Engine → Asset Repository → GitHub Pages",
-    "timeline": "2024",
-    "challenges": ["Maintaining consistent color palettes across display types"],
-    "optimizations": ["Lossless PNG & WebP compression"],
+    "timeline": "2026",
+    "challenges": [
+      "Maintaining consistent color palettes across display types"
+    ],
+    "optimizations": [
+      "Lossless PNG & WebP compression"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Minimalist OLED Dark Wallpaper Collection", "status": "completed" },
-      { "phase": "Phase 2", "title": "Multi-Aspect Ratio Optimization Pipeline", "status": "completed" }
+      {
+        "phase": "Phase 1",
+        "title": "Minimalist OLED Dark Wallpaper Collection",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Multi-Aspect Ratio Optimization Pipeline",
+        "status": "completed"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -327,17 +457,21 @@
     "id": "deskmac",
     "featured": true,
     "layout": "featured",
-    "title": "DeskMac Pro",
-    "tagline": "High-performance macOS Sequoia desktop environment and dock for Windows 11, written in Rust.",
-    "category": "Desktop App • Rust & Windows",
-    "color": "#38bdf8",
-    "description": "DeskMac Pro brings a fluid, native macOS Sequoia-inspired dock, menu bar, and window workflow to Windows 11. Engineered in Rust for minimal memory overhead, 120Hz animations, and native Win32 shell integration. DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. An optional DockDeck Pro lifetime unlock is available inside the same app for $10.99, or Rs. 499 in India.",
+    "title": "DockDeck",
+    "tagline": "A macOS-style dock for Windows 11, live on the Microsoft Store.",
+    "category": "Desktop App, Rust and Windows",
+    "color": "#c4ff36",
+    "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. A DockDeck Pro lifetime unlock is prepared and will roll out in an upcoming update; it is not available yet.",
     "problem": "Windows desktop customization tools often rely on heavy Electron shells or legacy scripting engines that consume excessive RAM and stutter under high-refresh displays.",
-    "solution": "Built a native Rust core interfacing directly with Windows DWM and Win32 APIs to render hardware-accelerated dock physics, app switching, and instant launcher overlays.",
-    "techStack": ["Rust", "Windows 11", "Win32 API", "DWM", "Microsoft Store", "GPU Rendering"],
-    "githubUrl": "https://github.com/Tcode-Motion/DeskMac",
-    "githubRepo": "Tcode-Motion/DeskMac",
-    "liveUrl": "https://github.com/Tcode-Motion/DeskMac",
+    "solution": "Built with a native Rust core using Windows APIs for dock behaviour and app switching.",
+    "techStack": [
+      "Rust",
+      "Windows 11",
+      "Win32 API",
+      "DWM",
+      "Microsoft Store",
+      "GPU Rendering"
+    ],
     "features": [
       "Native Rust desktop dock with smooth magnification physics and 120Hz frame pacing",
       "Top system menu bar with live tray, media, and workspace status",
@@ -345,13 +479,29 @@
       "Packaged for Microsoft Store distribution on Windows 11"
     ],
     "architecture": "Win32 Shell Hook → Rust Event Loop → DWM Composition Layer → Hardware-Accelerated Dock & Menu Bar",
-    "timeline": "2026 — Microsoft Store Submission",
-    "challenges": ["Synchronizing Win32 window focus hooks without blocking foreground input"],
-    "optimizations": ["Zero-allocation message loop and GPU-composited dock surfaces"],
+    "timeline": "2026, live on the Microsoft Store",
+    "challenges": [
+      "Synchronizing Win32 window focus hooks without blocking foreground input"
+    ],
+    "optimizations": [
+      "Zero-allocation message loop and GPU-composited dock surfaces"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Rust Win32 Shell Hook & Dock Physics Core", "status": "completed" },
-      { "phase": "Phase 2", "title": "macOS Sequoia Visual System & Menu Bar", "status": "completed" },
-      { "phase": "Phase 3", "title": "Microsoft Partner Center Store Packaging", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Rust dock core",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Microsoft Store release",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 3",
+        "title": "DockDeck Pro unlock in an upcoming update",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -362,26 +512,45 @@
     "title": "LynqDrop",
     "tagline": "Fast, secure cross-platform local & zero-install browser file sharing.",
     "category": "Networking • Cross-Platform",
-    "color": "#10b981",
-    "description": "LynqDrop enables instant, zero-install file transfers between phones, laptops, and browsers over local networks and peer-to-peer channels. Combines a lightweight browser receiver with native Flutter/Dart clients for high-throughput encrypted sharing.",
+    "color": "#c4ff36",
+    "description": "LynqDrop is a local file sharing app built with Flutter on the LocalSend core.",
     "problem": "Transferring large files across Android, Windows, and macOS usually requires cloud uploads, account logins, or installing matching apps on every device.",
     "solution": "Engineered a zero-install local discovery and streaming transfer protocol where any device can send or receive files directly via browser or native app.",
-    "techStack": ["JavaScript", "Dart", "Flutter", "WebSockets", "Local HTTP", "P2P"],
+    "techStack": [
+      "JavaScript",
+      "Dart",
+      "Flutter",
+      "WebSockets",
+      "Local HTTP",
+      "P2P"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/lynqdrop",
     "githubRepo": "Tcode-Motion/lynqdrop",
     "liveUrl": "https://github.com/Tcode-Motion/lynqdrop",
     "features": [
-      "Zero-install browser receiver — scan QR or open local link to transfer immediately",
+      "Zero-install browser receiver, scan QR or open local link to transfer immediately",
       "Cross-platform support across Android, Windows, and web browsers",
       "Direct LAN streaming without third-party cloud storage or size caps"
     ],
     "architecture": "Local Discovery → Encrypted Chunk Stream → Browser WebSocket / Native Dart Client",
-    "timeline": "2026 — Open Source",
-    "challenges": ["Handling multi-gigabyte browser stream backpressure across mobile Safari and Chrome"],
-    "optimizations": ["Chunked binary WebSocket frames with adaptive buffer sizing"],
+    "timeline": "2026, Open Source",
+    "challenges": [
+      "Handling multi-gigabyte browser stream backpressure across mobile Safari and Chrome"
+    ],
+    "optimizations": [
+      "Chunked binary WebSocket frames with adaptive buffer sizing"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Zero-Install Browser Transfer Engine", "status": "completed" },
-      { "phase": "Phase 2", "title": "Cross-Platform Dart/Flutter Client Core", "status": "completed" }
+      {
+        "phase": "Phase 1",
+        "title": "Zero-Install Browser Transfer Engine",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Cross-Platform Dart/Flutter Client Core",
+        "status": "completed"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -392,11 +561,17 @@
     "title": "VeloMap",
     "tagline": "Zero-API multi-language project knowledge graph, plain-English file explainer, and workflow generator.",
     "category": "Developer Tool • AST & Graph",
-    "color": "#8b5cf6",
-    "description": "VeloMap statically parses multi-language repositories offline — with zero external LLM API calls — to generate interactive dependency knowledge graphs, plain-English file summaries, and automated workflow maps.",
+    "color": "#c4ff36",
+    "description": "VeloMap statically parses multi-language repositories offline, with zero external LLM API calls, to generate interactive dependency knowledge graphs, plain-English file summaries, and automated workflow maps.",
     "problem": "Onboarding onto unfamiliar multi-language codebases is slow, and AI code-mapping tools often require expensive API keys or upload proprietary source code.",
     "solution": "Built a fast, deterministic local analyzer in JavaScript that extracts symbols, imports, and architectural layers into an explorable knowledge graph.",
-    "techStack": ["JavaScript", "Static Analysis", "AST", "Knowledge Graph", "CLI"],
+    "techStack": [
+      "JavaScript",
+      "Static Analysis",
+      "AST",
+      "Knowledge Graph",
+      "CLI"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/velomap",
     "githubRepo": "Tcode-Motion/velomap",
     "liveUrl": "https://github.com/Tcode-Motion/velomap",
@@ -406,12 +581,24 @@
       "Automated dependency graph and workflow generation"
     ],
     "architecture": "Repo Scanner → Multi-Language Parser → Dependency Graph Builder → Interactive Visualizer",
-    "timeline": "2026 — Open Source",
-    "challenges": ["Supporting heterogeneous module resolution rules without language-server overhead"],
-    "optimizations": ["Incremental file hashing and parallel AST traversal"],
+    "timeline": "2026, Open Source",
+    "challenges": [
+      "Supporting heterogeneous module resolution rules without language-server overhead"
+    ],
+    "optimizations": [
+      "Incremental file hashing and parallel AST traversal"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Multi-Language Scanner & Dependency Graph", "status": "completed" },
-      { "phase": "Phase 2", "title": "Plain-English Explainer & Workflow Export", "status": "completed" }
+      {
+        "phase": "Phase 1",
+        "title": "Multi-Language Scanner & Dependency Graph",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Plain-English Explainer & Workflow Export",
+        "status": "completed"
+      }
     ],
     "interactiveType": "case-study"
   },
@@ -422,11 +609,17 @@
     "title": "TinyForge 3D",
     "tagline": "Lightweight Rust 3D game editor built on the Fyrox engine.",
     "category": "3D Graphics • Rust Engine",
-    "color": "#f97316",
+    "color": "#c4ff36",
     "description": "TinyForge 3D is a lightweight, fast-booting 3D scene and game editor built in Rust on top of the Fyrox engine, focused on responsive viewport manipulation and clean asset workflows.",
     "problem": "Full-featured 3D game editors often take minutes to cold-start and consume gigabytes of memory for small prototypes.",
     "solution": "Leveraged Rust and the Fyrox engine to create a lean, native 3D editor with instant startup and direct scene serialization.",
-    "techStack": ["Rust", "Fyrox", "3D Graphics", "Scene Graph", "Game Tooling"],
+    "techStack": [
+      "Rust",
+      "Fyrox",
+      "3D Graphics",
+      "Scene Graph",
+      "Game Tooling"
+    ],
     "githubUrl": "https://github.com/Tcode-Motion/TinyForge-3D",
     "githubRepo": "Tcode-Motion/TinyForge-3D",
     "liveUrl": "https://github.com/Tcode-Motion/TinyForge-3D",
@@ -436,12 +629,24 @@
       "Fast cold-start and low memory footprint"
     ],
     "architecture": "Fyrox Engine Core → Scene Graph → Native Editor UI → Asset Pipeline",
-    "timeline": "2026 — Open Source",
-    "challenges": ["Keeping editor gizmo interactions responsive alongside real-time 3D rendering"],
-    "optimizations": ["Retained-mode scene state with selective viewport redraws"],
+    "timeline": "2026, Open Source",
+    "challenges": [
+      "Keeping editor gizmo interactions responsive alongside real-time 3D rendering"
+    ],
+    "optimizations": [
+      "Retained-mode scene state with selective viewport redraws"
+    ],
     "roadmap": [
-      { "phase": "Phase 1", "title": "Fyrox Viewport & Scene Inspector", "status": "completed" },
-      { "phase": "Phase 2", "title": "Prefab & Material Workflow", "status": "in-progress" }
+      {
+        "phase": "Phase 1",
+        "title": "Fyrox Viewport & Scene Inspector",
+        "status": "completed"
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Prefab & Material Workflow",
+        "status": "in-progress"
+      }
     ],
     "interactiveType": "case-study"
   }

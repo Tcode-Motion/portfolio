@@ -9,8 +9,8 @@ import type { ProjectData } from '@/core/content/types';
 
 const PROJECT_ACCENTS: Record<string, string> = {
   'techscript': '#c4ff36',
-  'aurora-music': '#8b5cf6',
-  'cloudvault': '#22d3ee',
+  'minivibe': '#c4ff36',
+  'betadrive': '#c4ff36',
 };
 
 // ─── 3D Globe with Surface Orbital Nodes ───
@@ -26,7 +26,7 @@ function GlobeCore({ rotationAngle }: { rotationAngle: number }) {
     const pos = new Float32Array(count * 3);
     const col = new Float32Array(count * 3);
     const colorLime = new THREE.Color('#c4ff36');
-    const colorPurple = new THREE.Color('#8b5cf6');
+    const colorPurple = new THREE.Color('#c4ff36');
 
     for (let i = 0; i < count; i++) {
       const phi = Math.acos(-1 + (2 * i) / count);
@@ -98,12 +98,12 @@ function GlobeCore({ rotationAngle }: { rotationAngle: number }) {
       />
       <primitive
         ref={ring2Ref}
-        object={new THREE.LineLoop(ringGeo2, new THREE.LineBasicMaterial({ color: '#8b5cf6', transparent: true, opacity: 0.4 }))}
+        object={new THREE.LineLoop(ringGeo2, new THREE.LineBasicMaterial({ color: '#c4ff36', transparent: true, opacity: 0.4 }))}
         rotation={[-0.7, 0.7, -0.3]}
       />
 
       <pointLight color="#c4ff36" intensity={2} distance={8} position={[-2, 2, 2]} />
-      <pointLight color="#8b5cf6" intensity={1.5} distance={8} position={[2, -2, -2]} />
+      <pointLight color="#c4ff36" intensity={1.5} distance={8} position={[2, -2, -2]} />
     </group>
   );
 }

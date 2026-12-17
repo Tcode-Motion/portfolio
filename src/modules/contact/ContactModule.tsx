@@ -82,10 +82,10 @@ ${formData.message}`;
   const renderSocialIcon = (iconName: string) => {
     const name = iconName.toLowerCase();
     if (name.includes('github')) return <Github className="w-4 h-4 text-[#c4ff36]" />;
-    if (name.includes('twitter') || name.includes('x')) return <Twitter className="w-4 h-4 text-[#38bdf8]" />;
-    if (name.includes('discord') || name.includes('message')) return <MessageSquare className="w-4 h-4 text-[#a855f7]" />;
+    if (name.includes('twitter') || name.includes('x')) return <Twitter className="w-4 h-4 text-[#e2e8f0]" />;
+    if (name.includes('discord') || name.includes('message')) return <MessageSquare className="w-4 h-4 text-[#c4ff36]" />;
     if (name.includes('youtube')) return <Youtube className="w-4 h-4 text-[#ef4444]" />;
-    if (name.includes('instagram')) return <Instagram className="w-4 h-4 text-[#ec4899]" />;
+    if (name.includes('instagram')) return <Instagram className="w-4 h-4 text-[#d4c5a9]" />;
     return <Mail className="w-4 h-4 text-[#c4ff36]" />;
   };
 
@@ -114,7 +114,7 @@ ${formData.message}`;
             <FadeIn delay={0.1}>
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl tracking-heading leading-heading mb-4 text-white font-bold">
                 Let's build<br />
-                something <span className="text-gradient-lime">extraordinary</span>
+                something <span className="text-gradient-lime">useful</span>
               </h2>
             </FadeIn>
           </motion.div>
@@ -218,7 +218,7 @@ ${formData.message}`;
 
                     <motion.button
                       type="submit"
-                      className="w-full sm:w-auto px-8 py-3.5 bg-[#c4ff36] text-[#050505] font-bold text-sm rounded-full hover:shadow-[0_0_30px_rgba(196,255,54,0.35)] transition-all active:scale-95"
+                      className="w-full sm:w-auto px-8 py-3.5 bg-[#c4ff36] text-[#050505] font-bold text-sm rounded-full hover:shadow-md transition-all active:scale-95"
                       whileTap={{ scale: 0.98 }}
                     >
                       {submitted ? '✓ Opening Email...' : 'Send Message'}

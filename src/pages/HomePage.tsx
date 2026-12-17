@@ -14,7 +14,7 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Tanmoy Majumder | Coder, AI App Builder & Open Source"
+        title="Tanmoy Majumder | Software Engineer & Creator"
         description="Official developer portfolio & knowledge hub of Tanmoy Majumder (Tcode-Motion). Creator of TechScript (Rust language & compiler) and Android developer of KinotiX on Google Play and Satvora AI."
         slug=""
         jsonLd={[
@@ -25,7 +25,7 @@ export const HomePage: React.FC = () => {
             name: 'Tanmoy Majumder',
             alternateName: 'Tcode-Motion',
             url: 'https://tanmoy.is-a.dev/',
-            description: 'Official portfolio and technical knowledge hub for Tanmoy Majumder — creator of TechScript, Android app builder, and open source engineer.',
+            description: 'Official portfolio and technical knowledge hub for Tanmoy Majumder, creator of TechScript, Android app builder, and open source engineer.',
             publisher: {
               '@type': 'Person',
               '@id': 'https://tanmoy.is-a.dev/#person',
@@ -73,7 +73,7 @@ export const HomePage: React.FC = () => {
                 name: 'What is TechScript?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'TechScript is an open-source programming language created by Tanmoy Majumder and built from scratch in Rust. It features a custom lexer, recursive-descent parser, strict AST, bytecode VM, package manager foundation, and an integrated CLI driver.'
+                  text: 'TechScript is an open-source programming language created by Tanmoy Majumder and built in Rust. It features a custom lexer, recursive-descent parser, strict AST, bytecode VM, package manager foundation, and an integrated CLI driver.'
                 }
               },
               {
@@ -112,7 +112,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
-                Featured Flagship Works
+                Featured Works
               </h2>
             </div>
             <Link
@@ -278,8 +278,8 @@ export const HomePage: React.FC = () => {
         <section className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16">
           <div className="mb-10 pb-4 border-b border-white/10">
             <div className="flex items-center gap-2 mb-2">
-              <span className="w-2 h-2 rounded-full bg-[#06b6d4]" />
-              <span className="font-code text-xs text-[#06b6d4] uppercase tracking-wider font-semibold">
+              <span className="w-2 h-2 rounded-full bg-[#94a3b8]" />
+              <span className="font-code text-xs text-[#94a3b8] uppercase tracking-wider font-semibold">
                 Contextual Engineering
               </span>
             </div>
@@ -287,7 +287,7 @@ export const HomePage: React.FC = () => {
               Built With: Technology Relationships
             </h2>
             <p className="text-sm text-[#94a3b8] max-w-2xl mt-2">
-              Meaningful technologies mapped directly to the verified software I have built with them — no arbitrary numeric skill percentages.
+              Meaningful technologies mapped directly to the verified software I have built with them, no arbitrary numeric skill percentages.
             </p>
           </div>
 
@@ -337,14 +337,14 @@ export const HomePage: React.FC = () => {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-2 h-2 rounded-full bg-[#c4ff36]" />
                   <span className="font-code text-xs text-[#c4ff36] uppercase tracking-wider font-semibold">
-                    Open Source Telemetry
+                    GitHub Snapshot
                   </span>
                 </div>
                 <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
                   GitHub Engine Snapshot
                 </h2>
                 <p className="text-xs sm:text-sm text-[#94a3b8] mt-1">
-                  Cached build-time data directly from GitHub API (Last synced: {gh.lastUpdated}).
+                  GitHub numbers checked on {gh.lastUpdated}: 29 public repositories, 115 stars, 3 forks.
                 </p>
               </div>
 
@@ -352,7 +352,7 @@ export const HomePage: React.FC = () => {
                 href={`https://github.com/${gh.username}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.35)] transition-all active:scale-95 inline-flex items-center gap-2 shrink-0"
+                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all active:scale-95 inline-flex items-center gap-2 shrink-0"
               >
                 <span>View GitHub Profile</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -378,7 +378,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-[#080d1a]">
-                <span className="font-display font-bold text-3xl text-[#06b6d4] block">
+                <span className="font-display font-bold text-3xl text-[#94a3b8] block">
                   {gh.totalForks}
                 </span>
                 <span className="font-code text-[11px] text-[#94a3b8] uppercase tracking-wider">
@@ -386,11 +386,11 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-[#080d1a]">
-                <span className="font-display font-bold text-3xl text-[#8b5cf6] block">
-                  100%
+                <span className="font-display font-bold text-3xl text-[#c4ff36] block">
+                  {gh.lastUpdated}
                 </span>
                 <span className="font-code text-[11px] text-[#94a3b8] uppercase tracking-wider">
-                  Open Source Code
+                  Metrics Checked
                 </span>
               </div>
             </div>

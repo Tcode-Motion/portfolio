@@ -9,7 +9,7 @@ export const BlogPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Technical Articles & Engineering Blog"
+        title="Blog | Tanmoy Majumder"
         description="Articles on compiler design, Rust, WebGL shaders, React performance optimization, and AI application development by Tanmoy Majumder."
         slug="/blog"
       />
@@ -17,7 +17,7 @@ export const BlogPage: React.FC = () => {
       <div className="py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <FadeIn direction="up">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent-purple/10 border border-accent-purple/30 font-code text-xs text-accent-purple">
+            <div className="inline-flex items-center gap-2 font-code text-xs text-accent-lime">
               <BookOpen className="w-3.5 h-3.5" />
               <span>Engineering Writing & Insights</span>
             </div>
@@ -39,7 +39,7 @@ export const BlogPage: React.FC = () => {
         {/* Blog Post List Placeholder */}
         <FadeIn direction="up" delay={0.3}>
           <GlassPanel glow className="p-8 space-y-4 bg-surface-raised border-border-subtle">
-            <div className="flex items-center gap-2 font-code text-xs text-accent-cyan">
+            <div className="flex items-center gap-2 font-code text-xs text-accent-lime">
               <Sparkles className="w-4 h-4" />
               <span>Upcoming Article Release</span>
             </div>
@@ -50,7 +50,7 @@ export const BlogPage: React.FC = () => {
               A comprehensive technical exploration of designing a Lexer, Parser, Abstract Syntax Tree generator, and Stack VM runtime engine for TechScript.
             </p>
             <div className="pt-2">
-              <Link to="/techscript" className="inline-flex items-center gap-2 text-accent-indigo font-code text-xs hover:underline">
+              <Link to="/techscript" className="inline-flex items-center gap-2 text-accent-lime font-code text-xs hover:underline">
                 <span>Explore TechScript Playground</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>

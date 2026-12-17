@@ -8,14 +8,14 @@ import { useGithubStats } from '@/hooks/useGithubStats';
 const GITHUB_USER = 'Tcode-Motion';
 
 const LANG_COLORS: Record<string, string> = {
-  TypeScript: '#38bdf8',
+  TypeScript: '#e2e8f0',
   Dart: '#00b4ab',
-  Python: '#ec4899',
+  Python: '#d4c5a9',
   JavaScript: '#f7df1e',
   Rust: '#c4ff36',
   Shell: '#89e051',
   HTML: '#e34c26',
-  CSS: '#8b5cf6',
+  CSS: '#c4ff36',
   Kotlin: '#A97BFF',
   Java: '#b07219',
   'C++': '#f34b7d',
@@ -36,12 +36,12 @@ export const GithubEngineModule: React.FC = () => {
   });
   const y = useTransform(scrollYProgress, [0, 1], [40, -40]);
 
-  // Intelligent ranking logic: Flagships & stars first, profile site repo last
+  // Intelligent ranking logic: Projects & stars first, profile site repo last
   const getRepoRank = (repo: any): number => {
     const nameLower = (repo.name || '').toLowerCase();
     if (nameLower.includes('github.io') || nameLower === 'tcode-motion') return 999;
-    const isFlagship = FLAGSHIP_REPOS.some(f => nameLower.includes(f));
-    if (isFlagship) return 1;
+    const isFeatured = FLAGSHIP_REPOS.some(f => nameLower.includes(f));
+    if (isFeatured) return 1;
     if (repo.stargazers_count > 0 && repo.description) return 2;
     if (repo.description) return 3;
     return 4;
@@ -66,7 +66,7 @@ export const GithubEngineModule: React.FC = () => {
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[850px] pointer-events-none opacity-25"
         style={{
-          background: 'radial-gradient(circle, rgba(196,255,54,0.06) 0%, rgba(139,92,246,0.03) 50%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(196,255,54,0.06) 0%, rgba(196,255,54,0.03) 50%, transparent 70%)',
         }}
       />
 
@@ -106,7 +106,7 @@ export const GithubEngineModule: React.FC = () => {
                   { label: 'Languages', value: topLangs.length },
                 ].map((stat) => (
                   <div key={stat.label} className="flex flex-col p-2">
-                    <span className="font-display text-3xl sm:text-4xl text-[#c4ff36] font-bold drop-shadow-[0_0_10px_rgba(196,255,54,0.3)]">
+                    <span className="font-display text-3xl sm:text-4xl text-[#c4ff36] font-bold drop-shadow-sm">
                       {stat.value}
                     </span>
                     <span className="text-[10px] font-code uppercase tracking-widest text-[#94a3b8] mt-1">
@@ -259,7 +259,7 @@ export const GithubEngineModule: React.FC = () => {
                         </span>
                       )}
                       {repo.forks_count > 0 && (
-                        <span className="flex items-center gap-1 text-[#38bdf8]">
+                        <span className="flex items-center gap-1 text-[#e2e8f0]">
                           <GitFork className="w-3.5 h-3.5" /> {repo.forks_count}
                         </span>
                       )}
@@ -294,7 +294,7 @@ export const GithubEngineModule: React.FC = () => {
                 href={githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 text-xs font-code font-bold rounded-full border border-[#c4ff36]/40 text-[#c4ff36] bg-[#c4ff36]/10 hover:bg-[#c4ff36] hover:text-black transition-all shadow-[0_0_20px_rgba(196,255,54,0.15)]"
+                className="inline-flex items-center gap-2.5 px-6 py-3 text-xs font-code font-bold rounded-full border border-[#c4ff36]/40 text-[#c4ff36] bg-[#c4ff36]/10 hover:bg-[#c4ff36] hover:text-black transition-all shadow-sm"
               >
                 <span>View All ({sortedRepos.length}) on GitHub</span>
                 <ArrowUpRight className="w-4 h-4" />

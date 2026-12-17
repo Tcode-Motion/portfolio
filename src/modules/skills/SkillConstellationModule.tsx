@@ -14,33 +14,33 @@ const CATEGORIES: Record<string, { label: string; color: string; bg: string; bor
   languages: {
     label: 'Languages',
     color: '#c4ff36',
-    bg: 'rgba(196, 255, 54, 0.08)',
-    border: 'rgba(196, 255, 54, 0.35)',
-    glow: 'rgba(196, 255, 54, 0.25)',
+    bg: 'rgba(196, 255, 54, 0.06)',
+    border: 'rgba(196, 255, 54, 0.3)',
+    glow: 'rgba(196, 255, 54, 0.12)',
     icon: <Code2 className="w-4 h-4 text-[#c4ff36]" />,
   },
   frontend: {
     label: 'Frontend & 3D Web',
-    color: '#8b5cf6',
-    bg: 'rgba(139, 92, 246, 0.08)',
-    border: 'rgba(139, 92, 246, 0.35)',
-    glow: 'rgba(139, 92, 246, 0.25)',
-    icon: <Layout className="w-4 h-4 text-[#8b5cf6]" />,
+    color: '#c4ff36',
+    bg: 'rgba(196, 255, 54, 0.06)',
+    border: 'rgba(196, 255, 54, 0.3)',
+    glow: 'rgba(196, 255, 54, 0.12)',
+    icon: <Layout className="w-4 h-4 text-[#c4ff36]" />,
   },
   mobile: {
     label: 'Desktop & Native GUI',
-    color: '#06b6d4',
-    bg: 'rgba(6, 182, 212, 0.08)',
-    border: 'rgba(6, 182, 212, 0.35)',
-    glow: 'rgba(6, 182, 212, 0.25)',
-    icon: <Smartphone className="w-4 h-4 text-[#06b6d4]" />,
+    color: '#c4ff36',
+    bg: 'rgba(196, 255, 54, 0.06)',
+    border: 'rgba(196, 255, 54, 0.3)',
+    glow: 'rgba(196, 255, 54, 0.12)',
+    icon: <Smartphone className="w-4 h-4 text-[#94a3b8]" />,
   },
   systems: {
     label: 'Compiler & Systems',
-    color: '#f59e0b',
-    bg: 'rgba(245, 158, 11, 0.08)',
-    border: 'rgba(245, 158, 11, 0.35)',
-    glow: 'rgba(245, 158, 11, 0.25)',
+    color: '#c4ff36',
+    bg: 'rgba(196, 255, 54, 0.06)',
+    border: 'rgba(196, 255, 54, 0.3)',
+    glow: 'rgba(196, 255, 54, 0.12)',
     icon: <Cpu className="w-4 h-4 text-[#f59e0b]" />,
   },
 };
@@ -108,13 +108,13 @@ export const SkillConstellationModule: React.FC = () => {
       <div
         className="absolute top-1/4 left-1/3 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] pointer-events-none opacity-30"
         style={{
-          background: 'radial-gradient(circle, rgba(196,255,54,0.08) 0%, rgba(139,92,246,0.04) 50%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(196,255,54,0.08) 0%, rgba(196,255,54,0.04) 50%, transparent 70%)',
         }}
       />
       <div
         className="absolute bottom-1/4 right-1/3 translate-x-1/2 translate-y-1/2 w-[600px] h-[600px] pointer-events-none opacity-25"
         style={{
-          background: 'radial-gradient(circle, rgba(6,182,212,0.08) 0%, rgba(245,158,11,0.04) 50%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(148,163,184,0.08) 0%, rgba(245,158,11,0.04) 50%, transparent 70%)',
         }}
       />
 
@@ -150,7 +150,7 @@ export const SkillConstellationModule: React.FC = () => {
                 onClick={() => { setActiveCategory(null); setHighlightedSkill(null); playClick(); }}
                 className={`flex items-center gap-2 px-5 py-2.5 text-xs font-code font-semibold rounded-full border transition-all duration-300 ${
                   !activeCategory
-                    ? 'border-[#c4ff36] text-[#c4ff36] bg-[#c4ff36]/10 shadow-[0_0_20px_rgba(196,255,54,0.2)]'
+                    ? 'border-[#c4ff36] text-[#c4ff36] bg-[#c4ff36]/10 shadow-sm'
                     : 'border-white/10 text-[#94a3b8] hover:border-white/30 hover:text-white bg-[#0d1527]/50 backdrop-blur-md'
                 }`}
               >
@@ -169,7 +169,7 @@ export const SkillConstellationModule: React.FC = () => {
                       borderColor: isSelected ? cat.color : 'rgba(255, 255, 255, 0.1)',
                       color: isSelected ? cat.color : '#94a3b8',
                       background: isSelected ? cat.bg : 'rgba(13, 21, 39, 0.5)',
-                      boxShadow: isSelected ? `0 0 20px ${cat.glow}` : 'none',
+                      boxShadow: 'none',
                     }}
                   >
                     {cat.icon}
@@ -186,7 +186,7 @@ export const SkillConstellationModule: React.FC = () => {
               onClick={() => { setMobileSkillsView('carousel'); playClick(); }}
               className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-all ${
                 mobileSkillsView === 'carousel'
-                  ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-[0_0_15px_rgba(196,255,54,0.1)]'
+                  ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-sm'
                   : 'text-[#94a3b8]'
               }`}
             >
@@ -196,7 +196,7 @@ export const SkillConstellationModule: React.FC = () => {
               onClick={() => { setMobileSkillsView('grid'); playClick(); }}
               className={`flex-1 py-2.5 text-xs font-code font-bold rounded-xl transition-all ${
                 mobileSkillsView === 'grid'
-                  ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-[0_0_15px_rgba(196,255,54,0.1)]'
+                  ? 'bg-[#121824] text-[#c4ff36] border border-[#c4ff36]/30 shadow-sm'
                   : 'text-[#94a3b8]'
               }`}
             >
@@ -219,10 +219,10 @@ export const SkillConstellationModule: React.FC = () => {
                   const isActive = highlightedSkill === skill.name;
 
                   const gradientMap: Record<string, string> = {
-                    languages: 'from-[#c4ff36] to-[#0df28b]',
-                    frontend: 'from-[#8b5cf6] to-[#d8b4fe]',
-                    mobile: 'from-[#06b6d4] to-[#38bdf8]',
-                    systems: 'from-[#f59e0b] to-[#ff7043]',
+                    languages: 'from-[#c4ff36] to-[#c4ff36]',
+                    frontend: 'from-[#c4ff36] to-[#c4ff36]',
+                    mobile: 'from-[#c4ff36] to-[#c4ff36]',
+                    systems: 'from-[#c4ff36] to-[#c4ff36]',
                   };
 
                   return (
@@ -238,7 +238,7 @@ export const SkillConstellationModule: React.FC = () => {
                       className="w-full text-left p-6 rounded-2xl border transition-all duration-300 relative overflow-hidden bg-[#0d1527]/90 border-white/15 backdrop-blur-2xl shadow-xl flex flex-col justify-between"
                       style={{
                         borderColor: isActive ? catInfo.color : 'rgba(255, 255, 255, 0.15)',
-                        boxShadow: isActive ? `0 0 25px ${catInfo.glow}` : '0 10px 25px rgba(0,0,0,0.4)',
+                        boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
                       }}
                     >
                       <div className="flex flex-col justify-between h-full space-y-4">
@@ -268,7 +268,7 @@ export const SkillConstellationModule: React.FC = () => {
                         {skill.level && (
                           <div className="w-full h-2 bg-[#080d1a] rounded-full overflow-hidden border border-white/5 my-1">
                             <div
-                              className={`h-full rounded-full bg-gradient-to-r ${gradientMap[catKey] || 'from-[#c4ff36] to-[#0df28b]'}`}
+                              className={`h-full rounded-full bg-gradient-to-r ${gradientMap[catKey] || 'from-[#c4ff36] to-[#c4ff36]'}`}
                               style={{ width: `${skill.level}%` }}
                             />
                           </div>
@@ -338,10 +338,10 @@ export const SkillConstellationModule: React.FC = () => {
                 const catInfo = CATEGORIES[catKey] || CATEGORIES.languages;
 
                 const gradientMap: Record<string, string> = {
-                  languages: 'from-[#c4ff36] to-[#0df28b]',
-                  frontend: 'from-[#8b5cf6] to-[#d8b4fe]',
-                  mobile: 'from-[#06b6d4] to-[#38bdf8]',
-                  systems: 'from-[#f59e0b] to-[#ff7043]',
+                  languages: 'from-[#c4ff36] to-[#c4ff36]',
+                  frontend: 'from-[#c4ff36] to-[#c4ff36]',
+                  mobile: 'from-[#c4ff36] to-[#c4ff36]',
+                  systems: 'from-[#c4ff36] to-[#c4ff36]',
                 };
 
                 return (
@@ -360,7 +360,7 @@ export const SkillConstellationModule: React.FC = () => {
                     style={{
                       background: isActive ? catInfo.bg : 'rgba(13, 21, 39, 0.85)',
                       borderColor: isActive ? catInfo.color : 'rgba(255, 255, 255, 0.12)',
-                      boxShadow: isActive ? `0 0 30px ${catInfo.glow}` : '0 4px 20px rgba(0,0,0,0.3)',
+                      boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
                     }}
                   >
                     <div className="flex flex-col justify-between h-full space-y-3">
@@ -396,7 +396,7 @@ export const SkillConstellationModule: React.FC = () => {
                       {skill.level && (
                         <div className="w-full h-1.5 bg-[#080d1a] rounded-full overflow-hidden border border-white/5 my-1">
                           <motion.div
-                            className={`h-full rounded-full bg-gradient-to-r ${gradientMap[catKey] || 'from-[#c4ff36] to-[#0df28b]'}`}
+                            className={`h-full rounded-full bg-gradient-to-r ${gradientMap[catKey] || 'from-[#c4ff36] to-[#c4ff36]'}`}
                             initial={{ width: 0 }}
                             animate={{ width: `${skill.level}%` }}
                             transition={{ duration: 0.8, delay: i * 0.02 }}
@@ -431,7 +431,7 @@ export const SkillConstellationModule: React.FC = () => {
                 animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                 exit={{ opacity: 0, y: -10, filter: 'blur(6px)' }}
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                className="p-6 sm:p-8 rounded-2xl border border-[#c4ff36]/60 bg-[#0a1813]/90 backdrop-blur-xl shadow-[0_0_40px_rgba(196,255,54,0.18)]"
+                className="p-6 sm:p-8 rounded-2xl border border-[#c4ff36]/60 bg-[#0a1813]/90 backdrop-blur-xl shadow-sm"
               >
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-3">

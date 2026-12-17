@@ -10,17 +10,17 @@ export const JourneyPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Engineering Journey & Milestones — Tanmoy Majumder (Tcode-Motion)"
+        title="Journey | Tanmoy Majumder"
         description="The technical evolution of Tanmoy Majumder: from early programming in C and Python to architecting compilers in Rust and publishing Android apps on Google Play."
         slug="journey"
-        breadcrumbs={[{ name: 'Journey', item: 'https://tanmoy.is-a.dev/journey' }]}
+        breadcrumbs={[{ name: 'Journey', item: 'https://tanmoy.is-a.dev/journey/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             '@id': 'https://tanmoy.is-a.dev/journey#page',
-            name: 'Engineering Journey — Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/journey',
+            name: 'Engineering Journey, Tanmoy Majumder',
+            url: 'https://tanmoy.is-a.dev/journey/',
             description: 'Chronological technical timeline and verified engineering milestones of Tanmoy Majumder.',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' }
           }
@@ -38,12 +38,12 @@ export const JourneyPage: React.FC = () => {
             <span>Home</span>
           </Link>
           <span className="text-white/30">/</span>
-          <span className="text-[#8b5cf6]">Milestones &amp; Journey</span>
+          <span className="text-[#c4ff36]">Milestones &amp; Journey</span>
         </nav>
 
         {/* Header */}
         <header className="space-y-4 pb-8 border-b border-white/10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#8b5cf6]/10 border border-[#8b5cf6]/25 text-[#8b5cf6]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c4ff36]/10 border border-[#c4ff36]/25 text-[#c4ff36]">
             <GitBranch className="w-3.5 h-3.5" />
             <span className="font-code text-xs uppercase tracking-wider font-semibold">
               Verified Technical Evolution

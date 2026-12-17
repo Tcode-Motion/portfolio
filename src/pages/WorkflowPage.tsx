@@ -10,17 +10,17 @@ export const WorkflowPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Engineering Workflow — How Tanmoy Majumder Builds Software"
+        title="Workflow | Tanmoy Majumder"
         description="A transparent look into how Tanmoy Majumder architects, implements, tests, and deploys compilers, Android applications, and technical software from first principles."
         slug="workflow"
-        breadcrumbs={[{ name: 'Workflow', item: 'https://tanmoy.is-a.dev/workflow' }]}
+        breadcrumbs={[{ name: 'Workflow', item: 'https://tanmoy.is-a.dev/workflow/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             '@id': 'https://tanmoy.is-a.dev/workflow#page',
-            name: 'Engineering Workflow — Tanmoy Majumder',
-            url: 'https://tanmoy.is-a.dev/workflow',
+            name: 'Engineering Workflow, Tanmoy Majumder',
+            url: 'https://tanmoy.is-a.dev/workflow/',
             description: 'Engineering methodology, systems thinking, testing practices, and AI toolchain of Tanmoy Majumder.',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' }
           }
@@ -38,12 +38,12 @@ export const WorkflowPage: React.FC = () => {
             <span>Home</span>
           </Link>
           <span className="text-white/30">/</span>
-          <span className="text-[#06b6d4]">Workflow &amp; Practices</span>
+          <span className="text-[#94a3b8]">Workflow &amp; Practices</span>
         </nav>
 
         {/* Header */}
         <header className="space-y-4 pb-8 border-b border-white/10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#06b6d4]/10 border border-[#06b6d4]/25 text-[#06b6d4]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#94a3b8]/10 border border-[#94a3b8]/25 text-[#94a3b8]">
             <Layers className="w-3.5 h-3.5" />
             <span className="font-code text-xs uppercase tracking-wider font-semibold">
               Engineering Methodology
@@ -120,7 +120,7 @@ export const WorkflowPage: React.FC = () => {
                   <ul className="space-y-1 text-xs text-[#cbd5e1]">
                     {stage.practices.map((practice, idx) => (
                       <li key={idx} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#06b6d4] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#94a3b8] shrink-0 mt-0.5" />
                         <span>{practice}</span>
                       </li>
                     ))}

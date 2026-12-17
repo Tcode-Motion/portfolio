@@ -2,36 +2,37 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { SeoHead } from '@/core/seo/SeoHead';
-import { getTechnologies } from '@/core/content/contentLoader';
+import { getTechnologies, getAllProjects } from '@/core/content/contentLoader';
 import { Code2, ArrowUpRight, Cpu, Layers, Terminal, Shield, Smartphone, Box } from 'lucide-react';
 
 const TECH_ICONS: Record<string, React.ReactNode> = {
-  rust: <Shield className="w-5 h-5 text-accent-emerald" />,
-  kotlin: <Smartphone className="w-5 h-5 text-accent-purple" />,
-  typescript: <Code2 className="w-5 h-5 text-accent-cyan" />,
-  flutter: <Layers className="w-5 h-5 text-accent-indigo" />,
-  threejs: <Box className="w-5 h-5 text-accent-amber" />,
-  python: <Terminal className="w-5 h-5 text-accent-pink" />,
+  rust: <Shield className="w-5 h-5 text-accent-lime" />,
+  kotlin: <Smartphone className="w-5 h-5 text-accent-lime" />,
+  typescript: <Code2 className="w-5 h-5 text-accent-lime" />,
+  flutter: <Layers className="w-5 h-5 text-accent-lime" />,
+  threejs: <Box className="w-5 h-5 text-accent-lime" />,
+  python: <Terminal className="w-5 h-5 text-accent-lime" />,
 };
 
 export const TechnologiesPage: React.FC = () => {
   const technologies = getTechnologies();
+  const projectIds = new Set(getAllProjects().map((p) => p.id));
 
   return (
     <>
       <SeoHead
-        title="Technologies & Engineering Toolchains Used by Tanmoy Majumder"
+        title="Technologies | Tanmoy Majumder"
         description="Contextual breakdown of technologies, programming languages, and frameworks used by Tanmoy Majumder (Tcode-Motion). Explore why Rust, Kotlin, TypeScript, Flutter, and Three.js were chosen across real projects."
         slug="technologies"
-        breadcrumbs={[{ name: 'Technologies', item: 'https://tanmoy.is-a.dev/technologies' }]}
+        breadcrumbs={[{ name: 'Technologies', item: 'https://tanmoy.is-a.dev/technologies/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            '@id': 'https://tanmoy.is-a.dev/technologies#collection',
+            '@id': 'https://tanmoy.is-a.dev/technologies/#collection',
             name: 'Technologies & Toolchains Used by Tanmoy Majumder',
             description: 'Contextual technology relationships across systems programming, mobile development, and web graphics.',
-            url: 'https://tanmoy.is-a.dev/technologies',
+            url: 'https://tanmoy.is-a.dev/technologies/',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
           },
         ]}
@@ -42,7 +43,7 @@ export const TechnologiesPage: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-cyan/10 border border-accent-cyan/20 font-code text-xs text-accent-cyan mb-6"
+            className="inline-flex items-center gap-2 font-code text-xs text-accent-lime mb-6"
           >
             <Cpu className="w-3.5 h-3.5" />
             <span>Architecture &amp; Tooling Context</span>
@@ -55,7 +56,7 @@ export const TechnologiesPage: React.FC = () => {
             className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6"
           >
             Technologies &amp; <br />
-            <span className="text-gradient-cyan">Engineering Toolchains</span>
+            <span className="text-accent-lime">Engineering Toolchains</span>
           </motion.h1>
 
           <motion.p
@@ -79,7 +80,7 @@ export const TechnologiesPage: React.FC = () => {
                   <div className="flex items-center justify-between gap-4 mb-4">
                     <div className="flex items-center gap-3">
                       <div className="p-2.5 rounded-xl bg-white/5 border border-white/10">
-                        {TECH_ICONS[tech.id] || <Code2 className="w-5 h-5 text-accent-cyan" />}
+                        {TECH_ICONS[tech.id] || <Code2 className="w-5 h-5 text-accent-lime" />}
                       </div>
                       <div>
                         <h2 className="font-display font-bold text-xl text-white">
@@ -97,7 +98,7 @@ export const TechnologiesPage: React.FC = () => {
                   </p>
 
                   <div className="p-4 rounded-xl bg-[#121520] border border-white/5 mb-6 space-y-1">
-                    <span className="font-code text-[11px] text-accent-cyan uppercase tracking-wider block">
+                    <span className="font-code text-[11px] text-accent-lime uppercase tracking-wider block">
                       Why I Selected This:
                     </span>
                     <p className="font-body text-xs text-content-secondary leading-relaxed">
@@ -111,23 +112,24 @@ export const TechnologiesPage: React.FC = () => {
                     Verified Projects Built with {tech.name}:
                   </span>
                   <div className="space-y-2">
-                    {tech.projects.map((proj) => (
-                      <Link
-                        key={proj.id}
-                        to={`/projects/${proj.id}`}
-                        className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] hover:bg-white/[0.06] border border-white/5 transition-all"
-                      >
+                    {tech.projects.map((proj) => {
+                      const inner = (<>
                         <div>
-                          <span className="font-display font-semibold text-xs text-white group-hover:text-accent-cyan transition-colors">
+                          <span className="font-display font-semibold text-xs text-white group-hover:text-accent-lime transition-colors">
                             {proj.name}
                           </span>
                           <p className="font-body text-[11px] text-content-tertiary leading-snug">
                             {proj.role}
                           </p>
                         </div>
-                        <ArrowUpRight className="w-3.5 h-3.5 text-content-tertiary group-hover:text-white shrink-0 mt-0.5" />
-                      </Link>
-                    ))}
+                        {projectIds.has(proj.id) && <ArrowUpRight className="w-3.5 h-3.5 text-content-tertiary group-hover:text-white shrink-0 mt-0.5" />}
+                      </>);
+                      return projectIds.has(proj.id) ? (
+                        <Link key={proj.id} to={`/projects/${proj.id}/`} className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] hover:bg-white/[0.06] border border-white/5 transition-all">{inner}</Link>
+                      ) : (
+                        <div key={proj.id} className="group flex items-start justify-between gap-3 p-3 rounded-xl bg-white/[0.02] border border-white/5">{inner}</div>
+                      );
+                    })}
                   </div>
                 </div>
               </article>

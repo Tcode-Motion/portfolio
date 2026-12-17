@@ -45,10 +45,10 @@ export const TechScriptPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="TechScript Programming Language — Rust Compiler, Bytecode VM & Ecosystem by Tanmoy Majumder"
-        description="TechScript is an open-source programming language created by Tanmoy Majumder (Tcode-Motion), engineered from scratch in Rust. Features English-like keywords, custom lexer, AST parser, bytecode VM, and CLI toolchain."
+        title="TechScript | Programming Language by Tanmoy Majumder"
+        description="TechScript is an open-source programming language created by Tanmoy Majumder (Tcode-Motion), built in Rust. Features English-like keywords, custom lexer, AST parser, bytecode VM, and CLI toolchain."
         slug="techscript"
-        breadcrumbs={[{ name: 'TechScript', item: 'https://tanmoy.is-a.dev/techscript' }]}
+        breadcrumbs={[{ name: 'TechScript', item: 'https://tanmoy.is-a.dev/techscript/' }]}
         jsonLd={[
           {
             '@context': 'https://schema.org',
@@ -60,50 +60,13 @@ export const TechScriptPage: React.FC = () => {
             programmingLanguage: 'Rust',
             runtimePlatform: 'Cross-platform (Windows, macOS, Linux, WebAssembly)',
             codeRepository: 'https://github.com/Tcode-Motion/techscript',
-            url: 'https://tanmoy.is-a.dev/techscript',
+            url: 'https://tanmoy.is-a.dev/techscript/',
             author: { '@id': 'https://tanmoy.is-a.dev/#person' },
             creator: { '@id': 'https://tanmoy.is-a.dev/#person' },
             license: 'https://opensource.org/licenses/Apache-2.0',
             keywords: ['TechScript', 'Rust', 'Compiler', 'Bytecode VM', 'Programming Language', 'Tanmoy Majumder', 'Tcode-Motion']
           },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-              {
-                '@type': 'Question',
-                name: 'Who created TechScript?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'TechScript was created by Tanmoy Majumder, who publishes open-source software under the GitHub username Tcode-Motion.'
-                }
-              },
-              {
-                '@type': 'Question',
-                name: 'What language is TechScript written in?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'TechScript is written entirely in Rust using Cargo workspaces for maximum memory safety and systems-level performance.'
-                }
-              },
-              {
-                '@type': 'Question',
-                name: 'How does TechScript work?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'TechScript compiles .txs source files through a custom lexer, recursive-descent AST parser, semantic analyzer, and intermediate representation lowering to a stack-based bytecode virtual machine or LLVM backend.'
-                }
-              },
-              {
-                '@type': 'Question',
-                name: 'Where is the TechScript source code hosted?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'The TechScript source code is open source under the Apache 2.0 license and hosted on GitHub at https://github.com/Tcode-Motion/techscript.'
-                }
-              }
-            ]
-          }
+
         ]}
       />
 
@@ -128,13 +91,13 @@ export const TechScriptPage: React.FC = () => {
           <span className="text-[#c4ff36]">TechScript</span>
         </nav>
 
-        {/* Flagship Hero Header */}
+        {/* Featured Hero Header */}
         <header className="space-y-6 pb-8 border-b border-white/10">
           <div className="flex flex-wrap items-center gap-3">
             <span className="text-xs font-code text-[#c4ff36] bg-[#c4ff36]/10 px-3 py-1 rounded-full border border-[#c4ff36]/25">
-              Flagship Language Ecosystem
+              Language Ecosystem
             </span>
-            <span className="text-xs font-code text-[#38bdf8] bg-[#38bdf8]/10 px-3 py-1 rounded-full border border-[#38bdf8]/20">
+            <span className="text-xs font-code text-[#e2e8f0] bg-[#e2e8f0]/10 px-3 py-1 rounded-full border border-[#e2e8f0]/20">
               TechScript 2.0.x
             </span>
             <span className="text-xs font-code text-[#94a3b8] bg-white/5 px-3 py-1 rounded-full border border-white/10">
@@ -160,7 +123,7 @@ export const TechScriptPage: React.FC = () => {
               href="https://github.com/Tcode-Motion/techscript"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-[0_0_20px_rgba(196,255,54,0.4)] transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
             >
               <Code2 className="w-4 h-4" />
               <span>Explore TechScript on GitHub</span>
@@ -173,7 +136,7 @@ export const TechScriptPage: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/15 bg-white/5 text-white font-code text-xs font-semibold hover:border-white/30 transition-all"
             >
-              <Box className="w-4 h-4 text-[#38bdf8]" />
+              <Box className="w-4 h-4 text-[#e2e8f0]" />
               <span>Releases &amp; Binaries</span>
             </a>
           </div>
@@ -263,7 +226,7 @@ export const TechScriptPage: React.FC = () => {
         {/* Unified Toolchain Driver: tsc */}
         <section className="space-y-4">
           <div className="flex items-center gap-2">
-            <Terminal className="w-5 h-5 text-[#38bdf8]" />
+            <Terminal className="w-5 h-5 text-[#e2e8f0]" />
             <h2 className="font-display font-bold text-2xl text-white">
               The 'tsc' Command-Line Driver
             </h2>

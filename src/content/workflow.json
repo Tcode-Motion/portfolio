@@ -39,7 +39,7 @@
       "name": "Benchmarking & Edge-Case Testing",
       "summary": "Testing beyond the happy path. In compilers: fuzzing syntax errors and recursion depth. In Android: verifying lifecycle pause states, orientation flips, and memory pressure.",
       "practices": [
-        "Profiling render loops to ensure 60–120Hz display refresh stability (OpenGL ES / Three.js)",
+        "Profiling render loops to ensure 60-120Hz display refresh stability (OpenGL ES / Three.js)",
         "Testing offline degradation when network APIs or cloud services are unreachable",
         "Validating zero memory leaks across sustained background runs"
       ]
@@ -56,9 +56,48 @@
     }
   ],
   "toolchain": [
-    { "category": "Core Languages", "items": ["Rust", "Kotlin", "TypeScript", "Python", "Dart", "C"] },
-    { "category": "Platforms & SDKs", "items": ["Android SDK", "Jetpack Compose", "Flutter", "WebAssembly", "Node.js", "Vite"] },
-    { "category": "Graphics & UI", "items": ["OpenGL ES", "Three.js", "GLSL Shaders", "Tailwind CSS", "Framer Motion"] },
-    { "category": "Tooling & CI", "items": ["Git", "Cargo", "Gradle", "GitHub Actions", "Docker", "VS Code"] }
+    {
+      "category": "Core Languages",
+      "items": [
+        "Rust",
+        "Kotlin",
+        "TypeScript",
+        "Python",
+        "Dart",
+        "C"
+      ]
+    },
+    {
+      "category": "Platforms & SDKs",
+      "items": [
+        "Android SDK",
+        "Jetpack Compose",
+        "Flutter",
+        "WebAssembly",
+        "Node.js",
+        "Vite"
+      ]
+    },
+    {
+      "category": "Graphics & UI",
+      "items": [
+        "OpenGL ES",
+        "Three.js",
+        "GLSL Shaders",
+        "Tailwind CSS",
+        "Framer Motion"
+      ]
+    },
+    {
+      "category": "Tooling & CI",
+      "items": [
+        "Git",
+        "Cargo",
+        "Gradle",
+        "GitHub Actions",
+        "Docker",
+        "VS Code"
+      ]
+    }
   ]
 }
