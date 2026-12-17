@@ -34,7 +34,7 @@ export const HeroModule: React.FC = () => {
             <div className="flex flex-wrap items-center gap-3 text-sm font-code text-[#94a3b8]">
               <span className="relative w-12 h-12 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0 inline-block">
                 <img
-                  src="/avatar.png"
+                  src="/avatar-96.webp"
                   alt="Portrait of Tanmoy Majumder"
                   className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
                   width={48}
@@ -49,7 +49,7 @@ export const HeroModule: React.FC = () => {
             </div>
 
             <h1 className="font-display font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] tracking-[-0.035em] text-white leading-[1.05]">
-              Coder, AI App Builder <br className="hidden sm:inline" />
+              Software engineer <br className="hidden sm:inline" />
               <span className="text-[#c4ff36]">
                 &amp; Systems Creator.
               </span>
@@ -66,7 +66,7 @@ export const HeroModule: React.FC = () => {
               to="/projects"
               onClick={() => playClick()}
               onMouseEnter={() => playHover()}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-sm hover:shadow-md transition-all active:scale-95 shadow-md"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-sm hover:shadow-md transition-colors active:scale-95 shadow-md"
             >
               <span>Explore Projects</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -76,7 +76,7 @@ export const HeroModule: React.FC = () => {
               to="/apps"
               onClick={() => playClick()}
               onMouseEnter={() => playHover()}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/15 bg-[#0d1627]/60 text-white font-display font-semibold text-sm hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all backdrop-blur-md active:scale-95 shadow-sm"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/15 bg-[#0d1627]/60 text-white font-display font-semibold text-sm hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors active:scale-95 shadow-sm"
             >
               <Smartphone className="w-4 h-4 text-[#c4ff36]" />
               <span>Android Applications</span>
@@ -88,7 +88,7 @@ export const HeroModule: React.FC = () => {
               rel="noopener noreferrer"
               onClick={() => playClick()}
               onMouseEnter={() => playHover()}
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/10 bg-[#0d1627]/40 text-[#94a3b8] font-code text-xs hover:text-white hover:border-white/30 transition-all active:scale-95"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/10 bg-[#0d1627]/40 text-[#94a3b8] font-code text-xs hover:text-white hover:border-white/30 transition-colors active:scale-95"
             >
               <Github className="w-4 h-4 text-white" />
               <span>GitHub (@Tcode-Motion)</span>
@@ -100,7 +100,7 @@ export const HeroModule: React.FC = () => {
             {badges.map((b) => {
               const Icon = b.icon;
               const content = (
-                <div className="flex items-center gap-2.5 p-3 rounded-xl border border-white/10 bg-[#0d1627]/40 backdrop-blur-md hover:border-[#c4ff36]/50 transition-all group">
+                <div className="flex items-center gap-2.5 p-3 rounded-xl border border-white/10 bg-[#0d1627]/40 hover:border-[#c4ff36]/50 transition-colors group">
                   <div className="p-1.5 rounded-lg bg-white/5 text-[#c4ff36] group-hover:scale-110 transition-transform">
                     <Icon className="w-3.5 h-3.5" />
                   </div>

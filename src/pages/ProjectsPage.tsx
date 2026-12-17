@@ -127,7 +127,7 @@ export const ProjectsPage: React.FC = () => {
             className="inline-flex items-center gap-2 font-code text-xs text-accent-lime"
           >
             <Terminal className="w-3.5 h-3.5" />
-            <span>Verified Knowledge Base // All Works</span>
+            <span>Selected projects</span>
           </motion.div>
 
           <motion.h1
@@ -136,8 +136,8 @@ export const ProjectsPage: React.FC = () => {
             transition={{ duration: 0.7 }}
             className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-tight mb-6"
           >
-            Engineering Projects &amp; <br />
-            <span className="text-accent-lime">Architectural Case Studies</span>
+            Projects &amp; <br />
+            <span className="text-accent-lime"></span>
           </motion.h1>
 
           <motion.p
@@ -146,7 +146,7 @@ export const ProjectsPage: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="font-body text-content-secondary max-w-2xl text-base sm:text-lg leading-relaxed mb-8"
           >
-            Every project listed here is authentic, built by Tanmoy Majumder (Tcode-Motion), and documented with real technical architectures, source repositories, and deployment links.
+            Software I have built and shipped, with source and store links where available.
           </motion.p>
 
           {/* Factual stats banner */}
@@ -172,7 +172,7 @@ export const ProjectsPage: React.FC = () => {
         </header>
 
         {/* Search & Filter Bar */}
-        <section aria-label="Project filters and search" className="sticky top-20 z-20 bg-[#090a0f]/90 backdrop-blur-xl border-y border-white/5 py-4">
+        <section aria-label="Project filters and search" className="top-20 z-20 bg-[#090a0f]/90 border-y border-white/5 py-4">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row gap-4 items-center justify-between">
             {/* Search Input */}
             <div className="relative w-full md:w-80">
@@ -201,7 +201,7 @@ export const ProjectsPage: React.FC = () => {
                 <button
                   key={cat.id}
                   onClick={() => setSelectedCategory(cat.id)}
-                  className={`px-3.5 py-1.5 rounded-full font-code text-xs transition-all ${
+                  className={`px-3.5 py-1.5 rounded-full font-code text-xs transition-colors ${
                     selectedCategory === cat.id
                       ? 'bg-white text-black font-semibold shadow-md'
                       : 'border border-white/10 text-content-secondary hover:text-white hover:border-white/20 bg-white/[0.02]'
@@ -216,12 +216,12 @@ export const ProjectsPage: React.FC = () => {
 
         {/* Main Content Area */}
         <main className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-12 space-y-16">
-          {/* Featured & Architectural Case Studies */}
+          {/* Projects */}
           <div>
             <div className="flex items-center justify-between mb-8">
               <div>
                 <h2 className="font-display font-bold text-2xl sm:text-3xl text-white">
-                  Architectural Case Studies
+                  
                 </h2>
                 <p className="font-body text-xs text-content-secondary mt-1">
                   In-depth architectural breakdowns with verified repositories, design decisions, and live runtimes.
@@ -251,7 +251,7 @@ export const ProjectsPage: React.FC = () => {
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, scale: 0.96 }}
                         transition={{ duration: 0.4, delay: idx * 0.04 }}
-                        className="group relative rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 p-6 flex flex-col justify-between transition-all hover:shadow-xl hover:shadow-black/40"
+                        className="group relative rounded-2xl bg-[#0d0e14] border border-white/8 hover:border-white/20 p-6 flex flex-col justify-between transition-colors hover:shadow-xl hover:shadow-black/40"
                       >
                         {/* Top decorative glow */}
                         <div
@@ -365,7 +365,7 @@ export const ProjectsPage: React.FC = () => {
                 {filteredSecondary.map((proj) => (
                   <div
                     key={proj.id}
-                    className="p-5 rounded-xl bg-[#0c0d12] border border-white/6 hover:border-white/15 transition-all flex flex-col justify-between"
+                    className="p-5 rounded-xl bg-[#0c0d12] border border-white/6 hover:border-white/15 transition-colors flex flex-col justify-between"
                   >
                     <div>
                       <div className="flex items-center justify-between mb-2">
@@ -410,7 +410,7 @@ export const ProjectsPage: React.FC = () => {
           <section className="p-8 sm:p-10 rounded-2xl bg-[#0d0e14] border border-white/8 space-y-6">
             <div className="flex items-center gap-2 font-code text-xs text-accent-lime">
               <HelpCircle className="w-4 h-4" />
-              <span>Factual FAQ // Generative Search Knowledge Reference</span>
+              <span>Questions</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">

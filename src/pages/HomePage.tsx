@@ -6,7 +6,7 @@ import { ArrowUpRight, Smartphone, ExternalLink } from 'lucide-react';
 import { getAllProjects, getAllApps, getTechnologies, getGithubSnapshot } from '@/core/content/contentLoader';
 
 export const HomePage: React.FC = () => {
-  const featuredProjects = getAllProjects().slice(0, 4);
+  const order=['techscript','deskmac','satvora-ai','kinotix']; const featuredProjects=order.map(id=>getAllProjects().find(p=>p.id===id)).filter(Boolean) as ReturnType<typeof getAllProjects>;
   const apps = getAllApps();
   const technologies = getTechnologies();
   const gh = getGithubSnapshot();
@@ -97,7 +97,7 @@ export const HomePage: React.FC = () => {
         ]}
       />
 
-      <div className="space-y-24 sm:space-y-32">
+      <div className="space-y-16 sm:space-y-24">
         {/* ── 1. HERO ── */}
         <HeroModule />
 
@@ -108,11 +108,11 @@ export const HomePage: React.FC = () => {
               <div className="flex items-center gap-2 mb-2">
                 <span className="w-2 h-2 rounded-full bg-[#c4ff36]" />
                 <span className="font-code text-xs text-[#c4ff36] uppercase tracking-wider font-semibold">
-                  Engineering Catalog
+                  Selected work
                 </span>
               </div>
               <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
-                Featured Works
+                Projects
               </h2>
             </div>
             <Link
@@ -128,7 +128,7 @@ export const HomePage: React.FC = () => {
             {featuredProjects.map((p) => (
               <div
                 key={p.id}
-                className="group p-6 sm:p-8 rounded-2xl border border-white/10 bg-[#0d1627]/60 hover:bg-[#121c33]/80 hover:border-[#c4ff36]/60 backdrop-blur-md transition-all duration-300 shadow-md flex flex-col justify-between"
+                className="group p-6 sm:p-8 rounded-2xl border border-white/10 bg-[#0d1627]/60 hover:bg-[#121c33]/80 hover:border-[#c4ff36]/60 transition-colors duration-300 shadow-md flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -163,7 +163,7 @@ export const HomePage: React.FC = () => {
                     to={p.id === 'techscript' ? '/techscript' : `/projects/${p.id}`}
                     className="inline-flex items-center gap-2 text-xs font-code font-bold text-white hover:text-[#c4ff36] transition-colors"
                   >
-                    <span>Read Architecture Case Study</span>
+                    <span>View project</span>
                     <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </Link>
 
@@ -186,7 +186,7 @@ export const HomePage: React.FC = () => {
 
         {/* ── 3. ANDROID APPLICATION DIRECTORY SPOTLIGHT ── */}
         <section className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16">
-          <div className="p-6 sm:p-10 rounded-3xl border border-white/15 bg-gradient-to-br from-[#0c1626]/80 via-[#0a0f1d]/60 to-[#07090e] backdrop-blur-xl relative overflow-hidden">
+          <div className="p-6 sm:p-10 rounded-3xl border border-white/15 bg-gradient-to-br from-[#0c1626]/80 via-[#0a0f1d]/60 to-[#07090e] relative overflow-hidden">
             <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 mb-8">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10b981]/10 border border-[#10b981]/30 mb-3">
@@ -196,7 +196,7 @@ export const HomePage: React.FC = () => {
                   </span>
                 </div>
                 <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
-                  Native Android Applications
+                  Android apps
                 </h2>
                 <p className="text-sm text-[#94a3b8] max-w-xl mt-2 leading-relaxed">
                   Real mobile products built with modern Kotlin, Jetpack Compose, OpenGL shaders, and on-device machine vision.
@@ -205,7 +205,7 @@ export const HomePage: React.FC = () => {
 
               <Link
                 to="/apps"
-                className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-all shrink-0"
+                className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-code text-xs font-semibold inline-flex items-center gap-2 transition-colors shrink-0"
               >
                 <span>Explore All Apps ({apps.length})</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -216,7 +216,7 @@ export const HomePage: React.FC = () => {
               {apps.slice(0, 3).map((app) => (
                 <div
                   key={app.id}
-                  className="p-5 rounded-2xl border border-white/10 bg-[#080d1a]/80 hover:border-[#10b981]/60 transition-all flex flex-col justify-between"
+                  className="p-5 rounded-2xl border border-white/10 bg-[#080d1a]/80 hover:border-[#10b981]/60 transition-colors flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-3">
@@ -295,7 +295,7 @@ export const HomePage: React.FC = () => {
             {technologies.map((tech) => (
               <div
                 key={tech.id}
-                className="p-6 rounded-2xl border border-white/10 bg-[#0d1627]/50 backdrop-blur-md space-y-4"
+                className="p-6 rounded-2xl border border-white/10 bg-[#0d1627]/50 space-y-4"
               >
                 <div className="flex items-center justify-between">
                   <h3 className="font-display font-bold text-xl text-white">
@@ -331,7 +331,7 @@ export const HomePage: React.FC = () => {
 
         {/* ── 5. OPEN SOURCE & GITHUB ENGINE (BUILD-TIME CACHED) ── */}
         <section className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16">
-          <div className="p-6 sm:p-10 rounded-3xl border border-white/15 bg-[#0a0f1d]/60 backdrop-blur-xl">
+          <div className="p-6 sm:p-10 rounded-3xl border border-white/15 bg-[#0a0f1d]/60">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
               <div>
                 <div className="flex items-center gap-2 mb-2">
@@ -341,7 +341,7 @@ export const HomePage: React.FC = () => {
                   </span>
                 </div>
                 <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
-                  GitHub Engine Snapshot
+                  GitHub
                 </h2>
                 <p className="text-xs sm:text-sm text-[#94a3b8] mt-1">
                   GitHub numbers checked on {gh.lastUpdated}: 29 public repositories, 115 stars, 3 forks.
@@ -352,7 +352,7 @@ export const HomePage: React.FC = () => {
                 href={`https://github.com/${gh.username}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all active:scale-95 inline-flex items-center gap-2 shrink-0"
+                className="px-5 py-2.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors active:scale-95 inline-flex items-center gap-2 shrink-0"
               >
                 <span>View GitHub Profile</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -374,7 +374,7 @@ export const HomePage: React.FC = () => {
                   {gh.totalStars}
                 </span>
                 <span className="font-code text-[11px] text-[#94a3b8] uppercase tracking-wider">
-                  Verified GitHub Stars
+                  GitHub stars
                 </span>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-[#080d1a]">
@@ -403,7 +403,7 @@ export const HomePage: React.FC = () => {
                   href={repo.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-4 rounded-xl border border-white/10 bg-[#0d1627]/40 hover:border-[#c4ff36]/60 transition-all flex flex-col justify-between group"
+                  className="p-4 rounded-xl border border-white/10 bg-[#0d1627]/40 hover:border-[#c4ff36]/60 transition-colors flex flex-col justify-between group"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-2">

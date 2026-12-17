@@ -60,7 +60,7 @@ export const NotFoundPage: React.FC = () => {
               </Link>
               <Link
                 to="/projects"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/10 text-content-secondary hover:text-content-primary hover:border-white/20 font-body text-sm transition-all group"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/10 text-content-secondary hover:text-content-primary hover:border-white/20 font-body text-sm transition-colors group"
               >
                 <span>View Projects</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

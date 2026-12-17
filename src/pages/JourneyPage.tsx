@@ -66,7 +66,7 @@ export const JourneyPage: React.FC = () => {
               {/* Year Marker Bead */}
               <div className="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-[#07090e] border-2 border-[#c4ff36] group-hover:scale-125 transition-transform" />
 
-              <div className="p-6 sm:p-8 rounded-2xl border border-white/10 bg-[#0d1627]/50 hover:border-white/20 transition-all space-y-3">
+              <div className="p-6 sm:p-8 rounded-2xl border border-white/10 bg-[#0d1627]/50 hover:border-white/20 transition-colors space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-display font-bold text-2xl text-[#c4ff36]">
                     {m.year}

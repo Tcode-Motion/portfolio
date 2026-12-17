@@ -48,7 +48,7 @@ export const AboutModule: React.FC = () => {
 
       <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-20">
         {/* Outer Ultra-Translucent Frosted Dark Glass Container Card */}
-        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 backdrop-blur-2xl shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative">
+        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative">
           {/* Section label */}
           <FadeIn>
             <div className="flex items-center gap-3 mb-8">
@@ -65,7 +65,7 @@ export const AboutModule: React.FC = () => {
                 <FadeIn delay={0.1}>
                   <div className="space-y-6">
                     {/* Stats Card Block */}
-                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl">
+                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl">
                       <div className="grid grid-cols-2 gap-6">
                         {STATS.map((stat) => (
                           <div key={stat.label}>
@@ -79,7 +79,7 @@ export const AboutModule: React.FC = () => {
                     </div>
 
                     {/* Status Box */}
-                    <div className="p-5 rounded-2xl border border-[#c4ff36]/40 bg-[#0c160e]/60 backdrop-blur-xl shadow-lg glow-pulse">
+                    <div className="p-5 rounded-2xl border border-[#c4ff36]/40 bg-[#0c160e]/60 shadow-lg glow-pulse">
                       <div className="flex items-center gap-2 mb-2">
                         <span className="w-2.5 h-2.5 rounded-full bg-[#c4ff36] animate-pulse" />
                         <span className="section-label text-[#c4ff36] font-semibold">Currently</span>
@@ -90,7 +90,7 @@ export const AboutModule: React.FC = () => {
                     </div>
 
                     {/* Mini timeline Panel */}
-                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl">
+                    <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl">
                       <span className="section-label text-[#a1a1aa] mb-4 block font-semibold">Engineering Journey</span>
                       <div className="space-y-1">
                         {TIMELINE.map((item, i) => (
@@ -123,7 +123,7 @@ export const AboutModule: React.FC = () => {
                 </FadeIn>
 
                 <FadeIn delay={0.2}>
-                  <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl shadow-xl mb-8">
+                  <div className="p-6 rounded-2xl border border-white/15 bg-[#0d1527]/50 shadow-xl mb-8">
                     <p className="text-[#d1d5db] text-sm sm:text-base leading-relaxed font-sans">
                       {profile.elevatorPitch}
                     </p>
@@ -138,7 +138,7 @@ export const AboutModule: React.FC = () => {
                 <div className="flex sm:grid grid-cols-1 sm:grid-cols-2 gap-4 overflow-x-auto sm:overflow-visible scrollbar-none snap-x snap-mandatory pb-4 sm:pb-0">
                   {SUPERPOWERS.map((power, i) => (
                     <FadeIn key={power.title} delay={0.3 + i * 0.08} className="shrink-0 w-[260px] sm:w-auto snap-center">
-                      <div className="group p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50 backdrop-blur-xl hover:border-[#c4ff36] hover:shadow-md transition-all duration-300 relative overflow-hidden h-full">
+                      <div className="group p-5 rounded-2xl border border-white/15 bg-[#0d1527]/50 hover:border-[#c4ff36] hover:shadow-md transition-colors duration-300 relative overflow-hidden h-full">
                         <div className="absolute top-4 right-4 text-xl opacity-40 group-hover:opacity-100 transition-opacity">
                           {power.icon}
                         </div>

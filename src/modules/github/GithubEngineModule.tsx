@@ -72,7 +72,7 @@ export const GithubEngineModule: React.FC = () => {
 
       <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-20 relative z-10">
         {/* Ultra-Translucent Frosted Dark Glass Container Card */}
-        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 backdrop-blur-2xl shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative z-10 overflow-hidden">
+        <div className="p-5 sm:p-12 md:p-14 rounded-3xl border border-white/15 bg-[#0a0f1d]/40 shadow-[0_25px_60px_rgba(0,0,0,0.6)] relative z-10 overflow-hidden">
           {/* Top glowing accent line */}
           <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c4ff36]/50 to-transparent" />
 
@@ -98,7 +98,7 @@ export const GithubEngineModule: React.FC = () => {
           {/* Stats row */}
           {!loading && profile && (
             <FadeIn delay={0.15}>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl border border-white/10 bg-[#0d1527]/60 backdrop-blur-md mb-8">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl border border-white/10 bg-[#0d1527]/60 mb-8">
                 {[
                   { label: 'Repos', value: repoCount },
                   { label: 'Total Stars', value: totalStars },
@@ -121,7 +121,7 @@ export const GithubEngineModule: React.FC = () => {
           {/* Language bar */}
           {!loading && topLangs.length > 0 && (
             <FadeIn delay={0.18}>
-              <div className="mb-10 p-5 rounded-2xl border border-white/10 bg-[#0d1527]/40 backdrop-blur-md">
+              <div className="mb-10 p-5 rounded-2xl border border-white/10 bg-[#0d1527]/40">
                 <div className="flex justify-between items-center mb-3">
                   <span className="text-xs font-code text-[#94a3b8] font-semibold">Language Distribution</span>
                   <Sparkles className="w-3.5 h-3.5 text-[#c4ff36]" />
@@ -130,7 +130,7 @@ export const GithubEngineModule: React.FC = () => {
                   {topLangs.map(([lang, count]) => (
                     <div
                       key={lang}
-                      className="h-full rounded-full transition-all duration-300"
+                      className="h-full rounded-full transition-colors duration-300"
                       style={{
                         background: LANG_COLORS[lang] || '#888',
                         width: `${(count / repoCount) * 100}%`,
@@ -162,7 +162,7 @@ export const GithubEngineModule: React.FC = () => {
                 <button
                   onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                   disabled={currentPage === 1}
-                  className="p-1.5 rounded-lg border border-white/10 text-white disabled:opacity-30 disabled:cursor-not-allowed hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all"
+                  className="p-1.5 rounded-lg border border-white/10 text-white disabled:opacity-30 disabled:cursor-not-allowed hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
@@ -172,7 +172,7 @@ export const GithubEngineModule: React.FC = () => {
                     <button
                       key={pNum}
                       onClick={() => setCurrentPage(pNum)}
-                      className={`w-7 h-7 text-xs font-code font-bold rounded-lg border transition-all ${
+                      className={`w-7 h-7 text-xs font-code font-bold rounded-lg border transition-colors ${
                         currentPage === pNum
                           ? 'border-[#c4ff36] text-[#c4ff36] bg-[#c4ff36]/15'
                           : 'border-white/10 text-[#94a3b8] hover:text-white'
@@ -185,7 +185,7 @@ export const GithubEngineModule: React.FC = () => {
                 <button
                   onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
                   disabled={currentPage === totalPages}
-                  className="p-1.5 rounded-lg border border-white/10 text-white disabled:opacity-30 disabled:cursor-not-allowed hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all"
+                  className="p-1.5 rounded-lg border border-white/10 text-white disabled:opacity-30 disabled:cursor-not-allowed hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>
@@ -219,7 +219,7 @@ export const GithubEngineModule: React.FC = () => {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -15 }}
                     transition={{ duration: 0.25, delay: i * 0.04 }}
-                    className="group flex flex-col justify-between p-6 rounded-2xl border border-white/12 bg-[#0d1527]/85 hover:bg-[#121c33] hover:border-[#c4ff36]/60 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 shadow-md h-full shrink-0 w-[275px] sm:w-auto snap-center"
+                    className="group flex flex-col justify-between p-6 rounded-2xl border border-white/12 bg-[#0d1527]/85 hover:bg-[#121c33] hover:border-[#c4ff36]/60 transition-colors duration-300 hover:-translate-y-1 shadow-md h-full shrink-0 w-[275px] sm:w-auto snap-center"
                     data-cursor="hover"
                   >
                     <div>
@@ -294,7 +294,7 @@ export const GithubEngineModule: React.FC = () => {
                 href={githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 text-xs font-code font-bold rounded-full border border-[#c4ff36]/40 text-[#c4ff36] bg-[#c4ff36]/10 hover:bg-[#c4ff36] hover:text-black transition-all shadow-sm"
+                className="inline-flex items-center gap-2.5 px-6 py-3 text-xs font-code font-bold rounded-full border border-[#c4ff36]/40 text-[#c4ff36] bg-[#c4ff36]/10 hover:bg-[#c4ff36] hover:text-black transition-colors shadow-sm"
               >
                 <span>View All ({sortedRepos.length}) on GitHub</span>
                 <ArrowUpRight className="w-4 h-4" />

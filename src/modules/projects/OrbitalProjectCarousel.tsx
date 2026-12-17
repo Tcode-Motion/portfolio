@@ -121,7 +121,7 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="snap-center shrink-0 w-[285px] sm:w-[380px] md:w-[420px] lg:w-[440px] rounded-2xl border bg-[#080c14]/95 backdrop-blur-2xl shadow-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 group hover:border-white/20"
+                className="snap-center shrink-0 w-[285px] sm:w-[380px] md:w-[420px] lg:w-[440px] rounded-2xl border bg-[#080c14]/95 shadow-2xl p-6 sm:p-8 flex flex-col justify-between transition-colors duration-300 group hover:border-white/20"
                 style={{
                   borderColor: isFront ? accentColor : 'rgba(39, 39, 42, 0.8)',
                   boxShadow: isFront ? `0 0 35px ${accentColor}20` : '0 10px 30px rgba(0,0,0,0.5)',
@@ -195,7 +195,7 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
                           playClick();
                           onSelectProject(proj);
                         }}
-                        className="flex-1 py-2.5 px-4 rounded-full font-semibold text-xs text-[#050505] flex items-center justify-center gap-1.5 transition-all duration-300 shadow-md hover:brightness-110 active:scale-95"
+                        className="flex-1 py-2.5 px-4 rounded-full font-semibold text-xs text-[#050505] flex items-center justify-center gap-1.5 transition-colors duration-300 shadow-md hover:brightness-110 active:scale-95"
                         style={{ background: accentColor }}
                       >
                         <Sparkles className="w-3.5 h-3.5" />
@@ -209,7 +209,7 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
                         target="_blank"
                         rel="noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        className="p-2.5 rounded-full border border-[#27272a] bg-[#121824] text-[#a1a1aa] hover:text-white hover:border-white transition-all active:scale-95"
+                        className="p-2.5 rounded-full border border-[#27272a] bg-[#121824] text-[#a1a1aa] hover:text-white hover:border-white transition-colors active:scale-95"
                         title="Source Code"
                       >
                         <Github className="w-4 h-4" />
@@ -230,14 +230,14 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
         <button
           onClick={prevProject}
           onMouseEnter={() => playHover()}
-          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/80 backdrop-blur-md flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-lg active:scale-95"
+          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/80 flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-lg active:scale-95"
           title="Previous Project"
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
 
         {/* Carousel Progress Indicators */}
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#090a0f]/80 border border-[#27272a] backdrop-blur-md">
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#090a0f]/80 border border-[#27272a]">
           {projects.map((_: ProjectData, idx: number) => {
             const accent = PROJECT_ACCENTS[projects[idx].id] || '#c4ff36';
             return (
@@ -248,7 +248,7 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
                   scrollToIndex(idx);
                 }}
                 onMouseEnter={() => playHover()}
-                className="h-2 rounded-full transition-all duration-300"
+                className="h-2 rounded-full transition-colors duration-300"
                 style={{
                   width: activeIndex === idx ? 24 : 8,
                   background: activeIndex === idx ? accent : '#3f3f46',
@@ -262,7 +262,7 @@ export const OrbitalProjectCarousel: React.FC<{ onSelectProject?: (p: ProjectDat
         <button
           onClick={nextProject}
           onMouseEnter={() => playHover()}
-          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/80 backdrop-blur-md flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-all shadow-lg active:scale-95"
+          className="w-12 h-12 rounded-full border border-[#27272a] bg-[#090a0f]/80 flex items-center justify-center text-white hover:border-[#c4ff36] hover:text-[#c4ff36] transition-colors shadow-lg active:scale-95"
           title="Next Project"
         >
           <ArrowRight className="w-5 h-5" />

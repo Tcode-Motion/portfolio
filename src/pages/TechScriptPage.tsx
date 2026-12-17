@@ -123,7 +123,7 @@ export const TechScriptPage: React.FC = () => {
               href="https://github.com/Tcode-Motion/techscript"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors"
             >
               <Code2 className="w-4 h-4" />
               <span>Explore TechScript on GitHub</span>
@@ -134,7 +134,7 @@ export const TechScriptPage: React.FC = () => {
               href="https://github.com/Tcode-Motion/techscript/releases"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/15 bg-white/5 text-white font-code text-xs font-semibold hover:border-white/30 transition-all"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/15 bg-white/5 text-white font-code text-xs font-semibold hover:border-white/30 transition-colors"
             >
               <Box className="w-4 h-4 text-[#e2e8f0]" />
               <span>Releases &amp; Binaries</span>

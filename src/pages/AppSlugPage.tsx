@@ -116,7 +116,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.playStoreUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors"
               >
                 <Play className="w-4 h-4 fill-current" />
                 <span>Open in Google Play Store</span>
@@ -128,7 +128,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.microsoftStoreUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors"
               >
                 <Download className="w-4 h-4" />
                 <span>Open in Microsoft Store</span>
@@ -140,7 +140,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.testingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-[#f59e0b]/40 bg-[#f59e0b]/10 text-[#f59e0b] font-code text-xs font-semibold hover:bg-[#f59e0b]/20 transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-[#f59e0b]/40 bg-[#f59e0b]/10 text-[#f59e0b] font-code text-xs font-semibold hover:bg-[#f59e0b]/20 transition-colors"
               >
                 <AlertCircle className="w-4 h-4" />
                 <span>Join Closed Testing Program</span>
@@ -152,7 +152,7 @@ export const AppSlugPage: React.FC = () => {
                 href={app.downloadUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-code text-xs font-semibold transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-code text-xs font-semibold transition-colors"
               >
                 <Download className="w-4 h-4" />
                 <span>Download Application</span>

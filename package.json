@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "prebuild": "node scripts/materialize-pwa-assets.mjs",
     "dev": "vite",
     "build": "tsc && vite build && node scripts/prerender-routes.mjs && node scripts/generate-seo-assets.cjs",
     "lint": "tsc --noEmit",

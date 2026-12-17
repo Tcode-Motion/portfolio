@@ -82,7 +82,7 @@ export const AppsPage: React.FC = () => {
               href="https://play.google.com/store/apps/dev?id=8946471561851740040"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-code text-[#c4ff36] transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-code text-[#c4ff36] transition-colors"
             >
               <Play className="w-3.5 h-3.5 fill-[#c4ff36]" />
               <span>Google Play Developer Console (ID: 8946471561851740040)</span>
@@ -108,7 +108,7 @@ export const AppsPage: React.FC = () => {
           {filteredApps.map((app) => (
             <article
               key={app.id}
-              className="p-6 sm:p-8 rounded-3xl border border-white/10 bg-[#0d1627]/60 hover:bg-[#121c33]/80 hover:border-[#c4ff36]/60 transition-all duration-300 backdrop-blur-md flex flex-col justify-between space-y-6 shadow-md"
+              className="p-6 sm:p-8 rounded-3xl border border-white/10 bg-[#0d1627]/60 hover:bg-[#121c33]/80 hover:border-[#c4ff36]/60 transition-colors duration-300 flex flex-col justify-between space-y-6 shadow-md"
             >
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">

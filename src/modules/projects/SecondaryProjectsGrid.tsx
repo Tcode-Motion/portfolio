@@ -33,7 +33,7 @@ export const SecondaryProjectsGrid: React.FC<SecondaryGridProps> = ({ projects }
           <GlassPanel
             key={project.id}
             glow
-            className="flex flex-col justify-between space-y-4 border-border-subtle hover:border-accent-lime/40 transition-all"
+            className="flex flex-col justify-between space-y-4 border-border-subtle hover:border-accent-lime/40 transition-colors"
           >
             <div className="space-y-3">
               <div className="flex items-center justify-between">

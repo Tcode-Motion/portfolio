@@ -183,7 +183,7 @@ export const DeveloperCliModal: React.FC<CliModalProps> = ({ isOpen, onClose }) 
         >
           {/* Backdrop */}
           <motion.div
-            className="absolute inset-0 bg-[rgba(5,5,5,0.85)] backdrop-blur-sm"
+            className="absolute inset-0 bg-[rgba(5,5,5,0.85)]"
             onClick={onClose}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

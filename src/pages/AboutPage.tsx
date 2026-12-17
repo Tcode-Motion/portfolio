@@ -185,7 +185,7 @@ export const AboutPage: React.FC = () => {
                 href={s.url}
                 target="_blank"
                 rel={s.rel || 'noopener noreferrer'}
-                className="p-3 rounded-xl border border-white/10 bg-[#0d1627]/50 hover:border-[#c4ff36]/60 transition-all flex items-center justify-between group"
+                className="p-3 rounded-xl border border-white/10 bg-[#0d1627]/50 hover:border-[#c4ff36]/60 transition-colors flex items-center justify-between group"
               >
                 <div>
                   <span className="font-display font-bold text-xs text-white group-hover:text-[#c4ff36] transition-colors block">
@@ -212,13 +212,13 @@ export const AboutPage: React.FC = () => {
           <div className="flex flex-wrap gap-4 pt-2">
             <Link
               to="/connect"
-              className="px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-all"
+              className="px-6 py-3 rounded-xl bg-[#c4ff36] text-[#07090e] font-display font-bold text-xs hover:shadow-md transition-colors"
             >
               Contact Me Directly &rarr;
             </Link>
             <Link
               to="/now"
-              className="px-6 py-3 rounded-xl border border-white/15 text-white font-display font-semibold text-xs hover:border-[#c4ff36] transition-all"
+              className="px-6 py-3 rounded-xl border border-white/15 text-white font-display font-semibold text-xs hover:border-[#c4ff36] transition-colors"
             >
               See What I'm Doing Now
             </Link>

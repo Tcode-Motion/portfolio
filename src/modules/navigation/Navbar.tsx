@@ -52,11 +52,10 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           macOS / iOS Liquid Glass Specular Bevel Dock
       ───────────────────────────────────────────────────────────── */}
       <header
-        className="fixed top-3 left-1/2 -translate-x-1/2 z-50 hidden md:flex items-center gap-1 lg:gap-1.5 px-3 py-1.5 rounded-full max-w-[95vw] shadow-2xl transition-all select-none"
+        className="fixed top-3 left-1/2 -translate-x-1/2 z-50 hidden md:flex items-center gap-1 lg:gap-1.5 px-3 py-1.5 rounded-full max-w-[95vw] shadow-2xl transition-colors select-none"
         style={{
           background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(10, 15, 29, 0.82) 30%, rgba(6, 9, 18, 0.92) 100%)',
-          backdropFilter: 'blur(32px) saturate(190%)',
-          WebkitBackdropFilter: 'blur(32px) saturate(190%)',
+          
           border: '1px solid rgba(255, 255, 255, 0.14)',
           boxShadow: 'inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.35), inset 0 -1px 1px 0 rgba(0, 0, 0, 0.4), 0 20px 50px -10px rgba(0, 0, 0, 0.75), 0 0 25px -5px rgba(196, 255, 54, 0.08)',
         }}
@@ -67,11 +66,11 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
           aria-label="Tanmoy Majumder, home"
-          className="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-white/[0.08] transition-all group shrink-0"
+          className="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-white/[0.08] transition-colors group shrink-0"
         >
           <div className="relative w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="/avatar.png"
+              src="/avatar-96.webp"
               alt="Portrait of Tanmoy Majumder"
               className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
               width={32}
@@ -104,7 +103,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
                 to={item.path}
                 onClick={() => playClick()}
                 onMouseEnter={() => playHover()}
-                className={`flex items-center gap-1.5 px-2.5 py-1.5 lg:px-3 rounded-full text-xs lg:text-[13px] font-display font-medium tracking-tight transition-all duration-200 active:scale-95 shrink-0 ${
+                className={`flex items-center gap-1.5 px-2.5 py-1.5 lg:px-3 rounded-full text-xs lg:text-[13px] font-display font-medium tracking-tight transition-colors duration-200 active:scale-95 shrink-0 ${
                   active
                     ? 'bg-gradient-to-r from-[#c4ff36] to-[#b4f826] text-[#07090e] shadow-sm font-bold'
                     : isHomeItem && isNotHome
@@ -131,7 +130,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
               playClick();
               onOpenCli();
             }}
-            className="p-1.5 rounded-full text-white/70 hover:text-[#c4ff36] hover:bg-white/[0.08] hover:scale-105 transition-all active:scale-95 shrink-0"
+            className="p-1.5 rounded-full text-white/70 hover:text-[#c4ff36] hover:bg-white/[0.08] hover:scale-105 transition-colors active:scale-95 shrink-0"
             title="Open Developer Terminal (Ctrl+K or `)"
             aria-label="Developer Terminal"
           >
@@ -144,7 +143,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
           to="/connect"
           onClick={() => playClick()}
           onMouseEnter={() => playHover()}
-          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#a3e020] text-[#07090e] font-display text-xs font-bold shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all shrink-0 ml-0.5"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#c4ff36] to-[#a3e020] text-[#07090e] font-display text-xs font-bold shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-colors shrink-0 ml-0.5"
         >
           <span>Contact</span>
           <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5]" />
@@ -158,9 +157,8 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
       <header
         className="fixed top-0 left-0 right-0 z-40 px-4 py-2.5 flex md:hidden items-center justify-between border-b border-white/10"
         style={{
-          background: 'rgba(7, 9, 14, 0.92)',
-          backdropFilter: 'blur(24px)',
-          WebkitBackdropFilter: 'blur(24px)',
+          background: 'rgba(7, 9, 14, 0.96)', paddingTop: 'calc(0.625rem + env(safe-area-inset-top, 0px))',
+          
         }}
       >
         {/* Brand */}
@@ -172,7 +170,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
         >
           <div className="w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0">
             <img
-              src="/avatar.png"
+              src="/avatar-96.webp"
               alt="Portrait of Tanmoy Majumder"
               className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
               width={32}
@@ -210,7 +208,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
                 playClick();
                 onOpenCli();
               }}
-              className="p-1.5 rounded-lg border border-white/10 bg-white/5 text-white/70 hover:text-[#c4ff36]"
+              className="min-h-[44px] min-w-[44px] grid place-items-center rounded-lg border border-white/10 bg-white/5 text-white/70 hover:text-[#c4ff36]"
               aria-label="Open CLI Terminal"
             >
               <Terminal className="w-4 h-4 text-[#c4ff36]" />
@@ -227,8 +225,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
         className="fixed bottom-3 left-3 right-3 z-50 flex md:hidden items-center justify-around p-1.5 rounded-2xl"
         style={{
           background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(10, 15, 29, 0.88) 30%, rgba(6, 9, 18, 0.95) 100%)',
-          backdropFilter: 'blur(30px) saturate(200%)',
-          WebkitBackdropFilter: 'blur(30px) saturate(200%)',
+          
           border: '1px solid rgba(255, 255, 255, 0.14)',
           boxShadow: 'inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.3), 0 16px 40px rgba(0, 0, 0, 0.85)',
           paddingBottom: 'calc(0.375rem + env(safe-area-inset-bottom, 0px))',
@@ -242,7 +239,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             playClick();
             setMenuOpen(false);
           }}
-          className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
+          className={`flex flex-col items-center justify-center flex-1 min-h-[48px] py-2 px-1 rounded-xl transition-colors ${
             location.pathname === '/'
               ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
@@ -259,7 +256,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             playClick();
             setMenuOpen(false);
           }}
-          className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
+          className={`flex flex-col items-center justify-center flex-1 min-h-[48px] py-2 px-1 rounded-xl transition-colors ${
             isCurrent('/projects')
               ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
@@ -276,7 +273,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             playClick();
             setMenuOpen(false);
           }}
-          className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
+          className={`flex flex-col items-center justify-center flex-1 min-h-[48px] py-2 px-1 rounded-xl transition-colors ${
             isCurrent('/apps')
               ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
@@ -293,7 +290,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             playClick();
             setMenuOpen(false);
           }}
-          className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
+          className={`flex flex-col items-center justify-center flex-1 min-h-[48px] py-2 px-1 rounded-xl transition-colors ${
             isCurrent('/techscript')
               ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
@@ -310,7 +307,7 @@ export const Navbar: React.FC<{ onOpenCli?: () => void }> = ({ onOpenCli }) => {
             playClick();
             setMenuOpen((prev) => !prev);
           }}
-          className={`flex flex-col items-center justify-center flex-1 py-1 px-1 rounded-xl transition-all ${
+          className={`flex flex-col items-center justify-center flex-1 min-h-[48px] py-2 px-1 rounded-xl transition-colors ${
             menuOpen
               ? 'text-[#c4ff36] bg-[#c4ff36]/15 font-bold shadow-sm'
               : 'text-white/60 hover:text-white'
