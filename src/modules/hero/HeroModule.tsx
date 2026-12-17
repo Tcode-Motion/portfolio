@@ -32,7 +32,16 @@ export const HeroModule: React.FC = () => {
         <div className="max-w-4xl space-y-6">
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-3 text-sm font-code text-[#94a3b8]">
-              <span className="text-white font-semibold">{profile.name}</span>
+              <span className="relative w-12 h-12 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0 inline-block">
+                <img
+                  src="/avatar.png"
+                  alt="Portrait of Tanmoy Majumder"
+                  className="w-full h-full object-cover object-[50%_12%] scale-[1.8] origin-top"
+                  width={48}
+                  height={48}
+                />
+              </span>
+              <span className="text-white font-semibold text-base">{profile.name}</span>
               <span className="text-[#64748b]">/</span>
               <span className="text-[#c4ff36]">@{profile.handle}</span>
               <span className="text-[#64748b]">·</span>

@@ -59,7 +59,7 @@ GitHub avatar URL, and X/Twitter handle.
       "name": "Tanmoy Majumder",
       "alternateName": "Tcode-Motion",
       "url": "https://tanmoy.is-a.dev/",
-      "image": "https://github.com/Tcode-Motion.png",
+      "image": "https://tanmoy.is-a.dev/avatar.png",
       "jobTitle": "Software Engineer",
       "sameAs": [
         "https://github.com/Tcode-Motion",
