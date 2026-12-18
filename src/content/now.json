@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "location": "West Bengal, India",
   "currentFocus": "DockDeck on the Microsoft Store, TechScript 2.0 compiler, LynqDrop, and Satvora AI.",
   "sections": [
@@ -63,6 +63,13 @@
     {
       "category": "Recently Shipped",
       "items": [
+        {
+          "title": "Zuri AI live on the Microsoft Store",
+          "description": "Zuri AI is live on the Microsoft Store for Windows, free with in-app purchases. Released on December 17, 2026.",
+          "link": "/apps/zuri-ai/",
+          "status": "Live on Microsoft Store",
+          "date": "2026"
+        },
         {
           "title": "DockDeck on the Microsoft Store",
           "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. A DockDeck Pro lifetime unlock is prepared and will roll out in an upcoming update; it is not available yet.",
