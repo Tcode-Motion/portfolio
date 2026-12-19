@@ -29,7 +29,7 @@
       "Evidence-informed dietary guidance with zero medical or cure claims",
       "Live on Google Play, with ongoing updates from user feedback"
     ],
-    "architecture": "Camera / Gallery Input → Multimodal Neural Vision Pipeline → Nutritional Taxonomy Database → On-Device Local Journal Store (Room) → Interactive Wellness Coach Dialogue",
+    "architecture": "Camera / Gallery Input \u2192 Multimodal Neural Vision Pipeline \u2192 Nutritional Taxonomy Database \u2192 On-Device Local Journal Store (Room) \u2192 Interactive Wellness Coach Dialogue",
     "testingDetails": "Live on Google Play. Ongoing focus areas include OCR reliability, regional Indian dish accuracy, and battery consumption optimization."
   },
   {
@@ -61,7 +61,7 @@
       "Transparent live camera background mode for augmented visual perspective",
       "Battery-efficient lifecycle management: rendering automatically suspends when screen is locked or occluded by foreground apps"
     ],
-    "architecture": "SensorEventListener / Touch Motion → OpenGL ES Render Loop → SurfaceHolder WallpaperService → Battery Guard Lifecycle Hooks",
+    "architecture": "SensorEventListener / Touch Motion \u2192 OpenGL ES Render Loop \u2192 SurfaceHolder WallpaperService \u2192 Battery Guard Lifecycle Hooks",
     "testingDetails": "Publicly verified and published on Google Play under developer Tanmoy Majumder (Developer ID: 8946471561851740040)."
   },
   {
@@ -91,6 +91,34 @@
     ],
     "architecture": null,
     "testingDetails": "Released on the Microsoft Store on December 17, 2026."
+  },
+  {
+    "id": "dockdeck",
+    "name": "DockDeck",
+    "tagline": "macOS-style dock for Windows 11, live on the Microsoft Store",
+    "category": "Productivity",
+    "platform": "Windows",
+    "packageId": null,
+    "status": "Live on Microsoft Store",
+    "isReleased": true,
+    "playStoreUrl": null,
+    "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P5C0TMP8PM4",
+    "testingUrl": null,
+    "officialUrl": "https://tanmoy.is-a.dev/projects/deskmac/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9P5C0TMP8PM4",
+    "githubUrl": null,
+    "techStack": [
+      "Windows",
+      "Microsoft Store"
+    ],
+    "summary": "DockDeck is a macOS-style dock for Windows 11, live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026.",
+    "highlights": [
+      "Live on the Microsoft Store",
+      "1,115 installs recorded by mid-December 2026",
+      "Published by Tanmoy Majumder"
+    ],
+    "architecture": null,
+    "testingDetails": "Live on the Microsoft Store. Full product page: https://tanmoy.is-a.dev/projects/deskmac/"
   },
   {
     "id": "neosketch",
@@ -149,7 +177,7 @@
       "Automated categorization into Video, Audio, Image, and Document directories",
       "Background processing managed via Android Jetpack WorkManager"
     ],
-    "architecture": "Jetpack Compose UI → ViewModel & StateFlow → Download Dispatcher Service (WorkManager) → OkHttp HTTP Client → Scoped Storage SAF",
+    "architecture": "Jetpack Compose UI \u2192 ViewModel & StateFlow \u2192 Download Dispatcher Service (WorkManager) \u2192 OkHttp HTTP Client \u2192 Scoped Storage SAF",
     "testingDetails": "The Vortyx website is public. The app source is private."
   },
   {
@@ -204,7 +232,7 @@
       "100% offline local storage with zero network permissions",
       "Clean Material 3 Jetpack Compose interface"
     ],
-    "architecture": "Compose UI → EXIF Sanitizer → Encrypted Local Vault",
+    "architecture": "Compose UI \u2192 EXIF Sanitizer \u2192 Encrypted Local Vault",
     "testingDetails": "PhotoShield is private and in closed testing on Google Play."
   },
   {
@@ -233,7 +261,7 @@
       "Direct Android WallpaperManager integration for home and lock screens",
       "Lightweight image caching for smooth scrolling"
     ],
-    "architecture": "Compose Gallery → Coil Image Cache → Android WallpaperManager",
+    "architecture": "Compose Gallery \u2192 Coil Image Cache \u2192 Android WallpaperManager",
     "testingDetails": "Open-source Android personalization app on GitHub."
   },
   {
@@ -262,7 +290,7 @@
       "Clean Material 3 glassmorphic reading and organization UI",
       "Instant local search and folder tagging"
     ],
-    "architecture": "CameraX Capture → Document Filter Pipeline → Local PDF Export",
+    "architecture": "CameraX Capture \u2192 Document Filter Pipeline \u2192 Local PDF Export",
     "testingDetails": "Open-source Android productivity app on GitHub."
   }
 ]
