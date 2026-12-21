@@ -64,6 +64,13 @@
       "category": "Recently Shipped",
       "items": [
         {
+          "title": "KinotiX v1.5.0 live on Google Play",
+          "description": "KinotiX v1.5.0 is live on Google Play with full production rollout. Released on December 19, 2026.",
+          "link": "/apps/kinotix/",
+          "status": "Live on Google Play",
+          "date": "2026"
+        },
+        {
           "title": "Zuri AI live on the Microsoft Store",
           "description": "Zuri AI is live on the Microsoft Store for Windows, free with in-app purchases. Released on December 17, 2026.",
           "link": "/apps/zuri-ai/",
@@ -73,11 +80,6 @@
         {
           "title": "DockDeck on the Microsoft Store",
           "description": "DockDeck is live on the Microsoft Store, with 1,115 installs recorded by mid-December 2026. A DockDeck Pro lifetime unlock is prepared and will roll out in an upcoming update; it is not available yet.",
-          "date": "2026"
-        },
-        {
-          "title": "KinotiX Google Play Store Deployment",
-          "description": "Completed closed testing gate requirements and launched KinotiX to the public Google Play Store catalog.",
           "date": "2026"
         },
         {
