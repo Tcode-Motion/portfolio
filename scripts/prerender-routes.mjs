@@ -118,7 +118,7 @@ const routes = [
           <h3>What is TechScript?</h3>
           <p>TechScript is a programming language created by Tanmoy Majumder with a Rust compiler core, lexer, parser, bytecode VM and CLI.</p>
           <h3>What apps has Tanmoy Majumder built?</h3>
-          <p>KinotiX and Satvora AI on Google Play, and DockDeck and Zuri AI on the Microsoft Store.</p>
+          <p>KinotiX and Satvora AI on Google Play, and DockDeck, Zuri AI and Sketlo on the Microsoft Store.</p>
           <h3>How can I contact Tanmoy Majumder?</h3>
           <p>Email tcodemotion@gmail.com or visit the connect page.</p>
         </section>
