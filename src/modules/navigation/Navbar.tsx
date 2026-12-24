@@ -9,6 +9,7 @@ import {
   Terminal,
   Layers,
   GitBranch,
+  BookOpen,
   User,
   Send,
   Menu,
@@ -24,6 +25,7 @@ const NAV_ITEMS = [
   { label: 'TechScript', path: '/techscript', icon: Terminal },
   { label: 'Workflow', path: '/workflow', icon: Layers },
   { label: 'Journey', path: '/journey', icon: GitBranch },
+  { label: 'Blog', path: '/blog', icon: BookOpen },
   { label: 'About', path: '/about', icon: User },
 ];
 

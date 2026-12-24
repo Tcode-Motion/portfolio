@@ -11,6 +11,7 @@ const SITE_PAGES = [
   { label: 'Now Page', path: '/now' },
   { label: 'Engineering Workflow', path: '/workflow' },
   { label: 'Milestone Journey', path: '/journey' },
+  { label: 'Engineering Blog', path: '/blog' },
   { label: 'About & Identity', path: '/about' },
   { label: 'Connect & Inquiries', path: '/connect' },
 ];
