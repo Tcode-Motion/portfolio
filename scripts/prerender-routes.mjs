@@ -54,6 +54,7 @@ const STATIC_NAV = `
         <li><a href="/workflow/">Workflow</a></li>
         <li><a href="/journey/">Journey</a></li>
         <li><a href="/now/">Now</a></li>
+        <li><a href="/blog/">Blog</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/connect/">Connect</a></li>
       </ul>
@@ -132,6 +133,7 @@ const routes = [
             <li><a href="/now/" class="hover:underline">/now/</a></li>
             <li><a href="/workflow/" class="hover:underline">/workflow/</a></li>
             <li><a href="/journey/" class="hover:underline">/journey/</a></li>
+            <li><a href="/blog/" class="hover:underline">/blog/</a></li>
             <li><a href="/about/" class="hover:underline">/about/</a></li>
             <li><a href="/connect/" class="hover:underline">/connect/</a></li>
           </ul>

@@ -70,6 +70,12 @@ const run = () => {
     const appsPath = path.join(portfolioPath, 'src', 'content', 'apps.json');
     const apps = fs.existsSync(appsPath) ? JSON.parse(fs.readFileSync(appsPath, 'utf8')) : [];
 
+    // Blog posts: src/content/blog.json is the canonical post list.
+    // Each entry needs a slug (or id); optional date/lastmod and draft flag.
+    // An empty list means no posts are published yet, so only /blog/ is listed.
+    const blogPath = path.join(portfolioPath, 'src', 'content', 'blog.json');
+    const blogPosts = fs.existsSync(blogPath) ? JSON.parse(fs.readFileSync(blogPath, 'utf8')) : [];
+
     // 2. Build list of sitemap entry objects for all verified canonical routes
     const sitemapEntries = [
       { loc: `${baseUrl}/`, lastmod: getLastmod(path.join(portfolioPath, 'index.html')), changefreq: 'weekly', priority: '1.0' },
@@ -103,6 +109,18 @@ const run = () => {
         lastmod: getLastmod(appsPath),
         changefreq: 'monthly',
         priority: '0.8'
+      });
+    });
+
+    // Add individual blog post pages (skips drafts and slug-less entries)
+    blogPosts.forEach(post => {
+      const slug = post && (post.slug || post.id);
+      if (!slug || post.draft) return;
+      sitemapEntries.push({
+        loc: `${baseUrl}/blog/${slug}/`,
+        lastmod: post.lastmod || post.date || getLastmod(blogPath),
+        changefreq: 'monthly',
+        priority: '0.7'
       });
     });
 
