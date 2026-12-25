@@ -154,7 +154,7 @@ const routes = [
         </header>
         <section class="space-y-4 text-gray-300 leading-relaxed">
           <h2 class="text-2xl font-bold text-white">Who I Am</h2>
-          <p>I am an independent software engineer and coder based in West Bengal, India. I build programming language toolchains in Rust, native Android applications on Google Play, and interactive web architectures.</p>
+          <p>I am an independent software engineer and coder based in West Bengal, India. I build programming language toolchains in Rust, native Android applications on Google Play, Windows desktop applications on the Microsoft Store, and interactive web architectures.</p>
           <h2 class="text-2xl font-bold text-white">What I Build</h2>
           <p>My work spans low-level systems programming (TechScript compiler &amp; VM in Rust), native Android graphics (KinotiX wallpaper engine with OpenGL ES), multimodal computer vision applications (Satvora AI), a private Kotlin and C++ photo editing experiment (NeoSketch), and web operating systems (NovOS).</p>
           <h2 class="text-2xl font-bold text-white">Verified Profiles</h2>
