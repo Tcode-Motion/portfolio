@@ -115,11 +115,11 @@ const routes = [
         <section class="space-y-4">
           <h2 class="text-2xl font-bold">Frequently Asked Questions</h2>
           <h3>Who is Tanmoy Majumder?</h3>
-          <p>Tanmoy Majumder, also known online as Tcode-Motion, is an independent software engineer and AI app builder from West Bengal, India. He is the creator of TechScript and the developer of KinotiX, Satvora AI, DockDeck, Zuri AI and Sketlo.</p>
+          <p>Tanmoy Majumder, also known online as Tcode-Motion, is an independent software engineer and AI app builder from West Bengal, India. He is the creator of TechScript and the developer of KinotiX, Satvora AI, DockDeck, Zuri AI, Sketlo and Echro.</p>
           <h3>What is TechScript?</h3>
           <p>TechScript is a programming language created by Tanmoy Majumder with a Rust compiler core, lexer, parser, bytecode VM and CLI.</p>
           <h3>What apps has Tanmoy Majumder built?</h3>
-          <p>KinotiX and Satvora AI on Google Play, and DockDeck, Zuri AI and Sketlo on the Microsoft Store.</p>
+          <p>KinotiX and Satvora AI on Google Play, and DockDeck, Zuri AI, Sketlo and Echro on the Microsoft Store.</p>
           <h3>How can I contact Tanmoy Majumder?</h3>
           <p>Email tcodemotion@gmail.com or visit the connect page.</p>
         </section>
