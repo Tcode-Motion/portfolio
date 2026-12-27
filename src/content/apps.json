@@ -121,6 +121,35 @@
     "testingDetails": "Live on the Microsoft Store. Full product page: https://tanmoy.is-a.dev/projects/deskmac/"
   },
   {
+    "id": "echro",
+    "name": "Echro",
+    "tagline": "Free music player for Windows, live on the Microsoft Store",
+    "category": "Music",
+    "platform": "Windows",
+    "packageId": null,
+    "status": "Live on Microsoft Store",
+    "isReleased": true,
+    "playStoreUrl": null,
+    "microsoftStoreUrl": "https://apps.microsoft.com/detail/9N553GNVLMSB",
+    "testingUrl": null,
+    "officialUrl": "https://apps.microsoft.com/detail/9N553GNVLMSB",
+    "downloadUrl": "https://apps.microsoft.com/detail/9N553GNVLMSB",
+    "githubUrl": null,
+    "techStack": [
+      "Windows",
+      "Microsoft Store"
+    ],
+    "summary": "Echro is a free music player for Windows, live on the Microsoft Store. Version 1.0.1.0, live verified on December 25, 2026.",
+    "highlights": [
+      "Live on the Microsoft Store",
+      "Free music player for Windows",
+      "Version 1.0.1.0, live verified on December 25, 2026",
+      "Published by Tanmoy Majumder"
+    ],
+    "architecture": null,
+    "testingDetails": "Live on the Microsoft Store, version 1.0.1.0, live verified on December 25, 2026."
+  },
+  {
     "id": "neosketch",
     "name": "NeoSketch",
     "tagline": "Private Kotlin and C++ photo editing experiment",
