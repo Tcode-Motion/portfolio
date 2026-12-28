@@ -506,6 +506,23 @@
     "interactiveType": "case-study"
   },
   {
+    "id": "echro",
+    "featured": true,
+    "layout": "featured",
+    "title": "Echro",
+    "tagline": "A free music player for Windows, live on the Microsoft Store.",
+    "category": "Desktop App, Music Player",
+    "color": "#c4ff36",
+    "description": "Echro is a free music player for Windows, live on the Microsoft Store. Version 1.0.1.0, live verified on December 25, 2026.",
+    "techStack": [
+      "Windows",
+      "Microsoft Store"
+    ],
+    "liveUrl": "https://apps.microsoft.com/detail/9N553GNVLMSB",
+    "timeline": "2026, live on the Microsoft Store",
+    "interactiveType": "case-study"
+  },
+  {
     "id": "lynqdrop",
     "featured": true,
     "layout": "featured",
