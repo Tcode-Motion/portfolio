@@ -523,6 +523,23 @@
     "interactiveType": "case-study"
   },
   {
+    "id": "zuri-ai",
+    "featured": true,
+    "layout": "featured",
+    "title": "Zuri AI",
+    "tagline": "Zuri AI is live on the Microsoft Store for Windows, free with in-app purchases.",
+    "category": "Desktop App, Productivity",
+    "color": "#c4ff36",
+    "description": "Zuri AI is live on the Microsoft Store for Windows, free with in-app purchases. Released on December 17, 2026.",
+    "techStack": [
+      "Windows",
+      "Microsoft Store"
+    ],
+    "liveUrl": "/apps/zuri-ai/",
+    "timeline": "2026, live on the Microsoft Store",
+    "interactiveType": "case-study"
+  },
+  {
     "id": "lynqdrop",
     "featured": true,
     "layout": "featured",
