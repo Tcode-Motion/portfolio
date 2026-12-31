@@ -683,5 +683,28 @@
       }
     ],
     "interactiveType": "case-study"
+    },
+  {
+    "id": "deadline-ashwood",
+    "featured": false,
+    "layout": "standard",
+    "title": "DEADLINE: ASHWOOD 3D",
+    "tagline": "Lightweight 3D zombie survival shooter for Android and Windows.",
+    "category": "Game • Android and Windows",
+    "color": "#c4ff36",
+    "description": "DEADLINE: ASHWOOD 3D is a lightweight 3D zombie-apocalypse survival shooter for Android and Windows, released as v1.0.0 on December 31, 2026. The Android build is a 5.41 MB arm64 APK using OpenGL ES 3.0, and the Windows build is a 1.03 MB x64 executable using Direct3D 11, with 7 weapons, open-world chunk streaming and a day-night cycle.",
+    "techStack": [
+      "Blood",
+      "C17",
+      "OpenGL ES 3.0",
+      "Direct3D 11",
+      "Android",
+      "Windows"
+    ],
+    "githubUrl": "https://github.com/Tcode-Motion/deadline-ashwood",
+    "githubRepo": "Tcode-Motion/deadline-ashwood",
+    "liveUrl": "https://github.com/Tcode-Motion/deadline-ashwood",
+    "timeline": "2026, v1.0.0 released",
+    "interactiveType": "case-study"
   }
 ]
